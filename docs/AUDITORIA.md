@@ -1,4 +1,4 @@
-# Auditoria técnica do Fighting Games Resource Hub
+# Auditoria técnica do Jackson's Hub
 
 Data: 11/11/2026 · Branch: `feature/auditoria` (sobre `feature/cores`) · Fonte do frame data: FAT, commit `a8101eb` (22/10/2026)
 

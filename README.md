@@ -1,4 +1,4 @@
-# Fighting Games Resource Hub
+# Jackson's Hub
 
 A bilingual (English / Português do Brasil) study guide for fighting games, with Street Fighter 6 covered in depth.
 

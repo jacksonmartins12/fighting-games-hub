@@ -78,7 +78,7 @@ function sheetLayout(ctx, c, portrait, draw) {
   heading(tr('roster.playing-against') + c.name); para(T(c.counterplay), '400 27px ' + FONT_B, SHEET.ink, 38, 6);
   // footer
   y += 80; if (draw) { ctx.fillStyle = SHEET.rule; ctx.fillRect(P, y - 40, inner, 2); }
-  text('Fighting Games Resource Hub', P, y, '400 26px ' + FONT_D, SHEET.ink);
+  text("Jackson's Hub", P, y, '400 26px ' + FONT_D, SHEET.ink);
   y += 36; text(tr('sheet.data-checked-oct-2026-confirm-values'), P, y, '400 22px ' + FONT_B, SHEET.soft);
   return y + P;
 }
