@@ -131,6 +131,12 @@ Nenhum valor foi alterado sem confirmação da fonte. Cada linha abaixo aparece 
      - os nomes em português das páginas e dos menus;
      - quem fica encurralado ao reiniciar com esquerda ou direita, e o que faz reiniciar sem direção;
      - o que só uma fonte descreve: LB + RB voltar para Basic Settings; até 5 frames de atraso de input; o dummy usar Drive Reversal; o reinício restaurar recursos de personagem (latas da Kimberly); a escolha de cenário e de cor no treino; o "Command Completion Display"; um exercício pronto mudar as suas configurações.
+   - da aula do Zangief_bolado (01/12/2026, seção 27):
+     - se um jab cancelado em Drive Rush que erra solta o Drive Rush mesmo assim e gasta 3 barras, e se com o 5MP o cancel só sai quando o golpe encosta (as fontes dizem que o cancel em Drive Rush é no hit ou no block);
+     - o Shoryuken com correção automática de lado, andando por baixo do pulo e fazendo o comando do Hadoken para trás;
+     - o alcance do 5MK e do 2MK do Akuma: a aula diz que o 5MK alcança mais; a tabela (FAT) diz 1,23 contra 1,473;
+     - a velocidade de caminhada do Akuma comparada com a de outros personagens (a aula diz que é maior; nenhuma fonte acessível confirmou);
+     - a pequena animação de início do Drive Rush feito com o input mais rápido, que a aula diz que dá para reagir.
 
 ## 8. Recomendações
 
@@ -521,3 +527,31 @@ O que só uma fonte descreve ficou na lista de testes (Problemas não resolvidos
 Só apresentação; nenhum texto ou número do conteúdo mudou.
 - **Nos guias de personagem:** a seção "SF6 Lab" ganhou uma linha de datas em etiquetas, um aviso curto de que as rotas não foram testadas, e três grupos (o personagem, combos e okizeme, vídeos). Cada parte abre e fecha como um cartão, com a contagem de rotas. Pontos fortes e fracos aparecem lado a lado, e a legenda da notação fica recolhida.
 - **No capítulo "SF6 Lab: Guias e Créditos":** a ordem passou a ser artigos, guias gerais e créditos, com atalhos no topo. Os créditos foram divididos em um quadro (o que veio do site) e uma lista de fatos (versões, o que o hub mudou, traduções, o que não entrou).
+
+## 27. Aula do Zangief_bolado sobre neutro com o Akuma (01/12/2026)
+
+O usuário trouxe um resumo de uma aula do Zangief_bolado no YouTube (https://www.youtube.com/watch?v=N27B0EPYo0I). Cada afirmação foi comparada com as tabelas do hub e com outras fontes; os números citados no site vêm das tabelas (Capcom e FAT), não do vídeo. A data de publicação do vídeo não foi conferida: a página do YouTube não abre por acesso automático, então o site usa a data em que a aula entrou no hub.
+
+**Entraram:**
+- **Sistema Drive, Drive Rush:** o input mais rápido do Drive Rush do Parry (frente, depois frente + MP+MK). Três fontes concordam: Destructoid, Sportskeeda e Gameranx (a postura de parry drena a barra e atrasa o dash). Isto é dado, não opinião.
+- **Footsies, seção nova "Neutro no SF6 na Prática: Uma Aula com o Akuma"**, marcada como visão de jogador, com crédito e data:
+  - a linha imaginária, o vai e vem com objetivo, a leitura do ritmo e o bait de recuar duas vezes;
+  - abaixar e defender em vez de andar para trás quando o espaçamento dá errado. O motivo foi conferido: andar para trás é defesa em pé, e o 2MK típico dos shotos é um poke baixo que cancela em Drive Rush (Red Bull, guias do Ken e do Ryu; Red Bull, dicas de Drive);
+  - os quatro níveis de whiff punish do Akuma (2HK, 6MK, 2MK ou 5HP, 5LK), com startup, alcance, recovery, cancel e scaling tirados da tabela;
+  - os botões por distância: 5LP e 2LP com 4 frames, 5LK com 5, 5MP com 6, 2MK com 8 e 5HP com 9 batem com a tabela; Drive Rush cancelado de normal custa 3 barras;
+  - segurar terreno, o "Elemento X" da aula, andar para trás contra pulo ambíguo com o oponente no canto e esconder o início do Drive Rush;
+  - a linha muda por matchup, com os números da tabela (5MK do M. Bison 1,729; 2MK do Ken 1,46; 5MK do Ken 1,73).
+- **Guia do Akuma:** uma dica marcada como visão de jogador resume os níveis de whiff punish e aponta para a seção de Footsies; o vídeo entrou nas fontes do guia.
+- **Fontes:** o vídeo, as três fontes do input do Drive Rush e as três páginas da Red Bull entraram em `data/sources.js`.
+
+**Ficaram de fora:**
+- "O 5MK do Akuma alcança mais que o 2MK e, se errar, deixa mais exposto": a tabela diz o contrário (alcance 1,23 contra 1,473; recovery 15 contra 19). Foi para a lista de testes.
+- "Frente + soco médio é um poke que pune quem avança e gera Counter Hit": o 6MP do Akuma é o Skull Splitter, um overhead com 20 frames de startup, o que não combina com a descrição. Provável troca de golpe no resumo; fica de fora até o autor do hub confirmar qual golpe a aula usa.
+- "O Akuma anda mais rápido": sem fonte acessível (a SuperCombo bloqueia a leitura automática e o Ultimate Frame Data tirou o SF6 do ar a pedido da Capcom). Foi para a lista de testes.
+- "O 5MK do M. Bison tem muito mais alcance que os golpes do Ken": pela tabela, 1,729 contra 1,73 do 5MK do Ken; só passa o 2MK do Ken (1,46). O site cita os números da tabela, não a frase.
+- "Um jab cancelado em Drive Rush que erra solta o Drive Rush mesmo assim e gasta 3 barras; com o 5MP, o cancel só sai se o golpe acertar": Hotspawn, Red Bull e a SuperCombo dizem que o cancel em Drive Rush é no hit ou no block. Fontes em conflito com a aula; foi para a lista de testes. O site mantém só o custo de 3 barras.
+- "Andar por baixo do pulo e fazer o comando do Hadoken para trás corrige o Shoryuken para o outro lado": sem fonte. O site só menciona que a aula ensina o truque e que ele está na lista de testes.
+
+**Verificação:** `python3 build.py` e `node tests/run.mjs` (30 de 30) depois de cada etapa; a seção nova foi conferida no navegador nos dois idiomas.
+
+**A testar no jogo:** ver Problemas não resolvidos, item 9.

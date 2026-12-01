@@ -68,6 +68,30 @@
    "url": "https://gameranx.com/?p=469530",
    "used": "third source: holding the parry stance before the dash drains more gauge and delays the Drive Rush, in the Drive chapter",
    "status": "community"
+  },
+  {
+   "name": "Zangief_bolado, SF6 neutral lesson with Akuma (YouTube)",
+   "url": "https://www.youtube.com/watch?v=N27B0EPYo0I",
+   "used": "a player's view on spacing, whiff punishing, button choice by distance and holding ground, labeled as opinion in the Footsies chapter and in Akuma's tips (added 2026-12-01); every number quoted comes from the hub's tables, and claims that disagree with them or lack a source went to the in-game test list (docs/AUDITORIA.md, section 27)",
+   "status": "community"
+  },
+  {
+   "name": "Red Bull, Street Fighter 6 Ken character guide",
+   "url": "https://www.redbull.com/int-en/street-fighter-6-ken-character-guide",
+   "used": "Ken's 2MK as the typical shoto crouching medium kick and a Drive Rush buffer, in the Footsies chapter",
+   "status": "community"
+  },
+  {
+   "name": "Red Bull, Ryu character guide (Street Fighter 6)",
+   "url": "https://www.redbull.com/us-en/ryu-character-guide-street-fighter-6",
+   "used": "the typical shoto 2MK is a low-hitting poke, in the Footsies chapter",
+   "status": "community"
+  },
+  {
+   "name": "Red Bull, Street Fighter 6 Drive tips",
+   "url": "https://www.redbull.com/us-en/street-fighter-6-drive-tips",
+   "used": "Drive Rush can be canceled from a normal that is cancelable into a special, on hit or on block, in the Footsies chapter",
+   "status": "community"
   }
  ],
  "statuses": [

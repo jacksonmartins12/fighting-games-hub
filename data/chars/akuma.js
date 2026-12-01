@@ -226,6 +226,10 @@
         "pt": "Uma visão de jogador, não dado (Nikotarou, note.com, janeiro de 2026, antes do patch de agosto): o Ryu ganha reduzindo as decisões do oponente; o Akuma ganha aumentando-as, com movimento rápido, espaçamento sempre mudando, Demon Raid e Oboro Throw, para o oponente não conseguir decidir a tempo."
       },
       {
+        "en": "A player's view, not data (Zangief_bolado, YouTube lesson, added December 1, 2026): use the sweep (2HK) as the easy whiff punish, 6MK when you want to stay safe, 2MK or 5HP only when you're sure of the spacing, since they lead to Drive Rush combos but are easy to whiff punish, and 5LK as a low-risk bait. The tiers with this table's numbers are in the Footsies chapter, in \"SF6 Neutral in Practice\".",
+        "pt": "Uma visão de jogador, não dado (Zangief_bolado, aula no YouTube, trazida em 1º de dezembro de 2026): use a rasteira (2HK) como whiff punish fácil, o 6MK quando quiser ficar seguro, 2MK ou 5HP só com certeza do espaçamento, porque levam a combos com Drive Rush mas são fáceis de punir se errarem, e o 5LK como bait de baixo risco. Os níveis com os números desta tabela estão no capítulo Footsies, em \"Neutro no SF6 na Prática\"."
+      },
+      {
         "en": "Shin Akuma is a hidden Easter egg, not part of his normal kit. Start his back taunt and keep pressing the attack buttons: after roughly 16 seconds he finishes eating a rice ball, gains Super Art gauge with each bite and unlocks Kongou Kokuretsuzan (22PPP) and Misogi (214214K), 2 bars each, plus a double air fireball (214PP during a forward jump). The animation is far too long to do in a real match, so the Punish Finder and the combos here ignore those moves; the frame table tags them \"Shin Akuma only\".",
         "pt": "O Shin Akuma é um easter egg escondido, não faz parte do kit normal. Comece o taunt de costas e continue apertando os botões de ataque: depois de uns 16 segundos ele termina de comer um bolinho de arroz, ganha barra de Super Art a cada mordida e libera o Kongou Kokuretsuzan (22PPP) e o Misogi (214214K), de 2 barras cada, além de um fireball duplo no ar (214PP durante um pulo para frente). A animação é longa demais para fazer numa partida de verdade, então a Calculadora de Punish e os combos daqui ignoram esses golpes; a tabela de frame data marca eles como \"só Shin Akuma\"."
       }
@@ -240,7 +244,8 @@
       "https://sf6-lab.net/en/fighters/gouki_akuma",
       "https://sf6-lab.net/en/fighters/gouki_akuma/combo",
       "https://sf6-lab.net/en/fighters/gouki_akuma/counter",
-      "https://note.com/nikotarosun/n/nc6f36642e2d8"
+      "https://note.com/nikotarosun/n/nc6f36642e2d8",
+      "https://www.youtube.com/watch?v=N27B0EPYo0I"
     ],
     "data_note": {
       "en": "Normal frame data (startup / on block / on hit) from the official Capcom frame data page, Classic controls, read twice on 2026-10-02 (after the 2026-08-03 balance patch); both reads matched. Combos from SF6 Lab (updated 2026-08-31, post-patch). Values may change with future patches. Gou Shoryuken values from the official page; H Tatsumaki -59, SA1 -41 and 9000 health from SF6 Lab. The guide text doesn't cover Ashura Senku, because its input couldn't be confirmed on the official command list; the full frame data table lists it with FAT's inputs and values (commit a8101eb, October 22, 2026). Rechecked on October 23, 2026 against FAT's post-patch data (October 22 update): every key normal value matches, and the combos that use moves changed by the August 2026 patch were checked against the new numbers.",
