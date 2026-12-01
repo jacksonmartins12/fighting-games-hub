@@ -546,7 +546,7 @@ O usuário trouxe um resumo de uma aula do Zangief_bolado no YouTube (https://ww
 - Mesmo com o input mais rápido, o Drive Rush tem uma pequena tremida antes de disparar, e dá para reagir a ela.
 - O 5MK do M. Bison tem muito mais alcance que os golpes do Ken. A coluna de alcance do FAT mostra quase o mesmo alcance do 5MK do Ken (1,729 contra 1,73): o 5MK do Bison ganhou a marcação "fontes divergem", e a tabela mantém os números do FAT.
 
-**Ainda de fora:** "frente + soco médio é um poke que pune quem avança e gera Counter Hit". Na tabela do Akuma, frente + soco médio (6MP) é o Skull Splitter, overhead com 20 frames de startup. O autor do hub confirma que o overhead é lento e não serve de poke, e que o golpe da aula é um poke; falta identificar qual golpe é, para citar os números certos.
+**Corrigido pelo autor do hub (01/12/2026):** o resumo dizia "frente + soco médio", mas o poke da aula é o frente + MK (6MK, Resso Snap Kick). Ele entrou em "Segurar terreno sem atacar" com os números da tabela (startup 10, alcance 1,649, 700 de dano, +5 no hit, −4 no block), e o texto avisa que o 6MP é o Skull Splitter, overhead lento (20 frames) que não serve de poke.
 
 **Divergência com o FAT a investigar:** nos dois casos de alcance, o teste no jogo contradiz a coluna de alcance do FAT. Vale descobrir o que essa coluna mede antes de confiar nela para comparar pokes.
 
