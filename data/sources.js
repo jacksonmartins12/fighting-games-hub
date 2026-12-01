@@ -50,6 +50,24 @@
    "url": "https://dood.gg/",
    "used": "safe meaty rule, fuzzy guard, option selects; spot check of Ryu's on-block values",
    "status": "community"
+  },
+  {
+   "name": "Destructoid, \"Players have discovered a neat Drive Rush shortcut in Street Fighter 6\"",
+   "url": "https://www.destructoid.com/players-have-discovered-a-neat-drive-rush-shortcut-in-street-fighter-6/",
+   "used": "the faster Parry Drive Rush input (forward, then forward + MP+MK), in the Drive chapter",
+   "status": "community"
+  },
+  {
+   "name": "Sportskeeda, \"Street Fighter 6 guide - Tips on how to master Instant Drive Rush\"",
+   "url": "https://sportskeeda.com/esports/street-fighter-6-guide-tips-master",
+   "used": "second source for the faster Parry Drive Rush input, in the Drive chapter",
+   "status": "community"
+  },
+  {
+   "name": "Gameranx, Drive Rush guide",
+   "url": "https://gameranx.com/?p=469530",
+   "used": "third source: holding the parry stance before the dash drains more gauge and delays the Drive Rush, in the Drive chapter",
+   "status": "community"
   }
  ],
  "statuses": [
