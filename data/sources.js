@@ -512,6 +512,13 @@
      "en": "Capcom counts this startup differently (from the follow-up itself, or as several separate hits), so the numbers were not compared one to one and the table keeps FAT's value.",
      "pt": "A Capcom conta esse startup de outro jeito (a partir da própria continuação, ou como vários hits separados), então os números não foram comparados um a um e a tabela mantém o valor do FAT."
     }
+   },
+   "Stand MK": {
+    "status": "conflict",
+    "detail": {
+     "en": "Range: tested in Training Mode by the hub's author (2026-12-01), 5MK reaches farther than 2MK, as Zangief_bolado's lesson says. FAT's range column says the opposite (5MK 1.23, 2MK 1.473). The table keeps FAT's numbers.",
+     "pt": "Alcance: no teste do autor do hub no Modo Treino (01/12/2026), o 5MK alcança mais que o 2MK, como diz a aula do Zangief_bolado. A coluna de alcance do FAT diz o contrário (5MK 1,23, 2MK 1,473). A tabela mantém os números do FAT."
+    }
    }
   },
   "alex": {
@@ -761,6 +768,13 @@
     "detail": {
      "en": "Capcom lists 29 frames of recovery; FAT lists 10 frames of landing recovery. They measure different things, so the table keeps FAT's value.",
      "pt": "A Capcom lista 29 frames de recovery; o FAT lista 10 frames de recovery na aterrissagem. Eles medem coisas diferentes, então a tabela mantém o valor do FAT."
+    }
+   },
+   "Stand MK": {
+    "status": "conflict",
+    "detail": {
+     "en": "Range: tested in Training Mode by the hub's author (2026-12-01), this 5MK has much more reach than Ken's moves, as Zangief_bolado's lesson says. FAT's range column shows almost the same reach as Ken's 5MK (1.729 against 1.73). The table keeps FAT's numbers.",
+     "pt": "Alcance: no teste do autor do hub no Modo Treino (01/12/2026), este 5MK tem muito mais alcance que os golpes do Ken, como diz a aula do Zangief_bolado. A coluna de alcance do FAT mostra quase o mesmo alcance do 5MK do Ken (1,729 contra 1,73). A tabela mantém os números do FAT."
     }
    }
   },
