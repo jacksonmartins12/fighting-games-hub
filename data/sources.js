@@ -70,9 +70,9 @@
    "status": "community"
   },
   {
-   "name": "Zangief_bolado, SF6 neutral lesson with Akuma (YouTube)",
+   "name": "Zangief_bolado, SF6 neutral lesson with Akuma (YouTube, 2026-12-01)",
    "url": "https://www.youtube.com/watch?v=N27B0EPYo0I",
-   "used": "a player's view on spacing, whiff punishing, button choice by distance and holding ground, labeled as opinion in the Footsies chapter and in Akuma's tips (added 2026-12-01); every number quoted comes from the hub's tables, and claims that disagree with them or lack a source went to the in-game test list (docs/AUDITORIA.md, section 27)",
+   "used": "a player's view on spacing, whiff punishing, button choice by distance and holding ground, labeled as opinion in the Footsies chapter and in Akuma's tips; every number quoted comes from the hub's tables, and the claims the tables don't show or contradict were tested in Training Mode by the hub's author on 2026-12-01 (see tested)",
    "status": "community"
   },
   {
@@ -121,6 +121,36 @@
    "date": "2026-11-11",
    "what": "Meaty count: Akuma forward throw (KD +28), forward dash (19 frames), Crouch MK buffered one frame before the dash ended came out with no idle frame and was −4 on block, so it hit on its third active frame (frame 29 = N + 1). The opponent can be hit from frame N + 1 and not before.",
    "where": "adv-oki"
+  },
+  {
+   "date": "2026-12-01",
+   "what": "Zangief_bolado lesson: a jab canceled into Drive Rush still gives the Drive Rush when the jab whiffs, spending 3 bars; with 5MP the Drive Rush cancel only comes out if the move connects. Tested by the hub's author.",
+   "where": "footsies"
+  },
+  {
+   "date": "2026-12-01",
+   "what": "Zangief_bolado lesson: walking forward under a crossing jump and inputting the Hadoken motion backward gives a side-corrected Shoryuken anti-air. Tested by the hub's author.",
+   "where": "footsies"
+  },
+  {
+   "date": "2026-12-01",
+   "what": "Zangief_bolado lesson: Akuma's 5MK reaches farther than his 2MK (FAT's range column says the opposite; flagged on Akuma's 5MK). Tested by the hub's author.",
+   "where": "footsies"
+  },
+  {
+   "date": "2026-12-01",
+   "what": "Zangief_bolado lesson: Akuma walks fast enough to walk into the opponent's space once they stop pressing buttons. Tested by the hub's author.",
+   "where": "footsies"
+  },
+  {
+   "date": "2026-12-01",
+   "what": "Zangief_bolado lesson: even with the faster Parry Drive Rush input there is a small twitch before the dash that trained players can react to. Tested by the hub's author.",
+   "where": "footsies"
+  },
+  {
+   "date": "2026-12-01",
+   "what": "Zangief_bolado lesson: M. Bison's 5MK has much more reach than Ken's moves (FAT's range column shows about the same reach as Ken's 5MK; flagged on Bison's 5MK). Tested by the hub's author.",
+   "where": "footsies"
   }
  ],
  "flags": {

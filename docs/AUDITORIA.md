@@ -131,12 +131,6 @@ Nenhum valor foi alterado sem confirmação da fonte. Cada linha abaixo aparece 
      - os nomes em português das páginas e dos menus;
      - quem fica encurralado ao reiniciar com esquerda ou direita, e o que faz reiniciar sem direção;
      - o que só uma fonte descreve: LB + RB voltar para Basic Settings; até 5 frames de atraso de input; o dummy usar Drive Reversal; o reinício restaurar recursos de personagem (latas da Kimberly); a escolha de cenário e de cor no treino; o "Command Completion Display"; um exercício pronto mudar as suas configurações.
-   - da aula do Zangief_bolado (01/12/2026, seção 27):
-     - se um jab cancelado em Drive Rush que erra solta o Drive Rush mesmo assim e gasta 3 barras, e se com o 5MP o cancel só sai quando o golpe encosta (as fontes dizem que o cancel em Drive Rush é no hit ou no block);
-     - o Shoryuken com correção automática de lado, andando por baixo do pulo e fazendo o comando do Hadoken para trás;
-     - o alcance do 5MK e do 2MK do Akuma: a aula diz que o 5MK alcança mais; a tabela (FAT) diz 1,23 contra 1,473;
-     - a velocidade de caminhada do Akuma comparada com a de outros personagens (a aula diz que é maior; nenhuma fonte acessível confirmou);
-     - a pequena animação de início do Drive Rush feito com o input mais rápido, que a aula diz que dá para reagir.
 
 ## 8. Recomendações
 
@@ -530,7 +524,7 @@ Só apresentação; nenhum texto ou número do conteúdo mudou.
 
 ## 27. Aula do Zangief_bolado sobre neutro com o Akuma (01/12/2026)
 
-O usuário trouxe um resumo de uma aula do Zangief_bolado no YouTube (https://www.youtube.com/watch?v=N27B0EPYo0I). Cada afirmação foi comparada com as tabelas do hub e com outras fontes; os números citados no site vêm das tabelas (Capcom e FAT), não do vídeo. A data de publicação do vídeo não foi conferida: a página do YouTube não abre por acesso automático, então o site usa a data em que a aula entrou no hub.
+O usuário trouxe um resumo de uma aula do Zangief_bolado no YouTube (https://www.youtube.com/watch?v=N27B0EPYo0I), publicada em 01/12/2026 segundo o autor do hub (a página do YouTube não abre por acesso automático). Cada afirmação foi comparada com as tabelas do hub e com outras fontes; os números citados no site vêm das tabelas (Capcom e FAT), não do vídeo.
 
 **Entraram:**
 - **Sistema Drive, Drive Rush:** o input mais rápido do Drive Rush do Parry (frente, depois frente + MP+MK). Três fontes concordam: Destructoid, Sportskeeda e Gameranx (a postura de parry drena a barra e atrasa o dash). Isto é dado, não opinião.
@@ -544,14 +538,16 @@ O usuário trouxe um resumo de uma aula do Zangief_bolado no YouTube (https://ww
 - **Guia do Akuma:** uma dica marcada como visão de jogador resume os níveis de whiff punish e aponta para a seção de Footsies; o vídeo entrou nas fontes do guia.
 - **Fontes:** o vídeo, as três fontes do input do Drive Rush e as três páginas da Red Bull entraram em `data/sources.js`.
 
-**Ficaram de fora:**
-- "O 5MK do Akuma alcança mais que o 2MK e, se errar, deixa mais exposto": a tabela diz o contrário (alcance 1,23 contra 1,473; recovery 15 contra 19). Foi para a lista de testes.
-- "Frente + soco médio é um poke que pune quem avança e gera Counter Hit": o 6MP do Akuma é o Skull Splitter, um overhead com 20 frames de startup, o que não combina com a descrição. Provável troca de golpe no resumo; fica de fora até o autor do hub confirmar qual golpe a aula usa.
-- "O Akuma anda mais rápido": sem fonte acessível (a SuperCombo bloqueia a leitura automática e o Ultimate Frame Data tirou o SF6 do ar a pedido da Capcom). Foi para a lista de testes.
-- "O 5MK do M. Bison tem muito mais alcance que os golpes do Ken": pela tabela, 1,729 contra 1,73 do 5MK do Ken; só passa o 2MK do Ken (1,46). O site cita os números da tabela, não a frase.
-- "Um jab cancelado em Drive Rush que erra solta o Drive Rush mesmo assim e gasta 3 barras; com o 5MP, o cancel só sai se o golpe acertar": Hotspawn, Red Bull e a SuperCombo dizem que o cancel em Drive Rush é no hit ou no block. Fontes em conflito com a aula; foi para a lista de testes. O site mantém só o custo de 3 barras.
-- "Andar por baixo do pulo e fazer o comando do Hadoken para trás corrige o Shoryuken para o outro lado": sem fonte. O site só menciona que a aula ensina o truque e que ele está na lista de testes.
+**Na primeira passada, ficaram de fora; depois, confirmadas no treino (01/12/2026).** Seis afirmações não tinham fonte ou contradiziam as tabelas. O autor do hub testou todas no Modo Treino em 01/12/2026, e a aula estava certa. Elas entraram no capítulo Footsies marcadas como "confirmado no treino" e foram registradas em `data/sources.js` (`tested`):
+- Um jab cancelado em Drive Rush que erra solta o Drive Rush mesmo assim e gasta 3 barras; com o 5MP, o cancel só sai se o golpe encostar. Hotspawn, Red Bull e a SuperCombo descrevem o cancel em Drive Rush no hit ou no block; o teste no jogo prevalece para este caso.
+- Andar para frente por baixo do pulo e fazer o comando do Hadoken para trás corrige o lado e sai o Shoryuken.
+- O 5MK do Akuma alcança mais que o 2MK. A coluna de alcance do FAT diz o contrário (1,23 contra 1,473): o 5MK do Akuma ganhou a marcação "fontes divergem", e a tabela mantém os números do FAT.
+- O Akuma anda rápido o bastante para invadir o espaço do oponente (a aula diz "velocidade de caminhada superior"; nenhuma fonte escrita acessível traz o número).
+- Mesmo com o input mais rápido, o Drive Rush tem uma pequena tremida antes de disparar, e dá para reagir a ela.
+- O 5MK do M. Bison tem muito mais alcance que os golpes do Ken. A coluna de alcance do FAT mostra quase o mesmo alcance do 5MK do Ken (1,729 contra 1,73): o 5MK do Bison ganhou a marcação "fontes divergem", e a tabela mantém os números do FAT.
 
-**Verificação:** `python3 build.py` e `node tests/run.mjs` (30 de 30) depois de cada etapa; a seção nova foi conferida no navegador nos dois idiomas.
+**Ainda de fora:** "frente + soco médio é um poke que pune quem avança e gera Counter Hit". Na tabela do Akuma, frente + soco médio (6MP) é o Skull Splitter, overhead com 20 frames de startup. O autor do hub confirma que o overhead é lento e não serve de poke, e que o golpe da aula é um poke; falta identificar qual golpe é, para citar os números certos.
 
-**A testar no jogo:** ver Problemas não resolvidos, item 9.
+**Divergência com o FAT a investigar:** nos dois casos de alcance, o teste no jogo contradiz a coluna de alcance do FAT. Vale descobrir o que essa coluna mede antes de confiar nela para comparar pokes.
+
+**Verificação:** `python3 build.py` e `node tests/run.mjs` (30 de 30) depois de cada etapa; a seção nova e as duas marcações foram conferidas no navegador nos dois idiomas.
