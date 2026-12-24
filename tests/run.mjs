@@ -514,6 +514,68 @@ await test('layout: no horizontal overflow on phone, tablet and desktop', async 
   eq(bad, [], 'overflow');
 });
 
+await test('layout: every chapter fits a 320 px phone and a tablet, in both languages', async () => {
+  const bad = [];
+  for (const w of [320, 820]) {
+    const page = await newPage(w);
+    await open(page);
+    bad.push(...await page.evaluate(async w => {
+      const out = [];
+      for (const l of ['pt', 'en']) { setLang(l); for (const id of ORDER) { show(id); await new Promise(r => setTimeout(r, 20)); if (document.documentElement.scrollWidth > w) out.push(w + l + id); } }
+      return out;
+    }, w));
+    await page.close();
+  }
+  eq(bad, [], 'overflow');
+});
+await test('cover: five modules, each one opens its chapter', async page => {
+  await open(page);
+  const r = await page.evaluate(() => [...document.querySelectorAll('.tile')].map(t => { t.click(); return [t.dataset.group, current === t.dataset.go, GROUP[current] === t.dataset.group]; }));
+  eq(r, [['path', true, true], ['training', true, true], ['advanced', true, true], ['archive', true, true], ['roster', true, true]], 'modules');
+});
+await test('menu: one group open, no scrollbar of its own, collapses and remembers it', async page => {
+  await page.setViewportSize({ width: 1366, height: 650 });
+  await open(page);
+  const r = await page.evaluate(() => {
+    const list = document.getElementById('side-list'), out = [];
+    document.querySelectorAll('.group-head').forEach(h => {
+      if (h.parentNode.classList.contains('collapsed')) h.click();
+      out.push([document.querySelectorAll('.group:not(.collapsed)').length, list.scrollHeight <= list.clientHeight + 1]);
+    });
+    return out;
+  });
+  eq(r, Array(5).fill([1, true]), 'open groups and scroll');
+  await page.click('#side-toggle');
+  await page.reload(); await page.waitForFunction(() => typeof setLang === 'function');
+  ok(await page.evaluate(() => document.documentElement.classList.contains('side-mini') && document.getElementById('side-toggle').getAttribute('aria-expanded') === 'false'), 'collapsed menu kept');
+  await page.evaluate(() => document.querySelector('.group[data-group="archive"] .group-head').click());
+  ok(await page.evaluate(() => !document.documentElement.classList.contains('side-mini') && !document.querySelector('.group[data-group="archive"]').classList.contains('collapsed')), 'a portrait reopens the menu on its group');
+});
+await test('phone: the menu is a drawer that locks the page and gives the focus back', async () => {
+  const page = await newPage(390);
+  await open(page, '#footsies'); await page.waitForTimeout(200);
+  await page.click('#open-menu');
+  eq(await page.evaluate(() => [sidebar.classList.contains('open'), main.inert, sidebar.contains(document.activeElement)]), [true, true, true], 'open');
+  await page.keyboard.press('Escape');
+  eq(await page.evaluate(() => [sidebar.classList.contains('open'), main.inert, document.activeElement.id]), [false, false, 'open-menu'], 'closed');
+  await page.close();
+});
+await test('reading: page index follows the language and the scroll, progress reaches 100%', async page => {
+  await open(page, '#footsies');
+  const r = await page.evaluate(async () => {
+    document.documentElement.style.scrollBehavior = 'auto';
+    const wait = () => new Promise(r => setTimeout(r, 150)), list = document.getElementById('onpage-list'), out = {};
+    setLang('pt'); const pt = list.textContent; setLang('en'); out.lang = pt !== list.textContent;
+    out.same = list.children.length === resumeHeads('footsies').length;
+    resumeHeads('footsies')[4].scrollIntoView({ block: 'start', behavior: 'instant' }); await wait();
+    out.at = [...list.querySelectorAll('a')].findIndex(a => a.getAttribute('aria-current') === 'true');
+    window.scrollTo({ top: document.body.scrollHeight, behavior: 'instant' }); await wait();
+    out.pct = document.getElementById('onpage-pct').textContent;
+    return out;
+  });
+  eq(r, { lang: true, same: true, at: 4, pct: '100%' }, 'index');
+});
+
 await browser.close(); server.close();
 if (pageErrors.length) { results.push(['no JavaScript errors', false, pageErrors.slice(0, 5).join(' | ')]); console.log('FAIL  no JavaScript errors\n      ', pageErrors.slice(0, 5).join('\n       ')); }
 else { results.push(['no JavaScript errors', true]); console.log('ok    no JavaScript errors'); }

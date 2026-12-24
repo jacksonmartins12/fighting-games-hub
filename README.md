@@ -39,6 +39,25 @@ Acesse a versão publicada no GitHub Pages ou abra `index.html` no navegador. O 
 | `img/` | Imagens. |
 | `sw.js`, `manifest.webmanifest` | Fazem o hub abrir sem internet e ser instalável no celular. O `sw.js` é **gerado pelo `build.py`** a partir de `src/sw.template.js`. |
 
+### Visual
+
+O `assets/css/hub.css` é o sistema de design, em partes numeradas: tokens, base, controles, capa, leitor, tipografia, caixas, tabelas, ferramentas e telas. Cores, raios, sombras e movimento ficam nos tokens do topo; mude lá, não no componente. A cor do módulo é sempre `--tone`.
+
+Tipos de caixa para usar nos capítulos (o rótulo e o ícone entram sozinhos, nos dois idiomas):
+
+| Classe | Uso |
+| --- | --- |
+| `card success` | Informação importante (Ponto-chave) |
+| `card warning` | Atenção |
+| `card critical` | Alerta (Crítico) |
+| `card concept` | Conceito fundamental |
+| `card example` | Exemplo (Na prática) |
+| `card tip` | Dica |
+| `card drill` | Exercício |
+| `details.gt-math` | Conteúdo avançado |
+| `deep-dive` | Subtópico explicado a fundo |
+| `example-box` | Cenário linha a linha |
+
 Depois de editar qualquer arquivo em `src/`, `i18n/` ou `data/chars/`, rode:
 
 ```

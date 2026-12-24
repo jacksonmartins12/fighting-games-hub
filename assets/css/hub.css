@@ -102,6 +102,7 @@ body {
   font: 400 var(--step-0)/1.75 var(--body);
   padding-inline: var(--gutter);
   padding-block: 0 56px;
+  overflow-wrap: break-word;
   -webkit-font-smoothing: antialiased;
 }
 img { max-width: 100%; height: auto; display: block; }
@@ -205,7 +206,7 @@ mark { background: color-mix(in srgb, var(--gold) 40%, transparent); color: inhe
 }
 .resume[hidden] { display: none; }
 .resume:hover { border-color: var(--line-hover); }
-.resume-l { font: var(--label); letter-spacing: 0.1em; text-transform: uppercase; color: var(--crimson); }
+.resume-l { font: var(--label); letter-spacing: 0.1em; text-transform: uppercase; color: color-mix(in srgb, var(--crimson) 86%, #fff); }
 .resume-t { font-size: 1rem; line-height: 1.4; overflow-wrap: anywhere; }
 .resume::after, .tile-go {
   content: ""; width: 18px; height: 18px; background: var(--ink-soft); transition: transform var(--ease), background var(--ease);
@@ -235,7 +236,7 @@ mark { background: color-mix(in srgb, var(--gold) 40%, transparent); color: inhe
 .tile-body b { font: 400 1.25rem/1.2 var(--display); }
 .tile-blurb { font-size: 0.94rem; line-height: 1.55; color: var(--ink-soft); }
 .tile-foot { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-top: auto; padding-top: 8px; }
-.tile small { font: var(--label); letter-spacing: 0.06em; text-transform: uppercase; color: var(--tone); }
+.tile small { font: var(--label); letter-spacing: 0.06em; text-transform: uppercase; color: color-mix(in srgb, var(--tone) 86%, #fff); }   /* small coloured text is lightened to keep a 4.5:1 contrast on cards */
 .tile-go { flex: none; }
 .tile:hover, .tile:focus-visible { border-color: var(--tone); box-shadow: var(--lift); transform: translateY(-3px); }
 .tile:hover .tile-art img { transform: scale(1.05); }
@@ -290,7 +291,7 @@ mark { background: color-mix(in srgb, var(--gold) 40%, transparent); color: inhe
   position: relative; display: flex; align-items: baseline; gap: 9px; width: 100%; text-align: left; background: none; border: 0;
   border-radius: 0 var(--r-s) var(--r-s) 0; padding: 5px 10px 5px 14px; font-size: 0.94rem; line-height: 1.5; font-weight: 500; color: var(--ink-soft); cursor: pointer; transition: color var(--ease), background var(--ease);
 }
-.chap .n { font: 500 0.7rem var(--mono); font-variant-numeric: tabular-nums; color: var(--tone); }
+.chap .n { font: 500 0.7rem var(--mono); font-variant-numeric: tabular-nums; color: color-mix(in srgb, var(--tone) 86%, #fff); }
 .chap .lbl { flex: 1; min-width: 0; }
 .chap .qs { font: 500 0.66rem var(--mono); font-variant-numeric: tabular-nums; color: var(--ok); }
 .chap:hover { color: var(--ink); background: var(--button); }
@@ -382,7 +383,7 @@ h4 { font: 700 1.16rem/1.45 var(--body); margin: 28px 0 10px; text-wrap: balance
 h5 { font: 700 1.02rem/1.45 var(--body); margin: 20px 0 8px; }
 h4, h5, section [id] { scroll-margin-top: 20px; }
 p { margin-bottom: 16px; }
-.content p, .content li, .content dd { max-width: var(--measure); }
+:where(.content) :is(p, li, dd) { max-width: var(--measure); }
 ul, ol { padding-left: 1.35em; margin: 0 0 18px; }
 li { margin-bottom: 8px; padding-left: 0.2em; }
 li::marker { color: var(--tone); }
@@ -445,7 +446,7 @@ li > ul, li > ol { margin: 8px 0 4px; }
   border-radius: var(--r-s); padding: 20px 24px; margin: 24px 0; white-space: pre-wrap; overflow-x: auto;
 }
 .formula { font: 0.95rem/1.6 var(--mono); background: color-mix(in srgb, var(--tone) 9%, var(--panel)); border-left: 4px solid var(--tone); border-radius: 0 var(--r-s) var(--r-s) 0; padding: 14px 18px; margin: 18px 0; overflow-x: auto; }
-.content p.formula { max-width: none; }
+p.formula { max-width: none; }
 
 /* ---------- 8 Tables, lists and diagrams ---------- */
 .table-wrap { overflow-x: auto; margin: 24px 0; border: 1px solid var(--rule); border-radius: var(--r-m); background: var(--sheet); scrollbar-width: thin; scrollbar-color: var(--line-hover) transparent; }
@@ -690,7 +691,7 @@ dd { color: var(--ink-soft); margin-top: 2px; }
 .upc small { display: block; font: 500 0.68rem var(--mono); letter-spacing: 0.08em; text-transform: uppercase; color: var(--tone); margin: 2px 0 6px; }
 .upc p { font-size: 0.9rem; color: var(--ink-soft); margin: 0; }
 
-.cg-back { margin: 18px 0 6px; }
+.cg-back { margin: 18px 0 20px; }
 .cg-head {
   display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 18px; align-items: center;
   border-bottom: 1px solid var(--rule); padding-bottom: 18px; margin-bottom: 8px;
@@ -989,9 +990,9 @@ dd { color: var(--ink-soft); margin-top: 2px; }
   /* the menu becomes a drawer */
   .sidebar {
     position: fixed; inset: 0 auto 0 0; width: min(88vw, 340px); max-height: none; z-index: 30; border-width: 0 1px 0 0; border-radius: 0;
-    padding: env(safe-area-inset-top, 0px) 0 env(safe-area-inset-bottom, 0px); transform: translateX(-102%); visibility: hidden; transition: transform 0.24s ease, visibility 0.24s;
+    padding: env(safe-area-inset-top, 0px) 0 env(safe-area-inset-bottom, 0px); transform: translateX(-102%); visibility: hidden; transition: transform 0.24s ease, visibility 0s 0.24s;
   }
-  .sidebar.open { transform: none; visibility: visible; }
+  .sidebar.open { transform: none; visibility: visible; transition: transform 0.24s ease; }   /* visible at once, so the focus can move in */
   .menu-open { overflow: hidden; }
   .scrim { position: fixed; inset: 0; z-index: 25; background: rgba(0, 0, 0, 0.6); }
   .side-list { flex: 1; }
@@ -1002,7 +1003,9 @@ dd { color: var(--ink-soft); margin-top: 2px; }
   h3, h4, h5, section [id] { scroll-margin-top: 76px; }
   /* wide tables keep their first column in view while they scroll sideways */
   .table-wrap tr > :first-child:not([colspan]) { position: sticky; left: 0; z-index: 1; max-width: 42vw; overflow-wrap: anywhere; box-shadow: 1px 0 0 var(--rule); }
-  .ft-table td:first-child, .pf-table td:first-child { min-width: 118px; }
+  .ft-table td:first-child, .pf-table td:first-child { min-width: 148px; }
+  .ft-tag { white-space: normal; margin-left: 0; }
+  .chip, .cg-jump-b, .qq-opt, .scope-note > summary { min-height: 44px; }
   .ft-table tr.ft-flagged td:first-child { box-shadow: inset 3px 0 0 var(--warn), 1px 0 0 var(--rule); }
 }
 @media (max-width: 760px) {
