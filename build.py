@@ -65,18 +65,19 @@ def build():
         return ''.join('<span class="l-%s" lang="%s">%s · %s</span>' % (l, code, I18N[l]['nav.' + word], I18N[l]['group.' + g]) for l, code in LANGS)
 
     # sidebar
-    side = ['<aside class="sidebar" id="sidebar" aria-label="Chapters">', expand(read('src/sidebar-top.html').rstrip('\n'))]
+    side = ['<aside class="sidebar" id="sidebar" aria-label="Chapters" data-i18n-aria="ui.chapters">', expand(read('src/sidebar-top.html').rstrip('\n')), '<nav class="side-list" id="side-list" aria-label="Chapters" data-i18n-aria="ui.chapters">']
     first = chapters[0]['id']
     for g in site['groups']:
         side.append('<div class="group" data-group="%s">' % g['id'])
         side.append('<div class="group-head">%s<span class="k" aria-hidden="true">%s</span><span class="gt"><b>%s</b><small>%s</small></span></div>'
                     % (g['face'], g['kanji'], glabel(g['id']), expand(g['small'])))
+        side.append('<div class="group-chaps">')
         for i, c in enumerate(by_group[g['id']], 1):
             num = '<span class="n">%02d</span>' % i if g.get('numbered') else ''
             side.append('<button class="chap" type="button" data-go="%s" aria-current="%s">%s<span class="lbl">%s</span><span class="qs" data-qs="%s"></span></button>'
                         % (c['id'], 'true' if c['id'] == first else 'false', num, t('chapter.' + c['id']), c['id']))
-        side.append('</div>')
-    side.append('</aside>')
+        side.append('</div></div>')
+    side.append('</nav></aside>')
 
     # chapters
     out = []
@@ -93,7 +94,7 @@ def build():
                     cls, oc['id'], pager_label(word, oc['group']), t('chapter.' + oc['id']))
         body = ''.join('<div class="l-%s" lang="%s">%s</div>\n' % (l, code, read('src/content/%s/%s.html' % (l, c['id']))) for l, code in LANGS)
         app = c.get('app') or '<div class="quiz" data-quiz="%s"></div>' % c['id']
-        out.append('<section id="%s" data-group="%s"%s>\n%s\n%s%s\n<nav class="pager" aria-label="Chapters">%s</nav>\n</section>\n'
+        out.append('<section id="%s" data-group="%s"%s>\n%s\n%s%s\n<nav class="pager" aria-label="Chapters" data-i18n-aria="ui.pager">%s</nav>\n</section>\n'
                    % (c['id'], c['group'], ' class="active"' if n == 0 else '', tag, body, app, nav))
 
     scripts = '\n'.join('<script src="%s"></script>' % p for p in SCRIPTS)

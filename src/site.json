@@ -37,7 +37,7 @@
       "kanji": "闘",
       "face": "<span class=\"face face-logo\"><img src=\"img/sf6-emblem.webp\" width=\"256\" height=\"256\" alt=\"Street Fighter 6\"></span>",
       "plainLabel": true,
-      "small": "{{t:ui.game-module}} · {{t:ui.32-fighters}}",
+      "small": "{{t:ui.32-fighters}}",
       "numbered": false
     }
   ],

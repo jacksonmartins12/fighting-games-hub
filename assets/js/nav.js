@@ -2,12 +2,28 @@
 // ---------- menu ----------
 function openMenu() {
   sidebar.classList.add('open'); scrim.hidden = false; openBtn.setAttribute('aria-expanded', 'true');
+  root.classList.add('menu-open'); main.inert = true;
+  sideGroups(GROUP[current]);
   var cur = sidebar.querySelector('.chap[aria-current="true"]'); if (cur) cur.focus();
 }
 function closeMenu() {
   if (!sidebar.classList.contains('open')) return;
   sidebar.classList.remove('open'); scrim.hidden = true; openBtn.setAttribute('aria-expanded', 'false');
+  root.classList.remove('menu-open'); main.inert = false;
+  if (sidebar.contains(document.activeElement)) openBtn.focus({ preventScroll: true });
 }
+// desktop: the menu can shrink to a strip of portraits; the choice is kept in this browser
+var sideToggle = document.getElementById('side-toggle');
+function setSideMini(on, persist) {
+  root.classList.toggle('side-mini', on);
+  sideToggle.setAttribute('aria-expanded', on ? 'false' : 'true');
+  if (persist) LS.set('fgc-side-mini', on);
+}
+sideToggle.addEventListener('click', function () { setSideMini(!root.classList.contains('side-mini'), true); });
+document.addEventListener('click', function (e) {
+  if (!e.target.closest('[data-home]')) return;
+  closeMenu(); window.scrollTo({ top: 0, behavior: behavior });
+});
 
 // ---------- chapters ----------
 var onShow = {};   // chapter id -> function called every time that chapter is shown
@@ -20,7 +36,7 @@ function show(id, scroll, keepHash) {
   sidebar.querySelectorAll('.chap').forEach(function (b) {
     b.setAttribute('aria-current', b.getAttribute('data-go') === id ? 'true' : 'false');
   });
-  main.setAttribute('data-group', GROUP[id]);
+  reader.setAttribute('data-group', GROUP[id]); main.setAttribute('data-group', GROUP[id]);
   sideGroups(GROUP[id]);
   mTitle.textContent = tr('chapter.' + id);
   LS.set('fgc-last-chapter', id);
@@ -29,24 +45,34 @@ function show(id, scroll, keepHash) {
   if (id === 'punish') renderPunish();   // loads the two fighters it needs the first time it is shown
   if (id === 'matchup') renderMatchup();
   if (onShow[id]) onShow[id]();
+  buildIndex();
   closeMenu();
   if (scroll) reader.scrollIntoView({ behavior: behavior, block: 'start' });
 }
-// sidebar: only the current group is open; any group opens on tap, and the current chapter stays in view
+// sidebar: one group open at a time, so the menu fits the screen; the current chapter stays in view
+var sideList = document.getElementById('side-list');
 function setGroupOpen(g, on) {
   g.classList.toggle('collapsed', !on);
   var h = g.querySelector('.group-head'); if (h) h.setAttribute('aria-expanded', on ? 'true' : 'false');
 }
 function sideGroups(active) {
-  sidebar.querySelectorAll('.group').forEach(function (g) { setGroupOpen(g, g.getAttribute('data-group') === active); });
+  sidebar.querySelectorAll('.group').forEach(function (g) {
+    var on = g.getAttribute('data-group') === active;
+    setGroupOpen(g, on); g.classList.toggle('current', on);
+  });
   var cur = sidebar.querySelector('.chap[aria-current="true"]');
   if (!cur) return;
-  var s = sidebar.getBoundingClientRect(), c = cur.getBoundingClientRect();
-  if (c.top < s.top + 8 || c.bottom > s.bottom - 8) sidebar.scrollTop += c.top - s.top - s.height / 3;
+  var s = sideList.getBoundingClientRect(), c = cur.getBoundingClientRect();
+  if (c.top < s.top + 8 || c.bottom > s.bottom - 8) sideList.scrollTop += c.top - s.top - s.height / 3;
 }
 sidebar.querySelectorAll('.group-head').forEach(function (h) {
   h.setAttribute('role', 'button'); h.setAttribute('tabindex', '0'); h.setAttribute('aria-expanded', 'true');
-  function flip() { var g = h.parentNode; setGroupOpen(g, g.classList.contains('collapsed')); }
+  function flip() {
+    var g = h.parentNode, mini = root.classList.contains('side-mini') && !sidebar.classList.contains('open');
+    var on = mini || g.classList.contains('collapsed');
+    if (mini) setSideMini(false, true);
+    sidebar.querySelectorAll('.group').forEach(function (o) { setGroupOpen(o, o === g && on); });
+  }
   h.addEventListener('click', flip);
   h.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); flip(); } });
 });
@@ -73,9 +99,13 @@ function setLang(l, persist) {
   document.querySelectorAll('[data-i18n-aria]').forEach(function (i) {
     i.setAttribute('aria-label', tr(i.getAttribute('data-i18n-aria')));
   });
+  document.querySelectorAll('[data-i18n-title]').forEach(function (i) {
+    i.setAttribute('title', tr(i.getAttribute('data-i18n-title')));
+  });
   if (mTitle) mTitle.textContent = tr('chapter.' + current);
   placeWidgets();
   onLang.forEach(function (f) { try { f(); } catch (e) {} });
+  buildIndex();
   if (persist) LS.set('fgc-lang', lang);
   renderChart();
   if (dg.el) drawGauge();
@@ -121,5 +151,54 @@ document.addEventListener('click', function (e) {
   (h || reader).scrollIntoView({ behavior: behavior, block: 'start' });
 });
 onLang.push(renderResume);
+
+// ---------- page index and reading progress ----------
+var onpage = document.getElementById('onpage'), onpageList = document.getElementById('onpage-list'), onpagePct = document.getElementById('onpage-pct');
+var progressBar = document.getElementById('progress');
+var wideIndex = window.matchMedia('(min-width: 1240px)');
+var indexHeads = [];
+function buildIndex() {
+  indexHeads = resumeHeads(current);
+  var on = indexHeads.length > 2;
+  onpage.hidden = !on; reader.classList.toggle('has-index', on);
+  onpage.classList.toggle('dup', !!document.querySelector('#' + current + ' > .l-' + lang + ' .toc'));   // narrow screens: the chapter has its own contents box
+  onpageList.innerHTML = '';
+  if (on) indexHeads.forEach(function (h, i) {
+    var a = document.createElement('a'), li = document.createElement('li'), t = h.cloneNode(true);
+    t.querySelectorAll('.sf6-tag').forEach(function (x) { x.remove(); });
+    a.href = '#' + (h.id || current); a.setAttribute('data-index', i); a.textContent = t.textContent.replace(/\s+/g, ' ').trim();
+    li.appendChild(a); onpageList.appendChild(li);
+  });
+  onpage.open = wideIndex.matches;
+  trackReading();
+}
+wideIndex.addEventListener('change', function () { onpage.open = wideIndex.matches; });
+onpageList.addEventListener('click', function (e) {
+  var a = e.target.closest('[data-index]'); if (!a) return;
+  e.preventDefault(); e.stopPropagation();
+  if (!wideIndex.matches) onpage.open = false;
+  var h = indexHeads[+a.getAttribute('data-index')]; if (h) h.scrollIntoView({ behavior: behavior, block: 'start' });
+});
+var trackFrame = 0;
+function trackReading() {
+  trackFrame = 0;
+  var r = main.getBoundingClientRect(), span = r.height - window.innerHeight, p = span > 0 ? Math.min(1, Math.max(0, -r.top / span)) : (r.bottom <= window.innerHeight ? 1 : 0);
+  progressBar.style.transform = 'scaleX(' + p.toFixed(4) + ')';
+  onpagePct.textContent = Math.round(p * 100) + '%';
+  if (onpage.hidden) return;
+  var at = 0;
+  indexHeads.forEach(function (h, i) { if (h.getBoundingClientRect().top < 140) at = i; });
+  if (p === 1) at = indexHeads.length - 1;
+  var links = onpageList.querySelectorAll('a');
+  for (var i = 0; i < links.length; i++) {
+    if (i === at && links[i].getAttribute('aria-current') !== 'true') {
+      links[i].setAttribute('aria-current', 'true');
+      if (wideIndex.matches) { var b = onpageList, o = links[i].offsetTop - b.offsetTop; if (o < b.scrollTop + 40 || o > b.scrollTop + b.clientHeight - 60) b.scrollTop = o - b.clientHeight / 2; }
+    } else if (i !== at) links[i].removeAttribute('aria-current');
+  }
+}
+function queueTrack() { if (!trackFrame) trackFrame = requestAnimationFrame(trackReading); }
+window.addEventListener('scroll', queueTrack, { passive: true });
+window.addEventListener('resize', queueTrack);
 window.addEventListener('pagehide', saveSpot);
 document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'hidden') saveSpot(); });

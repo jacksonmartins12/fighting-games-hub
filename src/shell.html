@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="description" content="Fighting game study guide: universal fundamentals, training plans, other fighting game families and an in-depth Street Fighter 6 module. English and Brazilian Portuguese.">
 <meta name="author" content="Jackson">
-<meta name="theme-color" content="#121212">
+<meta name="theme-color" content="#101116">
 <link rel="canonical" href="https://jacksonmartins12.github.io/fighting-games-hub/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Jackson's Hub">
@@ -33,61 +33,60 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Yuji+Syuku&text=%E9%81%93%E9%8D%9B%E5%A4%A9%E6%8B%B3%E9%97%98&display=swap">
 <link rel="stylesheet" href="assets/css/hub.css">
 <!--body-start-->
-<header class="hero">
-  <div class="hero-text">
-    <div class="hero-top"><p class="eyebrow">{{chapters:all}}</p><div class="hero-tools"><button class="open-search" type="button" data-search-open>{{t:search.open}}<kbd aria-hidden="true">/</kbd></button><div class="lang-switch" role="group" aria-label="Language / Idioma"><button type="button" data-lang-set="pt" aria-pressed="false">PT</button><button type="button" data-lang-set="en" aria-pressed="true">EN</button></div></div></div>
-    <h1>Jackson&rsquo;s <span class="hl">Hub</span></h1>
-    <p class="lede">{{t:ui.from-your-first-blocked-jump-in}}</p>
-    <p class="frame-note">{{t:ui.1-frame-1-60-s-16}}</p>
-    <button class="resume" type="button" hidden data-resume><span class="resume-l">{{t:ui.resume}}</span><span class="resume-t"></span></button>
-    <div class="select">
-      <p class="select-label">{{t:ui.choose-your-path}}</p>
-<button class="tile" type="button" data-group="path" data-go="intro">
-<span class="face"><img src="img/ryu.webp" width="200" height="200" alt="Ryu"></span>
-<span class="tile-text"><span class="tile-top"><span class="k" aria-hidden="true">道</span><b>{{t:ui.the-path}}</b></span>
-<span class="tile-blurb">{{t:ui.learn-fighting-games-in-order-from}}</span>
-<small>{{t:ui.learn}} · {{chapters:path}} · Ryu</small></span>
-</button>
-<button class="tile" type="button" data-group="training" data-go="training">
-<span class="face"><img src="img/ken.webp" width="200" height="200" alt="Ken"></span>
-<span class="tile-text"><span class="tile-top"><span class="k" aria-hidden="true">鍛</span><b>{{t:ui.the-training}}</b></span>
-<span class="tile-blurb">{{t:ui.weekly-plans-lab-drills-self-diagnosis}}</span>
-<small>{{t:ui.practice}} · {{chapters:training}} · Ken</small></span>
-</button>
-<button class="tile" type="button" data-group="advanced" data-go="adv-data">
-<span class="face"><img src="img/gouken.webp" width="200" height="200" alt="Gouken"></span>
-<span class="tile-text"><span class="tile-top"><span class="k" aria-hidden="true">極</span><b>{{t:group.advanced}}</b></span>
-<span class="tile-blurb">{{t:ui.advanced-blurb}}</span>
-<small>{{t:ui.go-deeper}} · {{chapters:advanced}} · Gouken</small></span>
-</button>
-<button class="tile" type="button" data-group="archive" data-go="visual-map">
-<span class="face"><img src="img/akuma.webp" width="200" height="200" alt="Akuma"></span>
-<span class="tile-text"><span class="tile-top"><span class="k" aria-hidden="true">天</span><b>{{t:ui.the-archive}}</b></span>
-<span class="tile-blurb">{{t:ui.other-fighting-game-families-3d-fighters}}</span>
-<small>{{t:ui.reference}} · {{chapters:archive}} · Akuma</small></span>
-</button>
-<button class="tile" type="button" data-group="roster" data-go="drive">
-<span class="face face-logo"><img src="img/sf6-emblem.webp" width="256" height="256" alt="Street Fighter 6"></span>
-<span class="tile-text"><span class="tile-top"><span class="k" aria-hidden="true">闘</span><b>Street Fighter 6</b></span>
-<span class="tile-blurb">{{t:ui.the-game-module-the-drive-system}}</span>
-<small>{{t:ui.game-module}} · {{chapters:roster}} · {{t:ui.32-fighters}}</small></span>
-</button>
+<header class="hero" id="cover">
+  <div class="hero-top"><p class="eyebrow">{{chapters:all}}</p><div class="hero-tools"><button class="open-search" type="button" data-search-open><span>{{t:search.open}}</span><kbd aria-hidden="true">/</kbd></button><div class="lang-switch" role="group" aria-label="Language / Idioma"><button type="button" data-lang-set="pt" aria-pressed="false">PT</button><button type="button" data-lang-set="en" aria-pressed="true">EN</button></div></div></div>
+  <div class="hero-stage">
+    <div class="hero-text">
+      <h1>Jackson&rsquo;s <span class="hl">HUB</span></h1>
+      <p class="lede">{{t:ui.from-your-first-blocked-jump-in}}</p>
+      <p class="frame-note">{{t:ui.1-frame-1-60-s-16}}</p>
+      <button class="resume" type="button" hidden data-resume><span class="resume-l">{{t:ui.resume}}</span><span class="resume-t"></span></button>
+    </div>
+    <div class="hero-art">
+      <span class="hero-kanji" aria-hidden="true">拳</span>
+      <img src="img/trio.webp" width="1500" height="773" fetchpriority="high" alt="Akuma, Ryu and Ken drawn in the ink-sketch style of Street Fighter III">
     </div>
   </div>
-  <div class="hero-art">
-    <span class="hero-kanji" aria-hidden="true">拳</span>
-    <img src="img/trio.webp" width="1500" height="773" alt="Akuma, Ryu and Ken drawn in the ink-sketch style of Street Fighter III">
+  <div class="select">
+    <p class="select-label">{{t:ui.choose-your-path}}</p>
+    <div class="tiles">
+    <button class="tile" type="button" data-group="path" data-go="intro">
+      <span class="tile-art"><span class="k" aria-hidden="true">道</span><img src="img/ryu.webp" width="200" height="200" alt="Ryu"></span>
+      <span class="tile-body"><b>{{t:ui.the-path}}</b><span class="tile-blurb">{{t:ui.learn-fighting-games-in-order-from}}</span><span class="tile-foot"><small>{{t:ui.learn}} · {{chapters:path}}</small><i class="tile-go" aria-hidden="true"></i></span></span>
+    </button>
+    <button class="tile" type="button" data-group="training" data-go="training">
+      <span class="tile-art"><span class="k" aria-hidden="true">鍛</span><img src="img/ken.webp" width="200" height="200" alt="Ken"></span>
+      <span class="tile-body"><b>{{t:ui.the-training}}</b><span class="tile-blurb">{{t:ui.weekly-plans-lab-drills-self-diagnosis}}</span><span class="tile-foot"><small>{{t:ui.practice}} · {{chapters:training}}</small><i class="tile-go" aria-hidden="true"></i></span></span>
+    </button>
+    <button class="tile" type="button" data-group="advanced" data-go="adv-data">
+      <span class="tile-art"><span class="k" aria-hidden="true">極</span><img src="img/gouken.webp" width="200" height="200" alt="Gouken"></span>
+      <span class="tile-body"><b>{{t:group.advanced}}</b><span class="tile-blurb">{{t:ui.advanced-blurb}}</span><span class="tile-foot"><small>{{t:ui.go-deeper}} · {{chapters:advanced}}</small><i class="tile-go" aria-hidden="true"></i></span></span>
+    </button>
+    <button class="tile" type="button" data-group="archive" data-go="visual-map">
+      <span class="tile-art"><span class="k" aria-hidden="true">天</span><img src="img/akuma.webp" width="200" height="200" alt="Akuma"></span>
+      <span class="tile-body"><b>{{t:ui.the-archive}}</b><span class="tile-blurb">{{t:ui.other-fighting-game-families-3d-fighters}}</span><span class="tile-foot"><small>{{t:ui.reference}} · {{chapters:archive}}</small><i class="tile-go" aria-hidden="true"></i></span></span>
+    </button>
+    <button class="tile" type="button" data-group="roster" data-go="drive">
+      <span class="tile-art logo"><span class="k" aria-hidden="true">闘</span><img src="img/sf6-emblem.webp" width="256" height="256" alt="Street Fighter 6"></span>
+      <span class="tile-body"><b>Street Fighter 6</b><span class="tile-blurb">{{t:ui.the-game-module-the-drive-system}}</span><span class="tile-foot"><small>{{t:ui.game-module}} · {{chapters:roster}} · {{t:ui.32-fighters}}</small><i class="tile-go" aria-hidden="true"></i></span></span>
+    </button>
+    </div>
   </div>
 </header>
 
-<div class="reader" id="reader">
+<div class="reader" id="reader" data-group="path">
+  <div class="progress" aria-hidden="true"><i id="progress"></i></div>
   <div class="mbar">
     <button class="open-menu" id="open-menu" type="button" aria-controls="sidebar" aria-expanded="false">{{t:ui.chapters}}</button>
     <span class="mbar-title" id="mbar-title">Introduction</span>
-    <button class="open-search" type="button" data-search-open>{{t:search.open}}<kbd aria-hidden="true">/</kbd></button>
+    <button class="open-search" type="button" data-search-open><span>{{t:search.open}}</span><kbd aria-hidden="true">/</kbd></button>
   </div>
   <div class="scrim" id="scrim" hidden></div>
 {{sidebar}}
+  <details class="onpage" id="onpage" hidden>
+    <summary><span>{{t:ui.on-this-page}}</span><span class="onpage-pct" id="onpage-pct" aria-hidden="true"></span></summary>
+    <ol id="onpage-list"></ol>
+  </details>
   <main class="content" id="content" data-group="path">
 {{chapters}}<footer>
 <p class="credit">{{t:ui.created-and-maintained-by-jackson}}</p>

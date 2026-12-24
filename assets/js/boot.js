@@ -60,6 +60,8 @@ function routeHash(initial) {
 }
 routeHash(true);
 renderResume();
+reader.setAttribute('data-group', GROUP[current]);
+setSideMini(LS.get('fgc-side-mini') === true, false);
 sideGroups(GROUP[current]);
 window.addEventListener('hashchange', function () { routeHash(false); });
 initCloud();

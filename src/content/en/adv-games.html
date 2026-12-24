@@ -36,7 +36,7 @@
 
 <p>Sometimes the table has an answer that's best no matter what the other side does. Then there's nothing to guess: that side should do it every time, and the other side can't fix it by mixing. Game theory calls that cell a <strong>saddle point</strong>.</p>
 
-<div class="card">
+<div class="card example">
     <h4>Example: oki with no answer to the reversal</h4>
     <p>You have a meaty strike, a throw and a shimmy. The opponent can block, tech, or use OD Shoryuken, which Ryu's table in this hub lists at 1,600 damage and fully invincible on frames 1–8. As the hub's <a href="#adv-defense-table">table of defensive options</a> says, an invincible reversal beats strikes, throws and shimmies alike: on wakeup, the shimmy is still walking forward when it comes out. So the reversal costs you 1,600 whatever you pick. The defender should reversal every time, and no mix of your three options changes that. Load "Oki with no answer to the reversal" in the solver to see it.</p>
     <p>The fix isn't a better mix of the same options. It's a new option that beats the reversal: blocking and waiting (the bait). A blocked OD Shoryuken is −40 and gets punished. The four-option example below adds it.</p>
@@ -63,7 +63,7 @@
 
 <p>This leads to the most surprising rule in the chapter: <strong>how often you should use each option depends on the opponent's payoffs, not yours.</strong> Your mix is whatever makes their answers equally good, so if your throw starts doing more damage, it's the defender who has to change (tech more), and your own throw frequency can go <em>down</em>. The <a href="#gt-continuation">throw loop</a> below shows exactly that.</p>
 
-<div class="card">
+<div class="card example">
     <h4>Example: strike or throw</h4>
     <p>In the table at the top of the chapter, the solver says: strike 40% of the time and throw 60%; the defender should block 60% and tech 40%; and the situation is worth <strong>720</strong> per knockdown.</p>
     <p>Check it against the defender's mix. Your strike earns 1,800 whenever they tech, 40% of the time: 720 on average. Your throw earns 1,200 whenever they block, 60% of the time: also 720. Both of your options earn the same, so no read of yours beats their mix. The same check from their side: against your 40/60, blocking gives up 60% × 1,200 = 720, and teching gives up 40% × 1,800 = 720.</p>
@@ -112,7 +112,7 @@
 
 <p>A cell rarely ends the exchange. A blocked meaty keeps you on offense; a throw gives another knockdown and another oki; a teched throw resets to something close to neutral. What a cell is really worth is its damage <strong>plus what the next situation is worth</strong>. When a result leads straight back to the same situation, like a throw that sets up the same oki again (a throw loop), tick ↻ on that cell and the solver adds that in for you.</p>
 
-<div class="card">
+<div class="card example">
     <h4>Example: a throw loop</h4>
     <p>Take the strike-or-throw table and suppose your throw puts them right back in the same oki (load "Strike or throw, with a throw loop"). Each successful throw is now worth its 1,200 plus another round of the same situation.</p>
     <p>The situation goes from 720 to about <strong>987</strong> per knockdown. And the mixes move the way the rule above predicts, not the way intuition does: the throw is now worth about 2,187 against a blocking player, so the defender has to tech more (55% instead of 40%), and you throw <em>less</em> (45% instead of 60%). Your mix changed because <em>their</em> payoffs changed.</p>
@@ -135,7 +135,7 @@
 
 <p>The balanced mix is a guarantee, not the most you can earn. Against a real opponent, who has habits, you can earn more by leaning toward the option that beats what they actually do (the <strong>best response</strong>). The price is exposure: the more you lean, the more you lose if they notice and adapt.</p>
 
-<div class="card">
+<div class="card example">
     <h4>Example: the ten wakeups</h4>
     <p><a href="#adv-habits">Reading Habits as Percentages</a> counted ten wakeups: 5 blocks, 3 techs, one button and one reversal. In the four-option oki, using the estimate from the next section (43%, 29%, 14%, 14%), each option earns: meaty about 543, throw 143, shimmy 700, bait 86 (this player techs often, and every tech throws you while you wait). The best response is the shimmy, because this player techs far more than a balanced defender would (about 29% against 8%).</p>
     <div class="table-wrap"><table>
