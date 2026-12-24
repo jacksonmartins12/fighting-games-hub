@@ -230,7 +230,8 @@ mark { background: color-mix(in srgb, var(--gold) 40%, transparent); color: inhe
   clip-path: polygon(0 0, 100% 0, 100% calc(100% - 20px), 0 100%);
 }
 .tile-art .k { position: absolute; right: 6px; top: 4px; font-size: clamp(5rem, 7.4vw, 7rem); color: color-mix(in srgb, var(--tone) 62%, var(--panel)); }
-.tile-art img { position: absolute; left: 0; bottom: 0; height: 97%; width: auto; max-width: none; aspect-ratio: 1; object-fit: contain; transition: transform var(--ease); transform-origin: 30% 100%; -webkit-mask-image: linear-gradient(90deg, #000 80%, transparent); mask-image: linear-gradient(90deg, #000 80%, transparent); }
+.tile-art img { position: absolute; left: 0; bottom: 0; height: 97%; width: auto; max-width: none; aspect-ratio: 1; object-fit: contain; transition: transform var(--ease); transform-origin: 30% 100%; -webkit-mask-image: linear-gradient(90deg, #000 88%, transparent); mask-image: linear-gradient(90deg, #000 88%, transparent); }
+.tile[data-group="advanced"] .tile-art img { -webkit-mask-image: linear-gradient(90deg, #000 72%, transparent 94%); mask-image: linear-gradient(90deg, #000 72%, transparent 94%); }   /* this portrait has a hard right edge */
 .tile-art.logo img { height: 66%; left: 18px; bottom: 24px; -webkit-mask-image: none; mask-image: none; }
 .tile-body { display: flex; flex-direction: column; gap: 8px; padding: 10px 18px 16px; min-width: 0; }
 .tile-body b { font: 400 1.25rem/1.2 var(--display); }

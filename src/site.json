@@ -3,7 +3,7 @@
     {
       "id": "path",
       "kanji": "道",
-      "face": "<span class=\"face\"><img src=\"img/ryu.webp\" width=\"200\" height=\"200\" alt=\"Ryu\"></span>",
+      "face": "<span class=\"face\"><img src=\"img/ryu.webp\" width=\"400\" height=\"400\" alt=\"Ryu\"></span>",
       "plainLabel": false,
       "small": "{{t:ui.learn}} · Ryu",
       "numbered": true
@@ -11,7 +11,7 @@
     {
       "id": "training",
       "kanji": "鍛",
-      "face": "<span class=\"face\"><img src=\"img/ken.webp\" width=\"200\" height=\"200\" alt=\"Ken\"></span>",
+      "face": "<span class=\"face\"><img src=\"img/ken.webp\" width=\"400\" height=\"400\" alt=\"Ken\"></span>",
       "plainLabel": false,
       "small": "{{t:ui.practice}} · Ken",
       "numbered": false
@@ -27,7 +27,7 @@
     {
       "id": "archive",
       "kanji": "天",
-      "face": "<span class=\"face\"><img src=\"img/akuma.webp\" width=\"200\" height=\"200\" alt=\"Akuma\"></span>",
+      "face": "<span class=\"face\"><img src=\"img/akuma.webp\" width=\"400\" height=\"400\" alt=\"Akuma\"></span>",
       "plainLabel": false,
       "small": "{{t:ui.reference}} · Akuma",
       "numbered": false
