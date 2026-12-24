@@ -219,6 +219,7 @@
       "pt": "Chegue perto e fique perto: os normais dela não deixam ela plus, então botões rápidos de 4 frames interrompem as sequências dela no block. Use Drive Impact no 5HK quando ela estiver sem barra de Super (com barra ela cancela em SA1). Se der Perfect Parry no 5HK, responda com um botão de 5 frames ou mais rápido ou com throw, porque o segundo hit pode interromper golpes mais lentos. Puna forte o Sun Rise defendido e não deixe ela carregar Crests de graça de longe. (Dicas do Broski via EventHubs.)"
     },
     "sources": [
+      "https://www.streetfighter.com/6/buckler/battle_change",
       "https://www.streetfighter.com/6/character/ingrid/frame",
       "https://www.streetfighter.com/6/character/ingrid/movelist",
       "https://esports.gg/news/street-fighter-6/ingrid-guide-combos/",
@@ -226,6 +227,35 @@
       "https://www.eventhubs.com/news/2026/jun/11/counter-ingrid-guide-sf6/",
       "https://www.gematsu.com/2026/04/street-fighter-6-dlc-character-ingrid-launches-may-28"
     ],
+    "patch": {
+      "date": "2026-12-17",
+      "items": [
+        {
+          "en": "2MK: on hit +1 → +2. Canceled into MP Sun Flare it now combos at any range, according to Capcom.",
+          "pt": "2MK: no hit +1 → +2. Cancelado em MP Sun Flare, agora combina de qualquer distância, segundo a Capcom."
+        },
+        {
+          "en": "MP Sun Flare (level 1): active frames 6 → 8, and it reaches farther.",
+          "pt": "MP Sun Flare (nível 1): frames ativos 6 → 8, e alcança mais longe."
+        },
+        {
+          "en": "HP Sun Flare with 1 Crest and OD Sun Flare with none leave an airborne opponent closer, so Vanishing Sun follows more often.",
+          "pt": "O HP Sun Flare com 1 Crest e o OD sem Crest deixam o oponente aéreo mais perto, então o Vanishing Sun entra com mais frequência."
+        },
+        {
+          "en": "HP and OD heavy Sun Shot are harder to jump over, and the OD one leaves a grounded opponent closer.",
+          "pt": "O HP Sun Shot e o OD forte ficaram mais difíceis de pular, e o OD deixa o oponente no chão mais perto."
+        },
+        {
+          "en": "OD Sun Rise knocks down for longer and farther away; Capcom says a jump normal then lets you land and block a reversal.",
+          "pt": "O OD Sun Rise derruba por mais tempo e mais longe; a Capcom diz que um normal aéreo depois permite cair e defender um reversal."
+        },
+        {
+          "en": "j.HK has 4 more frames to follow up into Satellite Leap, and Glowing Touch (4MK > HP) sends the opponent up for longer.",
+          "pt": "O j.HK tem 4 frames a mais para emendar em Satellite Leap, e o Glowing Touch (4MK > HP) deixa o oponente mais tempo no ar."
+        }
+      ]
+    },
     "data_note": {
       "en": "Frame data from the official Capcom frame page (normals checked twice, Oct 2, 2026; it reflects the Aug 3, 2026 patch); values may change with patches. Combos come from esports.gg (June 1, 2026, before the Aug 2026 patch), so newer routes may exist. The exact Vanishing Sun input could not be confirmed, so it is described but not listed as a key move. Rechecked on October 23, 2026 against FAT's post-patch data (October 22 update): every key normal value matches, and the combos that use moves changed by the August 2026 patch were checked against the new numbers.",
       "pt": "Frame data da página oficial da Capcom (normais conferidos duas vezes em 02/10/2026; já reflete o patch de 03/08/2026); os valores podem mudar com patches. Os combos vêm do esports.gg (01/06/2026, antes do patch de ago/2026), então podem existir rotas mais novas. O input exato do Vanishing Sun não pôde ser confirmado, então ele é descrito mas não aparece como golpe-chave. Revisado em 23 de outubro de 2026 com os dados pós-patch do FAT (atualização de 22 de outubro): todos os valores dos normais principais conferem, e os combos que usam golpes alterados pelo patch de agosto de 2026 foram conferidos com os números novos."
@@ -243,7 +273,7 @@
       ["Crouch MP","2MP","d+MP","n",7,4,"12(15)",6,-1,600,"sp su","",0,1.17,null,null],
       ["Crouch HP","2HP","d+HP","n",12,3,20,1,-1,800,"sp su","",0,1.749,null,null],
       ["Crouch LK","2LK","d+LK","n",5,2,10,3,-2,200,"ch","",0,1.05,"20% Start",null],
-      ["Crouch MK","2MK","d+MK","n",8,3,19,1,-6,500,"sp su","",0,1.448,"20% Start",null],
+      ["Crouch MK","2MK","d+MK","n",8,3,19,2,-6,500,"sp su","",0,1.448,"20% Start",null],
       ["Crouch HK","2HK","d+HK","n",10,3,25,"KD +30",-12,900,"","",0,1.709,null,null],
       ["Jump LP","8LP","u+LP","n",4,10,null,"6~9","2~5",300,"","",0,0.85,null,null],
       ["Jump MP","8MP","u+MP","n",8,4,null,"10~11 (KD)","6~7",600,"","",0,0.97,null,"Projectile invincible on lower body (legs) on frames 8-23"],
@@ -274,7 +304,7 @@
       ["HP Sun Shot","236HP","qcf+HP","s",15,59,"31(33)",-1,-5,700,"su3","",1,null,"20% Start / Combo (2 hits)","No hurtbox extension at all on frame 15 when initially throwing the fireball, and then slight projectile invincible hurtbox extension on her hand on frames 16-45"],
       ["OD Sun Shot","236PP","qcf+PP","s","17(15)","~(59)","28(27~29)","KD +52(+53)","1(2)","1000 (400*600)","su2 su3","",1,null,"20% Start / Combo (2 hits)","Hurtbox extensions and Projectile invincibility properties for each version are the exact same as on the corresponding meterless versions (see notes on those for said data)"],
       ["LP Sun Flare","214LP","qcb+LP","s",null,null,"48~186 total",null,null,null,"","",0,null,null,null],
-      ["MP Sun Flare","214MP","qcb+MP","s",21,6,21,"KD +47",-4,900,"su3","",1,"?","30% Start / Combo (2 hits)","No hurtbox extension at all on frame 21 when initially shooting the beam, and then a projectile invincible hurtbox extension on her hand on frames 22-41"],
+      ["MP Sun Flare","214MP","qcb+MP","s",21,8,19,"KD +47",-4,900,"su3","",1,"?","30% Start / Combo (2 hits)","No hurtbox extension at all on frame 21 when initially shooting the beam, and then a projectile invincible hurtbox extension on her hand on frames 22-41"],
       ["HP Sun Flare (1 stock)","214HP (1 stock)","qcb+HP (1 stock)","s",18,15,14,"KD +68",4,"1100 (800*300)","su3","var",1,"?","30% Start / Combo (2 hits)","No hurtbox extension at all on frame 18 when initially shooting the beam, and then a projectile invincible hurtbox extension of her upper body on frames 19-38"],
       ["HP Sun Flare (2 stock)","214HP (2 stock)","qcb+HP (2 stock)","s",18,15,14,"KD +76",5,"1350 (450x3)","su3","var",1,null,"30% Start / Combo (2 hits)","No hurtbox extension at all on frame 18 when initially shooting the beam, and then a projectile invincible hurtbox extension of her upper body on frames 19-38"],
       ["OD Sun Flare","214PP","qcb+PP","s",18,15,14,"KD +68",4,"1100 (800*300)","su2 su3","",1,"?","30% Start / Combo (2 hits)","No hurtbox extension at all on frame 18 when initially shooting the beam, and then a projectile invincible hurtbox extension of her upper body on frames 19-38"],
@@ -308,7 +338,7 @@
       ["Monoid Star Thrust","5HP or 5HK (Monoid)","HP or HK (Monoid)","s",30,2,28,"KD +31",-14,600,"","var",0,"1.01~1.64",null,null],
       ["Monoid Beam","5HP+5HK (Monoid)","HP+HK (Monoid)","s",32,6,31,"KD +37",-13,700,"","var",1,"?",null,null],
       ["Monoid Aerial Strike","j.A (Monoid)","j.A (Monoid)","s",13,6,"8+26","KD +19~23","-25~-20",600,"","var",0,"0.55~1.12",null,null],
-      ["Sun Flare (lvl 1)","214MP M/(No Sun Crests) 214HP","qcb+MP M/(No Sun Crests) 214HP","s",21,6,21,"KD",-4,900,"su","",0,null,"Starter scaling 30% Combo scaling 20%",null],
+      ["Sun Flare (lvl 1)","214MP M/(No Sun Crests) 214HP","qcb+MP M/(No Sun Crests) 214HP","s",21,8,19,"KD",-4,900,"su","",0,null,"Starter scaling 30% Combo scaling 20%",null],
       ["Solar Burst (lvl 1)","214MP M/ (No Sun Crests) 214HP (air)","qcb+MP M/ (No Sun Crests) 214HP (air)","s",22,8,"8 frame(s) after landing",null,null,900,"","air",0,null,"Starter scaling 20%",null],
       ["Monoid Super","214236HP/HK","qcb,qcf+HP/HK","u",46,12,32,"KD -124(-652)","-24(-13)",3000,"","",0,"1.79~2.45",null,"Fully invincible on frames 31-57"],
       ["Shining Sun (lvl 2)","236236 (hold) K","qcf,qcf+ (hold) K","u",11,"11-50 11-15, 30-36, 48-50",79,null,-99,2300,"","",0,null,null,"Invincible to strikes and throws between frames 1 - 15 Values do not change when the attack lands as a counter or Punish Counter The minimum guaranteed damage is 30% The first hit locks into a cinematic animation Consumes 1 Sun Crest"],

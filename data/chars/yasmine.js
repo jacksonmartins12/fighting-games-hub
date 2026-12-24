@@ -219,12 +219,42 @@
       "pt": "Defenda o Daloy ng Tubig (-6) e puna se ela continuar em Alon no block. Puna os botões inseguros, como o 2HP (-11). Cuidado com o Talim ng Hangin forte, que fica +1 no block, e fique atento ao feint da versão fraca. Acompanhe o bumerangue para não tomar o hit na volta e respeite o OD Lipad ng Agila quando for pressionar o wakeup dela com ela ainda tendo Drive Gauge. (O conhecimento do matchup ainda está se formando.)"
     },
     "sources": [
+      "https://www.streetfighter.com/6/buckler/battle_change",
       "https://www.streetfighter.com/6/character/yasmine/frame",
       "https://www.streetfighter.com/6/character/yasmine/movelist",
       "https://www.eventhubs.com/news/2026/jul/23/yasmine-character-guide-sf6/",
       "https://allthings.how/street-fighter-6-yasmine-combo-routes-and-notation/",
       "https://idcgames.com/en/street-fighter-6/news/street-fighter-6%E2%80%99s-yasmine-weaponizes-bayani-mode,-airborne-mix-ups-and-a-returning-karambit-projectile-2026-07-24-08-10-13532"
     ],
+    "patch": {
+      "date": "2026-12-17",
+      "items": [
+        {
+          "en": "5HP: 900 damage (was 800), 3 more frames of hitstun on the second hit for easier hit-confirms, and less pushback on block. 5HK pushes farther on block.",
+          "pt": "5HP: 900 de dano (eram 800), 3 frames a mais de hitstun no segundo hit para facilitar o hit-confirm, e menos pushback no block. O 5HK empurra mais no block."
+        },
+        {
+          "en": "Tatlong Hiwa (5MP > MP) sends the opponent up for longer, which allows more follow-ups, such as MP Talim ng Hangin.",
+          "pt": "O Tatlong Hiwa (5MP > MP) deixa o oponente mais tempo no ar, o que permite mais continuações, como o MP Talim ng Hangin."
+        },
+        {
+          "en": "Kumbinasyong Pampabagsak (2MK > HK) now cancels into specials on hit, with 20% combo scaling.",
+          "pt": "O Kumbinasyong Pampabagsak (2MK > HK) agora cancela em especiais no hit, com 20% de scaling de combo."
+        },
+        {
+          "en": "Bayani Mode: OD Alon is +1 on block (was −1), and LP and MP Alon allow more follow-ups on hit.",
+          "pt": "Bayani Mode: o OD Alon é +1 no block (era −1), e LP e MP Alon permitem mais continuações no hit."
+        },
+        {
+          "en": "OD Talim ng Hangin: startup 20 → 17.",
+          "pt": "OD Talim ng Hangin: startup 20 → 17."
+        },
+        {
+          "en": "Linya ng Liwanag (during SA2): startup 22 → 20 with a tap (holding the kicks keeps 22), and the second hit is +2 on block (was +1).",
+          "pt": "Linya ng Liwanag (durante a SA2): startup 22 → 20 com um toque (segurar os chutes mantém 22), e o segundo hit é +2 no block (era +1)."
+        }
+      ]
+    },
     "data_note": {
       "en": "Yasmine was released on Aug 3, 2026, and documentation is still thin. Normal frame data comes from the official Capcom frame page (checked twice, Oct 2, 2026). Lipad ng Agila, Pangil sa Likuran, Mukha ng Langit and her Super Arts couldn't be verified on the official page, so the guide text quotes no numbers for them; the full frame data table lists FAT's values for them (commit a8101eb, October 22, 2026). All combos come from one launch-day source (allthings.how, Aug 4, 2026) and were not tested in-game. Values may change with patches. Rechecked on October 23, 2026 against FAT's post-patch data (October 22 update): every key normal value matches, and the combos that use moves changed by the August 2026 patch were checked against the new numbers.",
       "pt": "A Yasmine foi lançada em 03/08/2026 e a documentação ainda é escassa. A frame data dos normais vem da página oficial da Capcom (conferida duas vezes em 02/10/2026). Lipad ng Agila, Pangil sa Likuran, Mukha ng Langit e as Super Arts não puderam ser verificados na página oficial, então o texto do guia não traz números para eles; a tabela completa de frame data lista os valores do FAT (commit a8101eb, 22 de outubro de 2026). Todos os combos vêm de uma única fonte do dia do lançamento (allthings.how, 04/08/2026) e não foram testados no jogo. Os valores podem mudar com patches. Revisado em 23 de outubro de 2026 com os dados pós-patch do FAT (atualização de 22 de outubro): todos os valores dos normais principais conferem, e os combos que usam golpes alterados pelo patch de agosto de 2026 foram conferidos com os números novos."
@@ -234,7 +264,7 @@
     "m": [
       ["Stand LP","5LP","LP","n",5,3,"7(8)",4,-1,300,"ch sp su tc","",0,1.01,"20% Start",null],
       ["Stand MP","5MP","MP","n",6,"2(8)2",18,2,-3,"600 (300*300)","tc","",0,1.011,null,null],
-      ["Stand HP","5HP","HP","n",9,"2(4)2(10)2",15,2,-3,"800 (200x2*400)","sp su","",0,"1.46~1.973",null,null],
+      ["Stand HP","5HP","HP","n",9,"2(4)2(10)2",15,2,-3,"900 (300x3)","sp su","",0,"1.46~1.973",null,null],
       ["Stand LK","5LK","LK","n",5,2,12,2,-4,300,"sp su","",0,1.3,"20% Start",null],
       ["Stand MK","5MK","MK","n",10,3,19,3,-4,700,"tc","",0,1.618,null,null],
       ["Stand HK","5HK","HK","n",14,3,20,1,-4,800,"","",0,"1.872~1.968","30% Start","The brief extended leg hurtbox on frame 13 of start-up (1F before active) is strike invincible (cannot counter-poke projectiles)"],
@@ -256,7 +286,7 @@
       ["Tatlong Hiwa","5MP > 5MP","MP > MP","n",12,2,27,"KD +25",-13,400,"sp su","",0,1.1,"Combo (2 hits)",null],
       ["Sunod-sunod na Sipa 1","5MK > 5MK","MK > MK","n",13,2,33,-13,-13,400,"tc","",0,"1.734~1.783",null,null],
       ["Sunod-sunod na Sipa 2","5MK > 5MK > 5HK","MK > MK > HK","n",16,3,"23(28)","KD +33",-9,500,"","",0,2.043,null,null],
-      ["Kumbinasyong Pampabagsak","2MK > 5HK","d+MK > HK","n",8,2,25,"KD +30",-10,500,"","",0,1.578,null,null],
+      ["Kumbinasyong Pampabagsak","2MK > 5HK","d+MK > HK","n",8,2,25,"KD +30",-10,500,"sp su","",0,1.578,"Combo (2 hits)",null],
       ["Pigil-Ulo","LPLK","LP+LK","t",5,3,23,"KD +29",null,1200,"","",0,0.8,"20% Immediate",null],
       ["Hila-Kamay","4LPLK","b+LP+LK","t",5,3,23,"KD +24",null,1200,"","",0,0.8,"20% Immediate",null],
       ["Drive Impact: Dagok sa Katawan","HPHK","HP+HK","d",26,2,35,"KD (notes)",-3,800,"","",0,2.548,"20% Start",null],
@@ -278,11 +308,11 @@
       ["LP Alon (Bayani Mode)","236LP > 6P (Enhanced)","qcf+LP > f+P (Enhanced)","s",13,"2(6)2(9)2(17)3",20,"KD +42",-1,900,"su3","var",0,"1.78~1.94",null,null],
       ["MP Alon (Bayani Mode)","236MP > 6P (Enhanced)","qcf+MP > f+P (Enhanced)","s",13,"2(6)2(9)2(23)3",22,"KD +42",-2,700,"su3","var",0,"1.78~1.94","Combo (2 hits)",null],
       ["HP Alon (Bayani Mode)","236HP > 6P (Enhanced)","qcf+HP > f+P (Enhanced)","s",13,"2(6)2(9)2(23)3","26(23)","KD +52",-3,700,"su3","var",0,"1.78~1.94",null,null],
-      ["OD Alon (Bayani Mode)","236PP > 6P (Enhanced)","qcf+PP > f+P (Enhanced)","s",13,"2(6)2(9)2(17)3",20,"KD +40 (HKD +47)",-1,"2200~2600 (400*1800~2200) {1800~2200}","su2 su3","var",0,"1.78~1.94",null,null],
+      ["OD Alon (Bayani Mode)","236PP > 6P (Enhanced)","qcf+PP > f+P (Enhanced)","s",13,"2(6)2(9)2(17)3",20,"KD +40 (HKD +47)",1,"2200~2600 (400*1800~2200) {1800~2200}","su2 su3","var",0,"1.78~1.94",null,null],
       ["LP Talim ng Hangin","214LP","qcb+LP","s",null,null,35,null,null,null,"","",0,null,null,null],
       ["MP Talim ng Hangin","214MP","qcb+MP","s",21,2,"21(24)",2,-3,"1100 (600*100*400)","su3","",0,"2.246~2.405","40% Start",null],
       ["HP Talim ng Hangin","214HP","qcb+HP","s",30,2,17,"KD +37",1,"1200 (700*100*400)","su3","",0,"2.693~2.914",null,null],
-      ["OD Talim ng Hangin","214PP","qcb+PP","s",20,2,28,"KD +46",-12,"800 (300*250x2)","su2 su3","",0,"2.855~2.944",null,null],
+      ["OD Talim ng Hangin","214PP","qcb+PP","s",17,2,28,"KD +46",-12,"800 (300*250x2)","su2 su3","",0,"2.855~2.944",null,null],
       ["Mukha ng Langit","236K","qcf+K","s","24~46",null,"11 land",null,null,null,"","",0,null,null,null],
       ["Mukha ng Langit > Kulog","236K > K","qcf+K > K","s",17,"until land","12 land","1(10)","-5(4)",700,"","",0,null,"30% Start",null],
       ["Mukha ng Langit > Ulan","236K > P","qcf+K > P","s",17,4,"12 land","2(8)","-6(0)",800,"","",0,null,"30% Start",null],
@@ -299,7 +329,7 @@
       ["Nakatagong Lakas","214214P","qcb,qcb+P","u",1,null,9,null,null,null,"","",0,null,null,null],
       ["Pamumukadkad ng Sampaguita","236236P","qcf,qcf+P","u","10(2)",3,70,"HKD +42",-48,4000,"","",0,1.921,"50% Minimum / 10% Immediate (special)","Fully invincible on frames 1-12"],
       ["Pamumukadkad ng Sampaguita (Critical Art)","236236P (CA)","qcf,qcf+P (CA)","u","10(2)",3,70,"HKD +20",-45,4500,"","",0,1.921,"50% Minimum / 10% Immediate (special)","Fully invincible on frames 1-12"],
-      ["Linya ng Liwanag","4KK","b+KK","s","22(30)","2(6)5","20(24)","KD +49(+53)","-3(5)","1100 (300*800)","","",0,"4.603~4.731","20% Start / Combo (2 hits)",null]
+      ["Linya ng Liwanag","4KK","b+KK","s","20(28)","2(6)5","20(24)","KD +49(+53)","-3(5)","1100 (300*800)","","",0,"4.603~4.731","20% Start / Combo (2 hits)",null]
     ],
   "s": {
       "fastestNormal": "4f",

@@ -219,11 +219,41 @@
       "pt": "Defenda e puna os especiais inseguros: L/M/H Shoryuken ficam -23/-28/-36 no block, OD Shoryuken -40, e o SF6 Lab lista o OD Tatsumaki em -61. Contra o Jinrai Kick, aprenda os follow-ups em vez de sempre apertar depois do primeiro chute. Ao levantar, não repita a mesma fuga; os setups do Ken são feitos para pegar pulos e techs previsíveis, e ele costuma recuar para baitar essas opções (shimmy)."
     },
     "sources": [
+      "https://www.streetfighter.com/6/buckler/battle_change",
       "https://www.streetfighter.com/6/character/ken/frame",
       "https://www.streetfighter.com/6/en-us/character/ken/movelist",
       "https://sf6-lab.net/en/fighters/ken/combo",
       "https://sf6-lab.net/en/fighters/ken/counter"
     ],
+    "patch": {
+      "date": "2026-12-17",
+      "items": [
+        {
+          "en": "5HK: on block −5 → −4.",
+          "pt": "5HK: no block −5 → −4."
+        },
+        {
+          "en": "2LK pushes less on hit and on block and chains 1 frame faster; Capcom says a 4-frame move no longer fits between two of them.",
+          "pt": "O 2LK empurra menos no hit e no block e encadeia 1 frame mais rápido; a Capcom diz que um golpe de 4 frames não cabe mais entre dois deles."
+        },
+        {
+          "en": "2MP pushes less on hit. Punish Counter 2HP > 2MP > 5MP now combos without Drive Rush.",
+          "pt": "O 2MP empurra menos no hit. Punish Counter de 2HP > 2MP > 5MP agora combina sem Drive Rush."
+        },
+        {
+          "en": "Forward Step Kick: on hit +1 → +2, longer reach on later active frames, less pushback, and its Super cancel comes 3 frames earlier.",
+          "pt": "Forward Step Kick: no hit +1 → +2, mais alcance nos frames ativos seguintes, menos pushback, e o cancel em Super sai 3 frames antes."
+        },
+        {
+          "en": "OD Tatsumaki can be canceled into SA2 or SA3 on hit after landing, and gets 30% starter scaling and 20% combo scaling.",
+          "pt": "O OD Tatsumaki pode ser cancelado em SA2 ou SA3 no hit depois de cair no chão, e ganha 30% de scaling inicial e 20% de scaling de combo."
+        },
+        {
+          "en": "Modern controls: SP is now MK Jinrai Kick and down + SP is Hadoken, Chin Buster is M > M, and Assisted Combos 2 and 3 have new routes.",
+          "pt": "Controle Moderno: SP agora é o MK Jinrai Kick e baixo + SP é o Hadoken, o Chin Buster é M > M, e os Assisted Combos 2 e 3 têm rotas novas."
+        }
+      ]
+    },
     "data_note": {
       "en": "Normal frame data (startup / on block / on hit) from the official Capcom frame data page, Classic controls, read twice on 2026-10-02 (after the 2026-08-03 balance patch); both reads matched. Combos from SF6 Lab (updated 2026-08-31, post-patch). Values may change with future patches. Shoryuken values from the official page; OD Tatsumaki -61 from SF6 Lab. Quick Dash input (two kick icons) from the official move list. Rechecked on October 23, 2026 against FAT's post-patch data (October 22 update): every key normal value matches, and the combos that use moves changed by the August 2026 patch were checked against the new numbers.",
       "pt": "Frame data dos normais (startup / no block / no hit) da página oficial da Capcom, controle Clássico, lida duas vezes em 02/10/2026 (depois do patch de balanceamento de 03/08/2026); as duas leituras bateram. Combos do SF6 Lab (atualizado em 31/08/2026, pós-patch). Os valores podem mudar em patches futuros. Valores do Shoryuken da página oficial; o -61 do OD Tatsumaki é do SF6 Lab. Comando do Quick Dash (dois ícones de chute) da lista oficial de golpes. Revisado em 23 de outubro de 2026 com os dados pós-patch do FAT (atualização de 22 de outubro): todos os valores dos normais principais conferem, e os combos que usam golpes alterados pelo patch de agosto de 2026 foram conferidos com os números novos."
@@ -236,7 +266,7 @@
       ["Stand HP","5HP","HP","n",10,5,17,3,-2,800,"sp su","",0,1.491,null,null],
       ["Stand LK","5LK","LK","n",5,2,12,0,-2,300,"sp su","",0,1.32,"20% Start",null],
       ["Stand MK","5MK","MK","n",8,3,20,3,-5,600,"tc","",0,1.73,null,null],
-      ["Stand HK","5HK","HK","n",12,2,"23(25)",1,-5,800,"","",0,"1.898~1.921","30% Start","The brief extended leg hurtbox on frame 11 of start-up (1F before active) is strike invincible (cannot counter-poke projectiles)"],
+      ["Stand HK","5HK","HK","n",12,2,"23(25)",1,-4,800,"","",0,"1.898~1.921","30% Start","The brief extended leg hurtbox on frame 11 of start-up (1F before active) is strike invincible (cannot counter-poke projectiles)"],
       ["Crouch LP","2LP","d+LP","n",4,2,9,5,-1,300,"ch sp su","",0,0.89,"20% Start",null],
       ["Crouch MP","2MP","d+MP","n",6,3,"14(16)",5,0,600,"sp su","",0,1.12,null,null],
       ["Crouch HP","2HP","d+HP","n",8,4,24,3,-7,800,"sp su","",0,1.148,null,null],
@@ -274,7 +304,7 @@
       ["LK Tatsumaki Senpukyaku","214LK","qcb+LK","s",4,"2(6)3","14+18","KD +46*38",-14,"700 (300*400)","","",0,"0.79~0.86 / 1.96",null,null],
       ["MK Tatsumaki Senpukyaku","214MK","qcb+MK","s",14,"2(13)2","11+20","KD +44*32",-12,"900 (450*450)","","",0,"1.94~2.98",null,null],
       ["HK Tatsumaki Senpukyaku","214HK","qcb+HK","s",16,"2(13)2(13)2","14+17","KD +36","-12(-42)","1000 (300x2*400)","","",0,"2.30~4.935",null,null],
-      ["OD Tatsumaki Senpukyaku","214KK","qcb+KK","s",9,"4(5)3(6)3(6)3(15)3","21+13","KD +28",-61,"1700 (300*200x3*800)","","",0,"1.795 (1st)",null,null],
+      ["OD Tatsumaki Senpukyaku","214KK","qcb+KK","s",9,"4(5)3(6)3(6)3(15)3","21+13","KD +28",-61,"1700 (300*200x3*800)","su2 su3","",0,"1.795 (1st)","30% Start / Combo (2 hits)",null],
       ["Air Tatsumaki Senpukyaku","214K (air)","qcb+K (air)","s",11,"2(5)2(6)2",14,"KD +41(46)","-5(0)",900,"","air",0,1.1,"30% Start",null],
       ["OD Air Tatsumaki Senpukyaku","214KK (air)","qcb+KK (air)","s",11,"2(1)2(2)2(2)2(3)2","14(21)","5(10)","-5(0)","900(700)","","air",0,1.1,"30% Start",null],
       ["LK Dragonlash Kick","623LK","f,d,df+LK","s","18(21)",6,"4+17",2,-4,"950(1000)","","",0,2.685,"30% Start",null],
@@ -297,7 +327,7 @@
       ["Quick Dash","5KK","KK","s","11(9)",null,null,null,null,null,"","",0,null,null,null],
       ["Emergency Stop","5KK > LK","KK > LK","s",11,null,16,null,null,null,"","",0,null,null,null],
       ["Thunder Kick","5KK > MK","KK > MK","n","11+18",3,20,3,-3,1000,"su3","",0,"Run + 1.90",null,null],
-      ["Forward Step Kick","5KK > HK","KK > HK","n","9+8",4,"20(24)",1,-4,800,"su","",0,"Run 1.83","20% Start",null],
+      ["Forward Step Kick","5KK > HK","KK > HK","n","9+8",4,"20(24)",2,-4,800,"su","",0,"Run 1.83","20% Start",null],
       ["Run > Shoryuken","5KK > 623P","KK > f,d,df+P","s","11+8",11,"33+15","KD +25",-35,"1700 (500*450*250x3)","su3","",0,"Run + 1.75 (1st)",null,"Shoryuken follow-up is invincible to airborne strikes on frames 1-19 as well as projectile invincible on frames 3-12"],
       ["Run > Tatsumaki Senpukyaku","5KK > 214K","KK > qcb+K","s","11+13","2(2)3(2)2(2)3(2)2(2)3(2)2(2)3(2)2(5)3","3+17",3,-9,"1200 (200x4*400)","","",0,"Run + 2.04 (1st)","15% Start",null],
       ["Run > Dragonlash","5KK > 623K","KK > f,d,df+K","s","11+9","4(5)6","9+15","2(4)","-8(-6)","1200 (500*700)","","",0,"Run 3.25 (1st)","Combo (2 hits + 5% extra)",null],

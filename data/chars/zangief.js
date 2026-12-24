@@ -219,10 +219,28 @@
       "pt": "Mantenha ele longe com fireballs e pokes longos, e recue em vez de apertar botão quando ele estiver perto. Se espera Screw Piledriver, pule ou dê backdash; se espera golpe, defenda. Puna os golpes grandes: o 2HP é -20, 2HK -13, Double Lariat -12 no block. Não solte fireball colado contra o Double Lariat."
     },
     "sources": [
+      "https://www.streetfighter.com/6/buckler/battle_change",
       "https://www.streetfighter.com/6/character/zangief/frame",
       "https://github.com/D4RKONION/FAT/blob/master/src/js/constants/framedata/SF6FrameData.json",
       "https://github.com/D4RKONION/FAT/blob/master/src/js/constants/combos/SF6Combos.json"
     ],
+    "patch": {
+      "date": "2026-12-17",
+      "items": [
+        {
+          "en": "German Suplex (6LPLK) and Brain Buster (2LPLK) now reach farther than his other normal throws, but start in 8 frames (it was 5).",
+          "pt": "O German Suplex (6LPLK) e o Brain Buster (2LPLK) agora alcançam mais que os outros throws normais dele, mas saem em 8 frames (eram 5)."
+        },
+        {
+          "en": "Siberian Express: 55 frames of recovery when it whiffs (it was 41, or 44 in the OD version), and it leaves him more exposed.",
+          "pt": "Siberian Express: 55 frames de recovery quando erra (eram 41, ou 44 na versão OD), e deixa ele mais exposto."
+        },
+        {
+          "en": "When his command throws and SA3 whiff, he can be hit at standing height.",
+          "pt": "Quando os command grabs e a SA3 dele erram, ele pode ser atingido na altura de quem está em pé."
+        }
+      ]
+    },
     "data_note": {
       "en": "Frame data from the FAT open data (D4RKONION/FAT, v5.9.0, repo snapshot 2026-06-14), cross-checked against the official Capcom frame data page (read 2026-10-02; the page shows no patch date). Combos are taken from FAT's SF6 combo list. Values may change with patches; check in training mode. Rechecked on October 23, 2026 against FAT's post-patch data (October 22 update): every key normal value matches, and the combos that use moves changed by the August 2026 patch were checked against the new numbers.",
       "pt": "Frame data do FAT (dados abertos D4RKONION/FAT, v5.9.0, snapshot de 14/06/2026), conferida com a página oficial de frame data da Capcom (lida em 02/10/2026; a página não mostra data de patch). Combos tirados da lista de combos SF6 do FAT. Os valores podem mudar com patches; confira no training mode. Revisado em 23 de outubro de 2026 com os dados pós-patch do FAT (atualização de 22 de outubro): todos os valores dos normais principais conferem, e os combos que usam golpes alterados pelo patch de agosto de 2026 foram conferidos com os números novos."
@@ -266,9 +284,9 @@
       ["Crouch LP (rapid cancel version)","2LP","d+LP","n",3,2,8,6,1,300,"sp su","state",0,null,"Starter scaling 20%",null],
       ["Crouch LK (rapid cancel version)","2LK","d+LK","n",3,3,12,0,-3,250,"","state",0,null,"Starter scaling 20%",null],
       ["Bodyslam","5LPLK","LP+LK","t",5,3,23,"KD +22(0)",null,"1200(1200*600)","","",0,1.02,"20% Immediate",null],
-      ["German Suplex","6LPLK","f+LP+LK","t",5,3,23,"KD +10",null,1500,"","",0,1.02,"20% Immediate",null],
+      ["German Suplex","6LPLK","f+LP+LK","t",8,3,23,"KD +10",null,1500,"","",0,1.02,"20% Immediate",null],
       ["Capture Suplex","4LPLK","b+LP+LK","t",5,3,23,"KD +8",null,1400,"","",0,1.02,"20% Immediate",null],
-      ["Brain Buster","2LPLK","d+LP+LK","t",5,3,23,"KD +14",null,1500,"","",0,1.02,"20% Immediate",null],
+      ["Brain Buster","2LPLK","d+LP+LK","t",8,3,23,"KD +14",null,1500,"","",0,1.02,"20% Immediate",null],
       ["Spinebuster","3LPLK","df+LP+LK","t",5,3,23,"KD +28",null,1200,"","",0,1.02,"20% Immediate",null],
       ["Russian Drop","1LPLK","db+LP+LK","t",5,3,23,"KD +9",null,1500,"","",0,1.02,"20% Immediate",null],
       ["Drive Impact: Double Russian Chop","HPHK","HP+HK","d",26,2,35,"KD (notes)",-3,800,"","",0,2.496,"20% Start",null],
@@ -289,8 +307,8 @@
       ["OD Borscht Dynamite","4268KK (air)","360+KK (air)","s",4,3,16,"HKD +19",null,"3000(3375)","","air",0,1.64,"10% Immediate",null],
       ["Russian Suplex (close)","624HK / 624K (close)","hcb+HK / hcb+K (close)","s",10,2,50,"HKD +26",null,"2600~2900(2990~3335)","","",0,1.14,"10% Immediate",null],
       ["OD Russian Suplex (close)","624KK (close)","hcb+KK (close)","s",10,2,50,"HKD +27",null,"3200(3680)","","",0,1.14,null,null],
-      ["Siberian Express (near)","624K (near)","hcb+K (near)","s",28,2,41,"HKD +29",null,"2700(3105)","","",0,2.93,null,null],
-      ["OD Siberian Express (near)","624KK (near)","hcb+KK (near)","s",23,2,44,"HKD +29",null,"3000(3450)","","",0,2.93,null,null],
+      ["Siberian Express (near)","624K (near)","hcb+K (near)","s",28,2,55,"HKD +29",null,"2700(3105)","","",0,2.93,null,null],
+      ["OD Siberian Express (near)","624KK (near)","hcb+KK (near)","s",23,2,55,"HKD +29",null,"3000(3450)","","",0,2.93,null,null],
       ["Siberian Express (far)","624K (far)","hcb+K (far)","s","55(81)",2,40,"HKD +29",null,"2700(3105)","","var",0,"Run + 1.64",null,null],
       ["OD Siberian Express (far)","624KK (far)","hcb+KK (far)","s","54(81)",2,40,"HKD +29",null,"3000(3450)","","var",0,"Run + 1.64",null,null],
       ["Tundra Storm","22HK","d,d+HK","s",5,51,24,"HKD +5",null,2400,"","ctr",0,null,null,"A successful counter results in a throw hitbox, which can make this attack whiff on airborne or throw invincible opponents)"],

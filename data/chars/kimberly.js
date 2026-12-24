@@ -28,8 +28,8 @@
         "pt": "Mixups fortes com as continuações do Sprint (Shadow Slide baixo, Neck Hunter overhead, Torso Cleaver +1) e explosões das latas de spray."
       },
       {
-        "en": "Good frame advantage on key normals: 2MK is +1 on block and 5HK is +2 on block.",
-        "pt": "Boa vantagem de frames nos normais principais: o 2MK é +1 no block e o 5HK é +2 no block."
+        "en": "Good frame advantage on key normals: 2MK is +1 on block and 5HK is +3 on block.",
+        "pt": "Boa vantagem de frames nos normais principais: o 2MK é +1 no block e o 5HK é +3 no block."
       }
     ],
     "weaknesses": [
@@ -122,7 +122,7 @@
         "move": "5HK",
         "classic": "s.HK",
         "startup": 12,
-        "on_block": 2,
+        "on_block": 3,
         "on_hit": 7,
         "role": {
           "en": "Plus on block frame trap and combo tool; its upper body is invincible to airborne strikes on some frames, so it also anti-airs.",
@@ -201,8 +201,8 @@
         "pt": "Não termine o Sprint sempre com a mesma continuação; misture Torso Cleaver (+1), Neck Hunter (overhead) e Emergency Stop em throw."
       },
       {
-        "en": "Use 2MK (+1 on block) and 5HK (+2) to keep your turn, but respect reversals when you have no meter to protect yourself.",
-        "pt": "Use o 2MK (+1 no block) e o 5HK (+2) para manter o turno, mas respeite os reversals quando estiver sem barra para se proteger."
+        "en": "Use 2MK (+1 on block) and 5HK (+3) to keep your turn, but respect reversals when you have no meter to protect yourself.",
+        "pt": "Use o 2MK (+1 no block) e o 5HK (+3) para manter o turno, mas respeite os reversals quando estiver sem barra para se proteger."
       }
     ],
     "counterplay": {
@@ -210,11 +210,29 @@
       "pt": "Observe o Sprint: as continuações saem depois que a corrida começa, então com prática dá para reagir. Defenda agachado por padrão e fique atento ao overhead Neck Hunter; puna o Shadow Slide (-12) e o Bushin Senpukyaku (-30 ou pior). Quando ela colocar uma lata de spray, não aperte no desespero: defenda até a lata explodir ou se afaste, e use Drive Reversal se precisar. Ela não tem reversal invencível sem gastar barra, então mantenha a pressão no wakeup dela."
     },
     "sources": [
+      "https://www.streetfighter.com/6/buckler/battle_change",
       "https://www.streetfighter.com/6/character/kimberly/frame",
       "https://github.com/D4RKONION/FAT (src/js/constants/framedata/SF6FrameData.json, v5.9.0, commit 7f93cb8, 2026-06-14)",
       "https://github.com/D4RKONION/FAT (src/js/constants/combos/SF6Combos.json, v5.9.0, 2026-06-14)",
       "https://www.ggrecon.com/guides/street-fighter-6-kimberly-moves-combos-backstory/"
     ],
+    "patch": {
+      "date": "2026-12-17",
+      "items": [
+        {
+          "en": "5HK: on block +2 → +3.",
+          "pt": "5HK: no block +2 → +3."
+        },
+        {
+          "en": "Hisen Kick (6HK): on block −3 → −2, and her feet are invincible to projectiles on frames 18–29.",
+          "pt": "Hisen Kick (6HK): no block −3 → −2, e os pés dela ficam invencíveis a projéteis nos frames 18–29."
+        },
+        {
+          "en": "2MK pushes less on hit.",
+          "pt": "O 2MK empurra menos no hit."
+        }
+      ]
+    },
     "data_note": {
       "en": "Startup and on-block values for the key normals were read from the official Capcom frame data page (Classic controls) on 2 Oct 2026, after the 3 Aug 2026 balance patch, and cross-checked with FAT v5.9.0 (June 2026). Special-move frame numbers quoted in the text come from FAT (pre-patch) unless stated otherwise. Combo routes come from the FAT combo list (June 2026); damage values were left out because they predate the patch. Values may change with future patches. On-hit values for the key normals come from FAT because the official page summary did not return that column cleanly. Rechecked on October 23, 2026 against FAT's post-patch data (October 22 update): every key normal value matches, and the combos that use moves changed by the August 2026 patch were checked against the new numbers.",
       "pt": "Os valores de startup e no block dos normais principais foram lidos na página oficial de frame data da Capcom (controle Clássico) em 2 out. 2026, depois do patch de balanceamento de 3 ago. 2026, e conferidos com o FAT v5.9.0 (junho 2026). Os números de frames de especiais citados no texto vêm do FAT (pré-patch), salvo indicação. As rotas de combo vêm da lista de combos do FAT (junho 2026); o dano foi omitido porque é anterior ao patch. Os valores podem mudar com patches futuros. Os valores no hit dos normais principais vêm do FAT porque o resumo da página oficial não retornou essa coluna corretamente. Revisado em 23 de outubro de 2026 com os dados pós-patch do FAT (atualização de 22 de outubro): todos os valores dos normais principais conferem, e os combos que usam golpes alterados pelo patch de agosto de 2026 foram conferidos com os números novos."
@@ -227,7 +245,7 @@
       ["Stand HP","5HP","HP","n",9,3,20,3,-4,630,"sp su","",0,1.41,null,"The brief extended hand hurtbox on frame 8 of start-up (1F before active) is strike invincible (cannot counter-poke projectiles)"],
       ["Stand LK","5LK","LK","n",5,3,11,1,-3,270,"sp su","",0,1.2,"20% Start",null],
       ["Stand MK","5MK","MK","n",8,3,18,1,-4,540,"sp su","",0,1.458,"15% Start",null],
-      ["Stand HK","5HK","HK","n",12,4,17,7,2,630,"","",0,"1.363~1.42",null,"Upper body invincible on airborne strikes on frames 10-15"],
+      ["Stand HK","5HK","HK","n",12,4,17,7,3,630,"","",0,"1.363~1.42",null,"Upper body invincible on airborne strikes on frames 10-15"],
       ["Crouch LP","2LP","d+LP","n",4,3,7,4,-1,270,"ch sp su","",0,1.01,"20% Start",null],
       ["Crouch MP","2MP","d+MP","n",6,3,"13(15)",7,-1,500,"sp su","",0,1.11,null,null],
       ["Crouch HP","2HP","d+HP","n",8,6,17,3,-2,720,"sp su","",0,0.62,null,null],
@@ -243,7 +261,7 @@
       ["Elbow Drop","9 > 2MP","d+MP (air)","n",13,"until land",8,"4(8)","-3(1)",540,"","air",0,0.6,null,"Projectile invincible on lower body (feet) on frame 13 and until landing"],
       ["Water Slicer Slide","3MK","df+MK","n",11,10,16,"1(6)","-5(0)",450,"","",0,"2.027~2.564","15% Start","Low profile and projectile invincible on upper body on frames 9-21"],
       ["Windmill Kick","4HK","b+HK","n",22,2,19,4,-3,720,"","",0,1.195,"25% Start",null],
-      ["Hisen Kick","6HK","f+HK","n",27,3,"3+18(3+10)","1(2)",-3,720,"","",0,"2.901~2.923","20% Start",null],
+      ["Hisen Kick","6HK","f+HK","n",27,3,"3+18(3+10)","1(2)",-2,720,"","",0,"2.901~2.923","20% Start","Feet are projectile invincible on frames 18-29"],
       ["Step Up (neutral hop)","6HK > 8","f+HK > u","s",20,null,"30+3",-10,-22,null,"","",0,null,null,null],
       ["Step Up (forward hop)","6HK > 9","f+HK > uf","s",20,null,"30+3",-10,-22,null,"","",0,null,null,null],
       ["Step Up (backward hop)","6HK > 7","f+HK > ub","s",16,null,"30+3",-10,-22,null,"","",0,null,null,null],

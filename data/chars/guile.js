@@ -210,10 +210,20 @@
       "pt": "Faça o Guile perder a carga. Chegue perto com Drive Rush ou Drive Impact numa boa leitura e, quando entrar, fique lá: defenda e puna forte um Somersault Kick defendido (é -30 ou pior). Não pule da distância em que ele costuma soltar Sonic Boom; ande para frente defendendo os booms, use Drive Parry ou pule só quando ele soltar Sonic Boom de perto. No canto, baite o reversal e pressione com golpes plus."
     },
     "sources": [
+      "https://www.streetfighter.com/6/buckler/battle_change",
       "https://www.streetfighter.com/6/character/guile/frame",
       "https://www.eventhubs.com/moves/sf6/guile/",
       "https://www.sportskeeda.com/esports/street-fighter-6-guile-complete-combo-guide-bnb-drive-punish-counters"
     ],
+    "patch": {
+      "date": "2026-12-17",
+      "items": [
+        {
+          "en": "LP Sonic Blade stays active for 65 frames (it was 45), so there is more time to decide on Sonic Cross.",
+          "pt": "O LP Sonic Blade fica ativo por 65 frames (eram 45), então sobra mais tempo para decidir pelo Sonic Cross."
+        }
+      ]
+    },
     "data_note": {
       "en": "Frame data read from the official Capcom frame data page (classic controls) on 2026-10-02; values may change with patches. Super Art inputs from EventHubs' move list. Combos from Sportskeeda's Guile combo guide (undated, launch era) and not re-tested on the current patch. All 12 key-normal frame values were verified. Rechecked on October 23, 2026 against FAT's post-patch data (October 22 update): every key normal value matches, and the combos that use moves changed by the August 2026 patch were checked against the new numbers.",
       "pt": "Frame data lida na página oficial da Capcom (controle Clássico) em 02/10/2026; os valores podem mudar com patches. Inputs das Super Arts da lista de golpes do EventHubs. Combos do guia de combos do Guile da Sportskeeda (sem data, da época do lançamento), não testados no patch atual. Os 12 valores de frame dos normais foram verificados. Revisado em 23 de outubro de 2026 com os dados pós-patch do FAT (atualização de 22 de outubro): todos os valores dos normais principais conferem, e os combos que usam golpes alterados pelo patch de agosto de 2026 foram conferidos com os números novos."
@@ -270,7 +280,7 @@
       ["MK Somersault Kick","[2]8MK","d,u+MK","s",6,6,"27+15","KD +37",-31,"1100(1300)","su3","",0,"1.249 (1st)","30% Start","Invincible to airborne strike attacks on frames 1-8"],
       ["HK Somersault Kick","[2]8HK","d,u+HK","s",7,6,"28+15","KD +39",-32,"1200(1400)","su3","",0,"1.42 (1st)","30% Start","Invincible to airborne strike attacks on frames 1-9"],
       ["OD Somersault Kick","[2]8KK","d,u+KK","s",6,"4*2","26+20","KD +29","-33(-37)","1600 (1000*600)","","",0,"1.33 (1st)",null,"Fully invincible on frames 1-11 (holds charge for 15F after leaving charge)"],
-      ["LP Sonic Blade","214LP","qcb+LP","s",16,45,26,-3,-4,400,"","",1,"?",null,null],
+      ["LP Sonic Blade","214LP","qcb+LP","s",16,65,26,-3,-4,400,"","",1,"?",null,null],
       ["MP Sonic Blade","214MP","qcb+MP","s",21,85,29,-6,-7,400,"","",1,"?",null,null],
       ["HP Sonic Blade","214HP","qcb+HP","s",31,100,23,1,-1,"500 (250*250)","","",1,"?",null,null],
       ["Sonic Blade > Sonic Cross","214P > 6P","qcb+P > f+P","s","Blade*10",null,28,"KD ~",-1,"1000(1200)","su3","",1,null,null,null],

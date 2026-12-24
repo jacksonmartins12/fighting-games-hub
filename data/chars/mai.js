@@ -145,7 +145,7 @@
         "classic": "c.MP",
         "startup": 6,
         "on_block": -3,
-        "on_hit": 5,
+        "on_hit": 4,
         "role": {
           "en": "Fast 6f button for close pressure and combos after Drive Rush.",
           "pt": "Botão rápido de 6f para pressão de perto e combos depois de Drive Rush."
@@ -210,10 +210,28 @@
       "pt": "Respeite o anti-air dela e se aproxime pelo chão: defenda ou dê parry no Kachousen e ande para frente, depois dê whiff punish nos pokes longos (a maioria é negativa no block). Baite o Hishou Ryuuenjin e puna forte quando defender. Fique de olho no SA1: com Flame stocks os especiais ficam mais fortes, então jogue com mais cuidado enquanto ela tiver os stocks."
     },
     "sources": [
+      "https://www.streetfighter.com/6/buckler/battle_change",
       "https://www.streetfighter.com/6/character/mai/frame",
       "https://www.streetfighter.com/6/character/mai/movelist",
       "https://note.com/dos236236/n/n42ac0d684926"
     ],
+    "patch": {
+      "date": "2026-12-17",
+      "items": [
+        {
+          "en": "2MP: on hit +5 → +4. It stays −3 on block, but the opponent is left closer. Counter Hit into 2MK and Punish Counter into 5HP no longer combo.",
+          "pt": "2MP: no hit +5 → +4. Continua −3 no block, mas o oponente fica mais perto. Counter Hit em 2MK e Punish Counter em 5HP não combinam mais."
+        },
+        {
+          "en": "Yume Zakura (air throw): advantage +20 → +22.",
+          "pt": "Yume Zakura (throw aéreo): vantagem +20 → +22."
+        },
+        {
+          "en": "Her Drive Reversal reaches less far down.",
+          "pt": "O Drive Reversal dela alcança menos para baixo."
+        }
+      ]
+    },
     "data_note": {
       "en": "Frame data read from the official Capcom frame data page (classic controls) on 2026-10-02; values may change with patches. Inputs from the official command list. Combos and damage from dos236236's Japanese guide on note.com (updated 2025-03-29, before the Aug 2026 patch), so damage may differ now. Kachousen, Ryuuenbu and Hissatsu Shinobibachi couldn't be confirmed on the official page, so the guide text quotes no numbers for them; the full frame data table lists FAT's values for them (commit a8101eb, October 22, 2026) (Shinobibachi appears there as Hissatsu Shinobi Bachi). All 12 key-normal frame values were verified. Rechecked on October 23, 2026 against FAT's post-patch data (October 22 update): every key normal value matches, and the combos that use moves changed by the August 2026 patch were checked against the new numbers.",
       "pt": "Frame data lida na página oficial da Capcom (controle clássico) em 02/10/2026; os valores podem mudar com patches. Inputs da lista de comandos oficial. Combos e dano do guia japonês do dos236236 no note.com (atualizado em 29/03/2025, antes do patch de agosto de 2026), então o dano pode ser diferente agora. Kachousen, Ryuuenbu e Hissatsu Shinobibachi não puderam ser confirmados na página oficial, então o texto do guia não traz números para eles; a tabela completa de frame data lista os valores do FAT (commit a8101eb, 22 de outubro de 2026), onde o Shinobibachi aparece como Hissatsu Shinobi Bachi. Os 12 valores de frame dos normais foram verificados. Revisado em 23 de outubro de 2026 com os dados pós-patch do FAT (atualização de 22 de outubro): todos os valores dos normais principais conferem, e os combos que usam golpes alterados pelo patch de agosto de 2026 foram conferidos com os números novos."
@@ -228,7 +246,7 @@
       ["Stand MK","5MK","MK","n",9,3,18,5,-4,700,"","",0,1.58,null,null],
       ["Stand HK","5HK","HK","n",14,3,"19(22)",3,-3,900,"","",0,1.97,null,"The brief extended leg hurtbox on frame 13 of start-up (1F before active) is strike invincible (cannot counter-poke projectiles)"],
       ["Crouch LP","2LP","d+LP","n",4,3,7,4,-1,300,"ch sp su","",0,1.03,"20% Start",null],
-      ["Crouch MP","2MP","d+MP","n",6,4,"15(17)",5,-3,600,"sp su","",0,"1.07~1.23",null,null],
+      ["Crouch MP","2MP","d+MP","n",6,4,"16(17)",4,-3,600,"sp su","",0,"1.07~1.23",null,null],
       ["Crouch HP","2HP","d+HP","n",10,"2(8)3",19,4,-3,"800 (400*400)","","",0,"1.294~1.705",null,null],
       ["Crouch LK","2LK","d+LK","n",5,3,8,2,-2,200,"ch","",0,0.99,"20% Start",null],
       ["Crouch MK","2MK","d+MK","n",7,3,19,-2,-6,500,"sp su","",0,1.438,"20% Start",null],
@@ -246,7 +264,7 @@
       ["Hoshi Kujaku","4HK > HK","b+HK > HK","n",9,3,"30(38)","KD +48",-11,"2000 (800*600*600) {1200 (600x2)}","","",0,1.48,"Combo (3 hits)","Mai becomes fully invincible after the HK follow-up lands on hit"],
       ["Shiranui Gourin","LPLK","LP+LK","t",5,3,23,"KD +21",null,"1200(2040)","","",0,0.8,"20% Immediate",null],
       ["Fuusha Kuzushi","4LPLK","b+LP+LK","t",5,3,23,"KD +17",null,"1200(2040)","","",0,0.8,"20% Immediate",null],
-      ["Yume Zakura","LPLK (air)","LP+LK (air)","t",5,3,null,"KD +20",null,"1200(2040)","","air",0,0.79,"20% Immediate",null],
+      ["Yume Zakura","LPLK (air)","LP+LK (air)","t",5,3,null,"KD +22",null,"1200(2040)","","air",0,0.79,"20% Immediate",null],
       ["Drive Impact: Botan Ichige","HPHK","HP+HK","d",26,2,35,"KD (notes)",-3,800,"","",0,2.541,"20% Start",null],
       ["Drive Reversal: Yusura Ume","6HPHK","f+HP+HK","d","20(18)",3,26,"KD +23",-6,500,"","",0,1.46,null,"Fully invincible on frames 1-22 (blockstun) / frames 1-20 (reversal) Guaranteed to interrupt any Drive Rush canceled normal if performed immediately out of blockstun (unless the opponent reacts with an invincible move or counter)"],
       ["Drive Parry","MPMK","MP+MK","d",1,"12(2)","33(1)notes",null,null,null,"","",0,null,"50% Multiplier (Perfect)","Throw invincible during the recovery of a successful parry (just like during blockstun) Fully invincible for 6F after a successful Perfect Parry against a strike, which carries over to any attack you perform (ensuring a 5F or faster punish will always interrupt multi-hit attacks)"],

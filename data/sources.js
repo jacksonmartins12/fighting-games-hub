@@ -168,6 +168,13 @@
      "en": "Capcom's page (saved 2026-11-11, as \"OD Waning Moon\") confirms the values shown (on block −2, on hit +7). The inconsistency was only in FAT's stun value, which the hub doesn't display.",
      "pt": "A página da Capcom (salva em 11/11/2026, como \"OD Waning Moon\") confirma os valores mostrados (no block −2, no hit +7). A inconsistência estava só no valor de stun do FAT, que o hub não mostra."
     }
+   },
+   "Jus Cool > Waning Moon": {
+    "status": "official",
+    "detail": {
+     "en": "Balance patch of 2026-12-17 (Capcom): on block +1 → +2.",
+     "pt": "Patch de 17/12/2026 (Capcom): no block +1 → +2."
+    }
    }
   },
   "guile": {
@@ -184,6 +191,13 @@
      "en": "Value from Capcom's official page (saved 2026-11-11): active frames 4 (FAT had 5).",
      "pt": "Valor da página oficial da Capcom (salva em 11/11/2026): frames ativos 4 (o FAT tinha 5)."
     }
+   },
+   "LP Sonic Blade": {
+    "status": "official",
+    "detail": {
+     "en": "Balance patch of 2026-12-17 (Capcom): active 45 → 65.",
+     "pt": "Patch de 17/12/2026 (Capcom): active 45 → 65."
+    }
    }
   },
   "ingrid": {
@@ -199,6 +213,41 @@
     "detail": {
      "en": "Capcom's page (saved 2026-11-11) confirms the values shown (on block −3). The inconsistency was only in FAT's stun value, which the hub doesn't display.",
      "pt": "A página da Capcom (salva em 11/11/2026) confirma os valores mostrados (no block −3). A inconsistência estava só no valor de stun do FAT, que o hub não mostra."
+    }
+   },
+   "Crouch MK": {
+    "status": "official",
+    "detail": {
+     "en": "Balance patch of 2026-12-17 (Capcom): on hit +1 → +2.",
+     "pt": "Patch de 17/12/2026 (Capcom): no hit +1 → +2."
+    }
+   },
+   "MP Sun Flare": {
+    "status": "official",
+    "detail": {
+     "en": "Balance patch of 2026-12-17 (Capcom): active 6 → 8; recovery 21 → 19.",
+     "pt": "Patch de 17/12/2026 (Capcom): active 6 → 8; recovery 21 → 19."
+    }
+   },
+   "Sun Flare (lvl 1)": {
+    "status": "official",
+    "detail": {
+     "en": "Balance patch of 2026-12-17 (Capcom): active 6 → 8; recovery 21 → 19.",
+     "pt": "Patch de 17/12/2026 (Capcom): active 6 → 8; recovery 21 → 19."
+    }
+   },
+   "OD Sun Rise": {
+    "status": "check",
+    "detail": {
+     "en": "Balance patch of 2026-12-17 (Capcom): longer knockdown and more pushback, so the real advantage is above +40.",
+     "pt": "Patch de 17/12/2026 (Capcom): knockdown mais longo e mais distância, então a vantagem real passa de +40."
+    }
+   },
+   "Glowing Touch 2": {
+    "status": "check",
+    "detail": {
+     "en": "Balance patch of 2026-12-17 (Capcom): longer blowback, so the real advantage is above +44.",
+     "pt": "Patch de 17/12/2026 (Capcom): voo mais longo, então a vantagem real passa de +44."
     }
    }
   },
@@ -230,6 +279,20 @@
      "en": "Value from Capcom's official page (saved 2026-11-11): startup 18 (FAT had 19).",
      "pt": "Valor da página oficial da Capcom (salva em 11/11/2026): startup 18 (o FAT tinha 19)."
     }
+   },
+   "Jump HK": {
+    "status": "derived",
+    "detail": {
+     "en": "Balance patch of 2026-12-17 (Capcom): active 3(5)4 → 4(4)4. Capcom says the first hit went from 3 to 4 active frames; the gap to the second hit (5 to 4) is the hub's reading.",
+     "pt": "Patch de 17/12/2026 (Capcom): active 3(5)4 → 4(4)4. A Capcom diz que o primeiro hit passou de 3 para 4 frames ativos; o intervalo até o segundo hit (de 5 para 4) é leitura do hub."
+    }
+   },
+   "Intoxicated Assault 2": {
+    "status": "official",
+    "detail": {
+     "en": "Balance patch of 2026-12-17 (Capcom): on block −11 → −10.",
+     "pt": "Patch de 17/12/2026 (Capcom): no block −11 → −10."
+    }
    }
   },
   "juri": {
@@ -260,6 +323,27 @@
      "en": "Value from Capcom's official page (saved 2026-11-11): on block −31 (was −36). Where the cell lists versions, the alternates in parentheses are still FAT's.",
      "pt": "Valor da página oficial da Capcom (salva em 11/11/2026): no block −31 (era −36). Onde a célula lista versões, as alternativas entre parênteses continuam sendo do FAT."
     }
+   },
+   "Go Ohsatsu": {
+    "status": "check",
+    "detail": {
+     "en": "Balance patch of 2026-12-17 (Capcom): longer knockdown, so the real advantage is above +27.",
+     "pt": "Patch de 17/12/2026 (Capcom): knockdown mais longo, então a vantagem real passa de +27."
+    }
+   },
+   "Go Ohsatsu (stock)": {
+    "status": "check",
+    "detail": {
+     "en": "Balance patch of 2026-12-17 (Capcom): longer knockdown, so the real advantage is above +37.",
+     "pt": "Patch de 17/12/2026 (Capcom): knockdown mais longo, então a vantagem real passa de +37."
+    }
+   },
+   "OD Go Ohsatsu": {
+    "status": "check",
+    "detail": {
+     "en": "Balance patch of 2026-12-17 (Capcom): longer knockdown, so the real advantage is above +32.",
+     "pt": "Patch de 17/12/2026 (Capcom): knockdown mais longo, então a vantagem real passa de +32."
+    }
    }
   },
   "ken": {
@@ -268,6 +352,27 @@
     "detail": {
      "en": "Capcom's page (saved 2026-11-11, as \"Chin Buster\") confirms the values shown (on block −14). The inconsistency was only in FAT's stun value, which the hub doesn't display.",
      "pt": "A página da Capcom (salva em 11/11/2026, como \"Chin Buster\") confirma os valores mostrados (no block −14). A inconsistência estava só no valor de stun do FAT, que o hub não mostra."
+    }
+   },
+   "Stand HK": {
+    "status": "official",
+    "detail": {
+     "en": "Balance patch of 2026-12-17 (Capcom): on block −5 → −4.",
+     "pt": "Patch de 17/12/2026 (Capcom): no block −5 → −4."
+    }
+   },
+   "Forward Step Kick": {
+    "status": "official",
+    "detail": {
+     "en": "Balance patch of 2026-12-17 (Capcom): on hit +1 → +2.",
+     "pt": "Patch de 17/12/2026 (Capcom): no hit +1 → +2."
+    }
+   },
+   "OD Tatsumaki Senpukyaku": {
+    "status": "check",
+    "detail": {
+     "en": "Balance patch of 2026-12-17 (Capcom): cancels none → su2 su3; scaling none → 30% Start / Combo (2 hits). Also: longer ground bound, so the real advantage is above +28.",
+     "pt": "Patch de 17/12/2026 (Capcom): cancels nenhum → su2 su3; scaling nenhum → 30% Start / Combo (2 hits). Além disso: ground bound mais longo, então a vantagem real passa de +28."
     }
    }
   },
@@ -362,6 +467,20 @@
      "en": "Capcom counts this startup differently (from the follow-up itself, or as several separate hits), so the numbers were not compared one to one and the table keeps FAT's value.",
      "pt": "A Capcom conta esse startup de outro jeito (a partir da própria continuação, ou como vários hits separados), então os números não foram comparados um a um e a tabela mantém o valor do FAT."
     }
+   },
+   "Stand HK": {
+    "status": "official",
+    "detail": {
+     "en": "Balance patch of 2026-12-17 (Capcom): on block +2 → +3.",
+     "pt": "Patch de 17/12/2026 (Capcom): no block +2 → +3."
+    }
+   },
+   "Hisen Kick": {
+    "status": "official",
+    "detail": {
+     "en": "Balance patch of 2026-12-17 (Capcom): on block −3 → −2; invincibility none → Feet are projectile invincible on frames 18-29.",
+     "pt": "Patch de 17/12/2026 (Capcom): no block −3 → −2; invencibilidade nenhum → Feet are projectile invincible on frames 18-29."
+    }
    }
   },
   "lily": {
@@ -377,6 +496,20 @@
     "detail": {
      "en": "Capcom's page (saved 2026-11-11) confirms the values shown: startup 4, on hit +5, on block −1. The official page read on 2026-10-02 had disagreed with FAT on the on-hit value.",
      "pt": "A página da Capcom (salva em 11/11/2026) confirma os valores mostrados: startup 4, no hit +5, no block −1. A página oficial lida em 02/10/2026 tinha divergido do FAT no valor no hit."
+    }
+   },
+   "Crouch MP": {
+    "status": "official",
+    "detail": {
+     "en": "Balance patch of 2026-12-17 (Capcom): startup 8 → 7; on block −3 → −2.",
+     "pt": "Patch de 17/12/2026 (Capcom): startup 8 → 7; no block −3 → −2."
+    }
+   },
+   "Horn Breaker": {
+    "status": "official",
+    "detail": {
+     "en": "Balance patch of 2026-12-17 (Capcom): recovery 18 → 18(20).",
+     "pt": "Patch de 17/12/2026 (Capcom): recovery 18 → 18(20)."
     }
    }
   },
@@ -429,14 +562,28 @@
      "en": "Value from Capcom's official page (saved 2026-11-11): active frames 1 (was 8). Where the cell lists versions, the alternates in parentheses are still FAT's.",
      "pt": "Valor da página oficial da Capcom (salva em 11/11/2026): frames ativos 1 (era 8). Onde a célula lista versões, as alternativas entre parênteses continuam sendo do FAT."
     }
+   },
+   "OD Rising Uppercut": {
+    "status": "check",
+    "detail": {
+     "en": "Balance patch of 2026-12-17 (Capcom): the second hit now sends an airborne opponent farther and for a different time.",
+     "pt": "Patch de 17/12/2026 (Capcom): o segundo hit agora joga o oponente aéreo mais longe e por outro tempo."
+    }
+   },
+   "Slam Dunk": {
+    "status": "check",
+    "detail": {
+     "en": "Balance patch of 2026-12-17 (Capcom): now a hard knockdown, farther away.",
+     "pt": "Patch de 17/12/2026 (Capcom): agora é hard knockdown, mais longe."
+    }
    }
   },
   "ryu": {
    "Stand HK": {
     "status": "official",
     "detail": {
-     "en": "Capcom's page (saved 2026-11-11) confirms the values shown (on block +1, on hit +9). The inconsistency was only in FAT's stun value, which the hub doesn't display.",
-     "pt": "A página da Capcom (salva em 11/11/2026) confirma os valores mostrados (no block +1, no hit +9). A inconsistência estava só no valor de stun do FAT, que o hub não mostra."
+     "en": "Balance patch of 2026-12-17 (Capcom): on block +1 → +3. Before that: Capcom's page (saved 2026-11-11) confirms the values shown (on block +1, on hit +9). The inconsistency was only in FAT's stun value, which the hub doesn't display.",
+     "pt": "Patch de 17/12/2026 (Capcom): no block +1 → +3. Antes disso: A página da Capcom (salva em 11/11/2026) confirma os valores mostrados (no block +1, no hit +9). A inconsistência estava só no valor de stun do FAT, que o hub não mostra."
     }
    },
    "Crouch HP": {
@@ -477,8 +624,8 @@
    "OD Hashogeki": {
     "status": "official",
     "detail": {
-     "en": "Value from Capcom's official page (saved 2026-11-11): active frames 5 (FAT had 6).",
-     "pt": "Valor da página oficial da Capcom (salva em 11/11/2026): frames ativos 5 (o FAT tinha 6)."
+     "en": "Balance patch of 2026-12-17 (Capcom): scaling Combo (2 hits) → 30% Start / Combo (2 hits). Before that: Value from Capcom's official page (saved 2026-11-11): active frames 5 (FAT had 6).",
+     "pt": "Patch de 17/12/2026 (Capcom): scaling Combo (2 hits) → 30% Start / Combo (2 hits). Antes disso: Valor da página oficial da Capcom (salva em 11/11/2026): frames ativos 5 (o FAT tinha 6)."
     }
    },
    "Shin Shoryuken": {
@@ -494,6 +641,41 @@
      "en": "Value from Capcom's official page (saved 2026-11-11): on block −52(−54) (was −50(−54)). Where the cell lists versions, the alternates in parentheses are still FAT's.",
      "pt": "Valor da página oficial da Capcom (salva em 11/11/2026): no block −52(−54) (era −50(−54)). Onde a célula lista versões, as alternativas entre parênteses continuam sendo do FAT."
     }
+   },
+   "Stand HP": {
+    "status": "official",
+    "detail": {
+     "en": "Balance patch of 2026-12-17 (Capcom): recovery 18 → 18(19); on block −2 → −3.",
+     "pt": "Patch de 17/12/2026 (Capcom): recovery 18 → 18(19); no block −2 → −3."
+    }
+   },
+   "High Double Strike": {
+    "status": "official",
+    "detail": {
+     "en": "Balance patch of 2026-12-17 (Capcom): on block -8(-18) → +3.",
+     "pt": "Patch de 17/12/2026 (Capcom): no block -8(-18) → +3."
+    }
+   },
+   "LP Hashogeki": {
+    "status": "official",
+    "detail": {
+     "en": "Balance patch of 2026-12-17 (Capcom): scaling none → 30% Start.",
+     "pt": "Patch de 17/12/2026 (Capcom): scaling nenhum → 30% Start."
+    }
+   },
+   "OD Denjin Charge Hashogeki": {
+    "status": "official",
+    "detail": {
+     "en": "Balance patch of 2026-12-17 (Capcom): scaling none → 30% Start.",
+     "pt": "Patch de 17/12/2026 (Capcom): scaling nenhum → 30% Start."
+    }
+   },
+   "OD Hashogeki (Denjin Charge)": {
+    "status": "official",
+    "detail": {
+     "en": "Balance patch of 2026-12-17 (Capcom): scaling none → Starter scaling 30%.",
+     "pt": "Patch de 17/12/2026 (Capcom): scaling nenhum → Starter scaling 30%."
+    }
    }
   },
   "sagat": {
@@ -502,6 +684,13 @@
     "detail": {
      "en": "Capcom's page (saved 2026-11-11) confirms the values shown (on block +4, on hit +7). The inconsistency was only in FAT's stun value, which the hub doesn't display.",
      "pt": "A página da Capcom (salva em 11/11/2026) confirma os valores mostrados (no block +4, no hit +7). A inconsistência estava só no valor de stun do FAT, que o hub não mostra."
+    }
+   },
+   "OD Tiger Knee Crush": {
+    "status": "check",
+    "detail": {
+     "en": "Balance patch of 2026-12-17 (Capcom): up close it is now a hard knockdown.",
+     "pt": "Patch de 17/12/2026 (Capcom): de perto agora é hard knockdown."
     }
    }
   },
@@ -518,6 +707,41 @@
     "detail": {
      "en": "Value from Capcom's official page (saved 2026-11-11): startup 11 (FAT had 15).",
      "pt": "Valor da página oficial da Capcom (salva em 11/11/2026): startup 11 (o FAT tinha 15)."
+    }
+   },
+   "LP Arm of Justice": {
+    "status": "official",
+    "detail": {
+     "en": "Balance patch of 2026-12-17 (Capcom): scaling none → 20% Start.",
+     "pt": "Patch de 17/12/2026 (Capcom): scaling nenhum → 20% Start."
+    }
+   },
+   "MP Arm of Justice": {
+    "status": "official",
+    "detail": {
+     "en": "Balance patch of 2026-12-17 (Capcom): scaling none → 20% Start.",
+     "pt": "Patch de 17/12/2026 (Capcom): scaling nenhum → 20% Start."
+    }
+   },
+   "Breathing Ring": {
+    "status": "official",
+    "detail": {
+     "en": "Balance patch of 2026-12-17 (Capcom): active 37 → 42.",
+     "pt": "Patch de 17/12/2026 (Capcom): active 37 → 42."
+    }
+   },
+   "OD Breathing Ring": {
+    "status": "check",
+    "detail": {
+     "en": "Balance patch of 2026-12-17 (Capcom): startup 17 → 15. Also: active frames went up by 5 per the notes, but the table's 74 adds up two hits, so the new total isn't filled in.",
+     "pt": "Patch de 17/12/2026 (Capcom): startup 17 → 15. Além disso: os frames ativos subiram 5 segundo as notas, mas o 74 da tabela soma dois hits, então o novo total não foi preenchido."
+    }
+   },
+   "Indomitable Defense": {
+    "status": "official",
+    "detail": {
+     "en": "Balance patch of 2026-12-17 (Capcom): damage 1500 rec → 1000 rec.",
+     "pt": "Patch de 17/12/2026 (Capcom): dano 1500 rec → 1000 rec."
     }
    }
   },
@@ -564,6 +788,13 @@
     "detail": {
      "en": "Value from Capcom's official page (saved 2026-11-11): recovery 46 (FAT had 33).",
      "pt": "Valor da página oficial da Capcom (salva em 11/11/2026): recovery 46 (o FAT tinha 33)."
+    }
+   },
+   "Stand HK (hold)": {
+    "status": "official",
+    "detail": {
+     "en": "Balance patch of 2026-12-17 (Capcom): on block +2 → +3.",
+     "pt": "Patch de 17/12/2026 (Capcom): no block +2 → +3."
     }
    }
   },
@@ -623,6 +854,55 @@
      "en": "Value from Capcom's official page (saved 2026-11-11): on hit 8(13) (was 7(13)); on block 4(9) (was 3(9)). Where the cell lists versions, the alternates in parentheses are still FAT's.",
      "pt": "Valor da página oficial da Capcom (salva em 11/11/2026): no hit 8(13) (era 7(13)); no block 4(9) (era 3(9)). Onde a célula lista versões, as alternativas entre parênteses continuam sendo do FAT."
     }
+   },
+   "OD Electric Thunder": {
+    "status": "official",
+    "detail": {
+     "en": "Balance patch of 2026-12-17 (Capcom): scaling none → 30% Start / Combo (2 hits).",
+     "pt": "Patch de 17/12/2026 (Capcom): scaling nenhum → 30% Start / Combo (2 hits)."
+    }
+   },
+   "OD Electric Thunder (Lightning Beast)": {
+    "status": "official",
+    "detail": {
+     "en": "Balance patch of 2026-12-17 (Capcom): scaling none → Starter scaling 30% Combo scaling 20%.",
+     "pt": "Patch de 17/12/2026 (Capcom): scaling nenhum → Starter scaling 30% Combo scaling 20%."
+    }
+   },
+   "Aerial Rolling Attack (air)": {
+    "status": "official",
+    "detail": {
+     "en": "Balance patch of 2026-12-17 (Capcom): scaling none → 20% Start.",
+     "pt": "Patch de 17/12/2026 (Capcom): scaling nenhum → 20% Start."
+    }
+   },
+   "LP Aerial Rolling Attack (Lightning Beast)": {
+    "status": "official",
+    "detail": {
+     "en": "Balance patch of 2026-12-17 (Capcom): scaling Starter scaling 10% Immediate scaling 10% → Starter scaling 20% Immediate scaling 10%.",
+     "pt": "Patch de 17/12/2026 (Capcom): scaling Starter scaling 10% Immediate scaling 10% → Starter scaling 20% Immediate scaling 10%."
+    }
+   },
+   "MP Aerial Rolling Attack (Lightning Beast)": {
+    "status": "official",
+    "detail": {
+     "en": "Balance patch of 2026-12-17 (Capcom): scaling Starter scaling 10% Immediate scaling 10% → Starter scaling 20% Immediate scaling 10%.",
+     "pt": "Patch de 17/12/2026 (Capcom): scaling Starter scaling 10% Immediate scaling 10% → Starter scaling 20% Immediate scaling 10%."
+    }
+   },
+   "HP Aerial Rolling Attack (Lightning Beast)": {
+    "status": "official",
+    "detail": {
+     "en": "Balance patch of 2026-12-17 (Capcom): scaling Starter scaling 10% Immediate scaling 10% → Starter scaling 20% Immediate scaling 10%.",
+     "pt": "Patch de 17/12/2026 (Capcom): scaling Starter scaling 10% Immediate scaling 10% → Starter scaling 20% Immediate scaling 10%."
+    }
+   },
+   "OD Aerial Rolling Attack (air)": {
+    "status": "derived",
+    "detail": {
+     "en": "Balance patch of 2026-12-17 (Capcom): recovery 15 → 15(19); on block -3(3) → -7(-1). On block is the old value minus the 4 frames of recovery Capcom added; its page doesn't list that number.",
+     "pt": "Patch de 17/12/2026 (Capcom): recovery 15 → 15(19); no block -3(3) → -7(-1). O valor no block é o antigo menos os 4 frames de recovery que a Capcom acrescentou; a página dela não traz esse número."
+    }
    }
   },
   "chun-li": {
@@ -653,6 +933,20 @@
      "en": "Value from Capcom's official page (saved 2026-11-11): startup 11 (FAT had 10).",
      "pt": "Valor da página oficial da Capcom (salva em 11/11/2026): startup 11 (o FAT tinha 10)."
     }
+   },
+   "Hakkei": {
+    "status": "official",
+    "detail": {
+     "en": "Balance patch of 2026-12-17 (Capcom): on block −1 → +1.",
+     "pt": "Patch de 17/12/2026 (Capcom): no block −1 → +1."
+    }
+   },
+   "Aerial Kikosho": {
+    "status": "check",
+    "detail": {
+     "en": "Balance patch of 2026-12-17 (Capcom): scaling 30% Minimum → 30% Start / Combo (2 hits) / 30% Minimum. Also: 2 frames were added on block after the last hit, and the new number isn't published.",
+     "pt": "Patch de 17/12/2026 (Capcom): scaling 30% Minimum → 30% Start / Combo (2 hits) / 30% Minimum. Além disso: 2 frames foram acrescentados no block depois do último hit, e o novo número não foi publicado."
+    }
    }
   },
   "dhalsim": {
@@ -664,10 +958,17 @@
     }
    },
    "HK Yoga Blast": {
+    "status": "check",
+    "detail": {
+     "en": "Balance patch of 2026-12-17 (Capcom): longer knockdown, so the real advantage is above +47. Before that: Value from Capcom's official page (saved 2026-11-11): on block −3 (FAT had −1).",
+     "pt": "Patch de 17/12/2026 (Capcom): knockdown mais longo, então a vantagem real passa de +47. Antes disso: Valor da página oficial da Capcom (salva em 11/11/2026): no block −3 (o FAT tinha −1)."
+    }
+   },
+   "Drive Reversal: Yoga Illusion": {
     "status": "official",
     "detail": {
-     "en": "Value from Capcom's official page (saved 2026-11-11): on block −3 (FAT had −1).",
-     "pt": "Valor da página oficial da Capcom (salva em 11/11/2026): no block −3 (o FAT tinha −1)."
+     "en": "Balance patch of 2026-12-17 (Capcom): on hit KD +24 → KD +23.",
+     "pt": "Patch de 17/12/2026 (Capcom): no hit KD +24 → KD +23."
     }
    }
   },
@@ -706,6 +1007,20 @@
      "en": "Value from Capcom's official page (saved 2026-11-11): startup 29 (FAT had 1).",
      "pt": "Valor da página oficial da Capcom (salva em 11/11/2026): startup 29 (o FAT tinha 1)."
     }
+   },
+   "Jump LK": {
+    "status": "official",
+    "detail": {
+     "en": "Balance patch of 2026-12-17 (Capcom): scaling none → 20% Start.",
+     "pt": "Patch de 17/12/2026 (Capcom): scaling nenhum → 20% Start."
+    }
+   },
+   "OD Embrace": {
+    "status": "official",
+    "detail": {
+     "en": "Balance patch of 2026-12-17 (Capcom): on hit HKD +18 → HKD +46.",
+     "pt": "Patch de 17/12/2026 (Capcom): no hit HKD +18 → HKD +46."
+    }
    }
   },
   "marisa": {
@@ -714,6 +1029,13 @@
     "detail": {
      "en": "Value from Capcom's official page (saved 2026-11-11): active frames 5 (FAT had 4).",
      "pt": "Valor da página oficial da Capcom (salva em 11/11/2026): frames ativos 5 (o FAT tinha 4)."
+    }
+   },
+   "Crouch HK (hold)": {
+    "status": "check",
+    "detail": {
+     "en": "Balance patch of 2026-12-17 (Capcom): now a hard knockdown on a grounded opponent.",
+     "pt": "Patch de 17/12/2026 (Capcom): agora é hard knockdown em oponente no chão."
     }
    }
   },
@@ -731,6 +1053,20 @@
      "en": "Capcom counts this startup differently (from the follow-up itself, or as several separate hits), so the numbers were not compared one to one and the table keeps FAT's value.",
      "pt": "A Capcom conta esse startup de outro jeito (a partir da própria continuação, ou como vários hits separados), então os números não foram comparados um a um e a tabela mantém o valor do FAT."
     }
+   },
+   "Crouch MP": {
+    "status": "official",
+    "detail": {
+     "en": "Balance patch of 2026-12-17 (Capcom): recovery 15(17) → 16(17); on hit +5 → +4.",
+     "pt": "Patch de 17/12/2026 (Capcom): recovery 15(17) → 16(17); no hit +5 → +4."
+    }
+   },
+   "Yume Zakura": {
+    "status": "official",
+    "detail": {
+     "en": "Balance patch of 2026-12-17 (Capcom): on hit KD +20 → KD +22.",
+     "pt": "Patch de 17/12/2026 (Capcom): no hit KD +20 → KD +22."
+    }
    }
   },
   "rashid": {
@@ -739,6 +1075,13 @@
     "detail": {
      "en": "Value from Capcom's official page (saved 2026-11-11): on block −42 (FAT had −53).",
      "pt": "Valor da página oficial da Capcom (salva em 11/11/2026): no block −42 (o FAT tinha −53)."
+    }
+   },
+   "HP Spinning Mixer": {
+    "status": "official",
+    "detail": {
+     "en": "Balance patch of 2026-12-17 (Capcom): invincibility Invincible to airborne strikes on frames 6-12 Throw invincible on frames 8-10 → Invincible to airborne strikes on frames 5-12 Throw invincible on frames 8-10.",
+     "pt": "Patch de 17/12/2026 (Capcom): invencibilidade Invincible to airborne strikes on frames 6-12 Throw invincible on frames 8-10 → Invincible to airborne strikes on frames 5-12 Throw invincible on frames 8-10."
     }
    }
   },
@@ -763,6 +1106,13 @@
      "en": "Value from Capcom's official page (saved 2026-11-11): on block −25 (FAT had −23).",
      "pt": "Valor da página oficial da Capcom (salva em 11/11/2026): no block −25 (o FAT tinha −23)."
     }
+   },
+   "Twin Geyser": {
+    "status": "official",
+    "detail": {
+     "en": "Balance patch of 2026-12-17 (Capcom): recovery 43 → 42.",
+     "pt": "Patch de 17/12/2026 (Capcom): recovery 43 → 42."
+    }
    }
   },
   "zangief": {
@@ -771,6 +1121,34 @@
     "detail": {
      "en": "Value from Capcom's official page (saved 2026-11-11): startup 5 (FAT had 6); active frames 51 (FAT had 50).",
      "pt": "Valor da página oficial da Capcom (salva em 11/11/2026): startup 5 (o FAT tinha 6); frames ativos 51 (o FAT tinha 50)."
+    }
+   },
+   "German Suplex": {
+    "status": "check",
+    "detail": {
+     "en": "Balance patch of 2026-12-17 (Capcom): startup 5 → 8. Also: throw range went up, and the new range isn't published.",
+     "pt": "Patch de 17/12/2026 (Capcom): startup 5 → 8. Além disso: o alcance do throw aumentou, e o novo alcance não foi publicado."
+    }
+   },
+   "Brain Buster": {
+    "status": "check",
+    "detail": {
+     "en": "Balance patch of 2026-12-17 (Capcom): startup 5 → 8. Also: throw range went up, and the new range isn't published.",
+     "pt": "Patch de 17/12/2026 (Capcom): startup 5 → 8. Além disso: o alcance do throw aumentou, e o novo alcance não foi publicado."
+    }
+   },
+   "Siberian Express (near)": {
+    "status": "official",
+    "detail": {
+     "en": "Balance patch of 2026-12-17 (Capcom): recovery 41 → 55.",
+     "pt": "Patch de 17/12/2026 (Capcom): recovery 41 → 55."
+    }
+   },
+   "OD Siberian Express (near)": {
+    "status": "official",
+    "detail": {
+     "en": "Balance patch of 2026-12-17 (Capcom): recovery 44 → 55.",
+     "pt": "Patch de 17/12/2026 (Capcom): recovery 44 → 55."
     }
    }
   },
@@ -781,6 +1159,34 @@
      "en": "Value from Capcom's official page (saved 2026-11-11): recovery 20(37) (was 30(37)). Where the cell lists versions, the alternates in parentheses are still FAT's.",
      "pt": "Valor da página oficial da Capcom (salva em 11/11/2026): recovery 20(37) (era 30(37)). Onde a célula lista versões, as alternativas entre parênteses continuam sendo do FAT."
     }
+   },
+   "Crouch MP": {
+    "status": "official",
+    "detail": {
+     "en": "Balance patch of 2026-12-17 (Capcom): on hit +3 → +5; recovery 16 → 16(14).",
+     "pt": "Patch de 17/12/2026 (Capcom): no hit +3 → +5; recovery 16 → 16(14)."
+    }
+   },
+   "Crouch HP": {
+    "status": "official",
+    "detail": {
+     "en": "Balance patch of 2026-12-17 (Capcom): startup 11 → 10; active 4 → 5; recovery 17(19) → 16(18).",
+     "pt": "Patch de 17/12/2026 (Capcom): startup 11 → 10; active 4 → 5; recovery 17(19) → 16(18)."
+    }
+   },
+   "LP Hundred Hand Slap": {
+    "status": "official",
+    "detail": {
+     "en": "Balance patch of 2026-12-17 (Capcom): scaling Combo (2 hits) → 20% Start / Combo (2 hits).",
+     "pt": "Patch de 17/12/2026 (Capcom): scaling Combo (2 hits) → 20% Start / Combo (2 hits)."
+    }
+   },
+   "LP Hundred Hand Slap (Sumo Spirit)": {
+    "status": "official",
+    "detail": {
+     "en": "Balance patch of 2026-12-17 (Capcom): scaling Combo scaling 20% → Starter scaling 20% Combo scaling 20%.",
+     "pt": "Patch de 17/12/2026 (Capcom): scaling Combo scaling 20% → Starter scaling 20% Combo scaling 20%."
+    }
    }
   },
   "yasmine": {
@@ -789,6 +1195,62 @@
     "detail": {
      "en": "Value from Capcom's official page (saved 2026-11-11): on block −45 (was −48). Where the cell lists versions, the alternates in parentheses are still FAT's.",
      "pt": "Valor da página oficial da Capcom (salva em 11/11/2026): no block −45 (era −48). Onde a célula lista versões, as alternativas entre parênteses continuam sendo do FAT."
+    }
+   },
+   "Stand HP": {
+    "status": "official",
+    "detail": {
+     "en": "Balance patch of 2026-12-17 (Capcom): damage 800 (200x2*400) → 900 (300x3).",
+     "pt": "Patch de 17/12/2026 (Capcom): dano 800 (200x2*400) → 900 (300x3)."
+    }
+   },
+   "Kumbinasyong Pampabagsak": {
+    "status": "check",
+    "detail": {
+     "en": "Balance patch of 2026-12-17 (Capcom): cancels none → sp su; scaling none → Combo (2 hits). Also: knockdown changed (farther, shorter flight).",
+     "pt": "Patch de 17/12/2026 (Capcom): cancels nenhum → sp su; scaling nenhum → Combo (2 hits). Além disso: knockdown mudou (mais longe, voo mais curto)."
+    }
+   },
+   "OD Alon (Bayani Mode)": {
+    "status": "official",
+    "detail": {
+     "en": "Balance patch of 2026-12-17 (Capcom): on block −1 → +1.",
+     "pt": "Patch de 17/12/2026 (Capcom): no block −1 → +1."
+    }
+   },
+   "OD Talim ng Hangin": {
+    "status": "official",
+    "detail": {
+     "en": "Balance patch of 2026-12-17 (Capcom): startup 20 → 17.",
+     "pt": "Patch de 17/12/2026 (Capcom): startup 20 → 17."
+    }
+   },
+   "Linya ng Liwanag": {
+    "status": "derived",
+    "detail": {
+     "en": "Balance patch of 2026-12-17 (Capcom): startup 22(30) → 20(28). Tapped version; holding the kicks keeps the old 22(30). The second hit's frame (28) is counted by the hub. Capcom gives +2 on block for the second hit.",
+     "pt": "Patch de 17/12/2026 (Capcom): startup 22(30) → 20(28). Versão com toque; segurar os chutes mantém o antigo 22(30). O frame do segundo hit (28) é conta do hub. A Capcom dá +2 no block para o segundo hit."
+    }
+   },
+   "Tatlong Hiwa": {
+    "status": "check",
+    "detail": {
+     "en": "Balance patch of 2026-12-17 (Capcom): longer blowback, so the real advantage is above +25.",
+     "pt": "Patch de 17/12/2026 (Capcom): voo mais longo, então a vantagem real passa de +25."
+    }
+   },
+   "LP Alon (Bayani Mode)": {
+    "status": "check",
+    "detail": {
+     "en": "Balance patch of 2026-12-17 (Capcom): knockdown changed (longer flight, shorter time on the ground).",
+     "pt": "Patch de 17/12/2026 (Capcom): knockdown mudou (voo mais longo, menos tempo no chão)."
+    }
+   },
+   "MP Alon (Bayani Mode)": {
+    "status": "check",
+    "detail": {
+     "en": "Balance patch of 2026-12-17 (Capcom): longer ground bound, so the real advantage is above +42.",
+     "pt": "Patch de 17/12/2026 (Capcom): ground bound mais longo, então a vantagem real passa de +42."
     }
    }
   },
@@ -806,6 +1268,13 @@
      "en": "Range: tested in Training Mode by the hub's author (2026-12-01), this 5MK has much more reach than Ken's moves, as Zangief_bolado's lesson says. FAT's range column shows almost the same reach as Ken's 5MK (1.729 against 1.73). The table keeps FAT's numbers.",
      "pt": "Alcance: no teste do autor do hub no Modo Treino (01/12/2026), este 5MK tem muito mais alcance que os golpes do Ken, como diz a aula do Zangief_bolado. A coluna de alcance do FAT mostra quase o mesmo alcance do 5MK do Ken (1,729 contra 1,73). A tabela mantém os números do FAT."
     }
+   },
+   "Crouch HP": {
+    "status": "official",
+    "detail": {
+     "en": "Balance patch of 2026-12-17 (Capcom): on block −9 → −4.",
+     "pt": "Patch de 17/12/2026 (Capcom): no block −9 → −4."
+    }
    }
   },
   "manon": {
@@ -814,6 +1283,40 @@
     "detail": {
      "en": "Capcom counts this startup differently (from the follow-up itself, or as several separate hits), so the numbers were not compared one to one and the table keeps FAT's value.",
      "pt": "A Capcom conta esse startup de outro jeito (a partir da própria continuação, ou como vários hits separados), então os números não foram comparados um a um e a tabela mantém o valor do FAT."
+    }
+   },
+   "HK Dégagé": {
+    "status": "official",
+    "detail": {
+     "en": "Balance patch of 2026-12-17 (Capcom): on hit +3 → 3(4); on block −9 → −10.",
+     "pt": "Patch de 17/12/2026 (Capcom): no hit +3 → 3(4); no block −9 → −10."
+    }
+   }
+  },
+  "c-viper": {
+   "Crouch MK": {
+    "status": "official",
+    "detail": {
+     "en": "Balance patch of 2026-12-17 (Capcom): recovery 17 → 17(19).",
+     "pt": "Patch de 17/12/2026 (Capcom): recovery 17 → 17(19)."
+    }
+   }
+  },
+  "ed": {
+   "Crouch LP": {
+    "status": "official",
+    "detail": {
+     "en": "Balance patch of 2026-12-17 (Capcom): on hit +3 → +4.",
+     "pt": "Patch de 17/12/2026 (Capcom): no hit +3 → +4."
+    }
+   }
+  },
+  "elena": {
+   "Trunk Slap 2": {
+    "status": "official",
+    "detail": {
+     "en": "Balance patch of 2026-12-17 (Capcom): on block −11 → −17; recovery 26 → 26(32).",
+     "pt": "Patch de 17/12/2026 (Capcom): no block −11 → −17; recovery 26 → 26(32)."
     }
    }
   }

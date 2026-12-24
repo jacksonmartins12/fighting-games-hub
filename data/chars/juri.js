@@ -210,6 +210,7 @@
       "pt": "Observe os stocks de Fuha: sem stock o Saihasho dela é -8 e a pressão é mais fraca; com stock, espere especiais potencializados e combos maiores. Puna o Tensenrin defendido (-37 ou pior), o Go Ohsatsu (-11) e o 2HP (-11). Antes de correr atrás de um L Fuhajin de longe, confira se o seu punish alcança. Respeite o 5MP (+2) de perto e use Drive Parry ou defenda os frame traps dela."
     },
     "sources": [
+      "https://www.streetfighter.com/6/buckler/battle_change",
       "https://www.streetfighter.com/6/character/juri/frame",
       "https://www.streetfighter.com/6/ja-jp/character/juri/frame",
       "https://www.streetfighter.com/6/en-us/character/juri/movelist",
@@ -217,6 +218,23 @@
       "https://sf6-lab.net/en/fighters/juri/combo",
       "https://sf6-lab.net/en/fighters/juri/counter"
     ],
+    "patch": {
+      "date": "2026-12-17",
+      "items": [
+        {
+          "en": "All versions of Go Ohsatsu (236HK) knock down for longer; Capcom says she can stock a Fuha afterwards and still be plus.",
+          "pt": "Todas as versões do Go Ohsatsu (236HK) derrubam por mais tempo; a Capcom diz que dá para guardar um Fuha depois e continuar com vantagem."
+        },
+        {
+          "en": "LP Tensenrin keeps an airborne opponent up longer, for a follow-up with HP or OD Tensenrin or SA1.",
+          "pt": "O LP Tensenrin deixa o oponente aéreo mais tempo no ar, para continuar com HP ou OD Tensenrin ou com a SA1."
+        },
+        {
+          "en": "5HK sends the opponent less far on Punish Counter, and OD Tensenrin works later in juggles.",
+          "pt": "O 5HK joga o oponente menos longe em Punish Counter, e o OD Tensenrin entra mais tarde em juggles."
+        }
+      ]
+    },
     "data_note": {
       "en": "Frame data from Capcom's official frame data page (EN and JP agree, Classic controls), read Oct 2026 after the Aug 2026 patch. Tensenrin's invincibility couldn't be confirmed, so the guide makes no claim about it. Combos from SF6 Lab (updated 2026-08-31). Values may change with patches. Rechecked on October 23, 2026 against FAT's post-patch data (October 22 update): every key normal value matches, and the combos that use moves changed by the August 2026 patch were checked against the new numbers.",
       "pt": "Frame data da página oficial da Capcom (EN e JP batem, controle Clássico), lida em out/2026 depois do patch de ago/2026. A invencibilidade do Tensenrin não pôde ser confirmada, então o guia não afirma nada sobre ela. Combos do SF6 Lab (atualizado em 31/08/2026). Os valores podem mudar com patches. Revisado em 23 de outubro de 2026 com os dados pós-patch do FAT (atualização de 22 de outubro): todos os valores dos normais principais conferem, e os combos que usam golpes alterados pelo patch de agosto de 2026 foram conferidos com os números novos."

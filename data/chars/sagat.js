@@ -219,12 +219,26 @@
       "pt": "Não pule de forma previsível contra os anti-airs do Sagat; ande e defenda os fireballs, use Drive Parry e procure brechas para entrar com Drive Rush. Puna forte o Tiger Uppercut defendido (-37) e o 4HP defendido (-10), e faça whiff punish nos golpes fortes lentos, como o 5HP. Fique atento ao Mighty Tiger (overhead) saindo do Tiger Nexus."
     },
     "sources": [
+      "https://www.streetfighter.com/6/buckler/battle_change",
       "https://www.streetfighter.com/6/character/sagat/frame",
       "https://www.streetfighter.com/6/character/sagat/movelist",
       "https://note.com/dos236236/n/n3bfaf4f68e0b",
       "https://www.1v1me.com/blog/street-fighter-6-sagat-tips-and-tricks",
       "https://www.redbull.com/us-en/street-fighter-6-fighter-characters-overview"
     ],
+    "patch": {
+      "date": "2026-12-17",
+      "items": [
+        {
+          "en": "OD Tiger Knee Crush is a hard knockdown up close, reaches farther on its first active frame, and is +2 (was +1) when a crouching opponent blocks the last hit.",
+          "pt": "O OD Tiger Knee Crush é hard knockdown de perto, alcança mais longe no primeiro frame ativo, e fica +2 (era +1) quando um oponente abaixado defende o último hit."
+        },
+        {
+          "en": "Tiger Cannon (SA1) connects fully more often in the corner.",
+          "pt": "O Tiger Cannon (SA1) conecta inteiro com mais frequência no canto."
+        }
+      ]
+    },
     "data_note": {
       "en": "Frame data from the official Capcom frame page (read Oct 2, 2026; it reflects the Aug 3, 2026 patch); values may change with patches. Combos come from a dos236236 note.com article (updated Sept 2025); the Aug 2026 patch added starter scaling to 2MP, so damage will be lower. Rechecked on October 23, 2026 against FAT's post-patch data (October 22 update): every key normal value matches, and the combos that use moves changed by the August 2026 patch were checked against the new numbers.",
       "pt": "Frame data da página oficial da Capcom (lida em 02/10/2026; já reflete o patch de 03/08/2026); os valores podem mudar com patches. Os combos vêm de um artigo do dos236236 no note.com (atualizado em set/2025); o patch de ago/2026 adicionou scaling de starter ao 2MP, então o dano será menor. Revisado em 23 de outubro de 2026 com os dados pós-patch do FAT (atualização de 22 de outubro): todos os valores dos normais principais conferem, e os combos que usam golpes alterados pelo patch de agosto de 2026 foram conferidos com os números novos."

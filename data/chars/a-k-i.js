@@ -201,10 +201,20 @@
       "pt": "Evite ser envenenado de graça: defenda ou dê parry no Nightshade Pulse e puna se ela soltar muito perto (-10 no block). Pressione de perto, já que ela não tem reversal invencível sem barra, e lembre que 2MK, Qiu Niu e OD Cruel Fate são plus no block, então não aperte botão logo depois de defender esses golpes. Puna os finalizadores de Serpent Lash defendidos."
     },
     "sources": [
+      "https://www.streetfighter.com/6/buckler/battle_change",
       "https://www.streetfighter.com/6/character/aki/frame",
       "https://www.streetfighter.com/6/character/aki/movelist",
       "https://sportskeeda.com/esports/street-fighter-6-a-k-i-guide-bnb-combos-corner-punish-counters"
     ],
+    "patch": {
+      "date": "2026-12-17",
+      "items": [
+        {
+          "en": "OD Nightshade Pulse (214PP) can now be canceled into Sinister Slide (2PP), with the same timing as Snake Step.",
+          "pt": "O OD Nightshade Pulse (214PP) agora cancela em Sinister Slide (2PP), no mesmo timing do Snake Step."
+        }
+      ]
+    },
     "data_note": {
       "en": "Frame data read from the official Capcom frame data page (classic controls) on 2026-10-02; values may change with patches. Inputs from the official command list. Combos from Sportskeeda's A.K.I. guide (undated, 2023 era, not re-tested on the current patch). All 12 key-normal frame values were verified. Rechecked on October 23, 2026 against FAT's post-patch data (October 22 update): every key normal value matches, and the combos that use moves changed by the August 2026 patch were checked against the new numbers.",
       "pt": "Frame data lida na página oficial da Capcom (controle Clássico) em 02/10/2026; os valores podem mudar com patches. Inputs da lista de comandos oficial. Combos do guia de A.K.I. da Sportskeeda (sem data, da época de 2023, não testados no patch atual). Os 12 valores de frame dos normais foram verificados. Revisado em 23 de outubro de 2026 com os dados pós-patch do FAT (atualização de 22 de outubro): todos os valores dos normais principais conferem, e os combos que usam golpes alterados pelo patch de agosto de 2026 foram conferidos com os números novos."

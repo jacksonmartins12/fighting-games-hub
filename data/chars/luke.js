@@ -210,11 +210,29 @@
       "pt": "O Luke quer ficar na média distância com 2MP e Sand Blast, então observe se ele está segurando espaço ou começando um Drive Rush. Aprenda cada versão do Sand Blast separadamente em vez de tentar pular na reação contra todas. As versões do Flash Knuckle têm recuperação diferente, então teste no training mode. Puna os reversals: o SF6 Lab lista o M Rising Uppercut em -29, H -33, OD -40 e o SA3 Pale Rider em -42 no block. Depois de um knockdown, espere throw, 2MP meaty ou shimmy."
     },
     "sources": [
+      "https://www.streetfighter.com/6/buckler/battle_change",
       "https://www.streetfighter.com/6/character/luke/frame",
       "https://www.streetfighter.com/6/en-us/character/luke/movelist",
       "https://sf6-lab.net/en/fighters/luke/combo",
       "https://sf6-lab.net/en/fighters/luke/counter"
     ],
+    "patch": {
+      "date": "2026-12-17",
+      "items": [
+        {
+          "en": "OD Rising Uppercut sends an airborne opponent farther away, so it is harder to keep the advantage by following with Drive Rush.",
+          "pt": "O OD Rising Uppercut joga o oponente aéreo mais longe, então é mais difícil manter a vantagem emendando um Drive Rush."
+        },
+        {
+          "en": "Slam Dunk is now a hard knockdown and connects better in combos.",
+          "pt": "O Slam Dunk agora é hard knockdown e conecta melhor em combos."
+        },
+        {
+          "en": "The second hit of Snapback Combo (5MP > MP) reaches farther, and j.MP cancels from its first active frame.",
+          "pt": "O segundo hit do Snapback Combo (5MP > MP) alcança mais longe, e o j.MP cancela desde o primeiro frame ativo."
+        }
+      ]
+    },
     "data_note": {
       "en": "Normal frame data (startup / on block / on hit) from the official Capcom frame data page, Classic controls, read twice on 2026-10-02 (after the 2026-08-03 balance patch); both reads matched. Combos from SF6 Lab (updated 2026-08-31, post-patch). Values may change with future patches. Rising Uppercut and SA3 on-block values are from SF6 Lab, not the official page. Rechecked on October 23, 2026 against FAT's post-patch data (October 22 update): every key normal value matches, and the combos that use moves changed by the August 2026 patch were checked against the new numbers.",
       "pt": "Frame data dos normais (startup / no block / no hit) da página oficial da Capcom, controle Clássico, lida duas vezes em 02/10/2026 (depois do patch de balanceamento de 03/08/2026); as duas leituras bateram. Combos do SF6 Lab (atualizado em 31/08/2026, pós-patch). Os valores podem mudar em patches futuros. Os valores no block do Rising Uppercut e do SA3 são do SF6 Lab, não da página oficial. Revisado em 23 de outubro de 2026 com os dados pós-patch do FAT (atualização de 22 de outubro): todos os valores dos normais principais conferem, e os combos que usam golpes alterados pelo patch de agosto de 2026 foram conferidos com os números novos."

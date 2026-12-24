@@ -210,12 +210,26 @@
       "pt": "Passe pela meia distância do Ed: ande para frente ou use Drive Rush quando ele soltar um Flicker apertado, e pule os Psycho Sparks lentos na leitura. De perto, ele não tem reversal invencível rápido sem barra, então pressione no wakeup. Defenda e puna o Psycho Uppercut (-13 ou pior), o Psycho Blitz M/H (-12) e o 2HP (-12). O Kill Rush fica em estado de counter-hit o tempo todo, então um botão rápido pode pará-lo. Fique atento ao Psycho Knuckle quando ele segura HP: causa crumple no hit."
     },
     "sources": [
+      "https://www.streetfighter.com/6/buckler/battle_change",
       "https://www.streetfighter.com/6/character/ed/frame",
       "https://github.com/D4RKONION/FAT (src/js/constants/framedata/SF6FrameData.json, v5.9.0, commit 7f93cb8, 2026-06-14)",
       "https://github.com/D4RKONION/FAT (src/js/constants/combos/SF6Combos.json, v5.9.0, 2026-06-14)",
       "https://gamefaqs.gamespot.com/boards/358511-street-fighter-6/80677775",
       "https://streetfighter.fandom.com/wiki/Psycho_Flicker"
     ],
+    "patch": {
+      "date": "2026-12-17",
+      "items": [
+        {
+          "en": "2LP: on hit +3 → +4. On Counter Hit it now links into 5LK, and from a Drive Rush or on Punish Counter into 2MP.",
+          "pt": "2LP: no hit +3 → +4. Em Counter Hit agora linka em 5LK, e saindo de Drive Rush ou em Punish Counter, em 2MP."
+        },
+        {
+          "en": "Held Psycho Flicker has a second charge level: 200 more damage, and the LK and MK versions pull the opponent closer on block. It now fires by itself after 84 frames (it was 115).",
+          "pt": "O Psycho Flicker segurado tem um segundo nível de carga: 200 de dano a mais, e as versões LK e MK puxam o oponente para mais perto no block. Agora ele sai sozinho depois de 84 frames (eram 115)."
+        }
+      ]
+    },
     "data_note": {
       "en": "Startup and on-block values for the key normals were read from the official Capcom frame data page (Classic controls) on 2 Oct 2026, after the 3 Aug 2026 balance patch, and cross-checked with FAT v5.9.0 (June 2026). Special-move frame numbers quoted in the text come from FAT (pre-patch) unless stated otherwise. Combo routes come from the FAT combo list (June 2026); damage values were left out because they predate the patch. Values may change with future patches. The note on SFV inputs comes from the Street Fighter fandom wiki (Psycho Flicker) and a GameFAQs thread; SF6 Classic inputs were confirmed on the official frame data page. Rechecked on October 23, 2026 against FAT's post-patch data (October 22 update): every key normal value matches, and the combos that use moves changed by the August 2026 patch were checked against the new numbers.",
       "pt": "Os valores de startup e no block dos normais principais foram lidos na página oficial de frame data da Capcom (controle Clássico) em 2 out. 2026, depois do patch de balanceamento de 3 ago. 2026, e conferidos com o FAT v5.9.0 (junho 2026). Os números de frames de especiais citados no texto vêm do FAT (pré-patch), salvo indicação. As rotas de combo vêm da lista de combos do FAT (junho 2026); o dano foi omitido porque é anterior ao patch. Os valores podem mudar com patches futuros. A observação sobre os comandos do SFV vem da wiki fandom de Street Fighter (Psycho Flicker) e de um tópico do GameFAQs; os comandos Clássicos do SF6 foram confirmados na página oficial de frame data. Revisado em 23 de outubro de 2026 com os dados pós-patch do FAT (atualização de 22 de outubro): todos os valores dos normais principais conferem, e os combos que usam golpes alterados pelo patch de agosto de 2026 foram conferidos com os números novos."
@@ -229,7 +243,7 @@
       ["Stand LK","5LK","LK","n",6,2,13,3,-3,300,"tc","",0,1.3,"20% Start","Hurtbox extensions on frames 3-5 are projectile invincible"],
       ["Stand MK","5MK","MK","n",10,2,"16(20)",0,-5,600,"sp su tc","",0,1.661,null,"Hurtbox extensions on frames 4-9 are projectile invincible (more susceptible to strike counter-pokes)"],
       ["Stand HK","5HK","HK","n",10,3,12,8,4,800,"sp su","",0,1.222,null,null],
-      ["Crouch LP","2LP","d+LP","n",4,3,10,3,-3,200,"ch","",0,1.02,"20% Start",null],
+      ["Crouch LP","2LP","d+LP","n",4,3,10,4,-3,200,"ch","",0,1.02,"20% Start",null],
       ["Crouch MP","2MP","d+MP","n",8,3,19,2,-6,500,"sp su","",0,1.411,"20% Start",null],
       ["Crouch HP","2HP","d+HP","n",10,4,24,"KD +30",-12,900,"","",0,1.782,null,null],
       ["Crouch LK","2LK","d+LK","n",5,2,12,2,-4,300,"sp su","",0,1.3,"20% Start","Hurtbox extensions on frames 3-4 are projectile invincible"],

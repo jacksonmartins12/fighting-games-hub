@@ -219,11 +219,29 @@
       "pt": "Tenha paciência e ganhe terreno aos poucos: ande e defenda as bolas de fogo em vez de pular de longe, e dê whiff punish nos pokes lentos e esticados dele (os membros têm hurtbox) com seus botões longos ou Drive Rush. Quando chegar perto, fique perto; ele não tem reversal invencível sem barra, então mantenha a pressão com golpes plus e throws. Reaja aos teleportes crus: eles são muito puníveis."
     },
     "sources": [
+      "https://www.streetfighter.com/6/buckler/battle_change",
       "https://www.streetfighter.com/6/character/dhalsim/frame",
       "https://www.streetfighter.com/6/character/dhalsim/movelist",
       "https://www.eventhubs.com/moves/sf6/dhalsim/",
       "https://sf6-lab.net/en/fighters/dhalsim/combo"
     ],
+    "patch": {
+      "date": "2026-12-17",
+      "items": [
+        {
+          "en": "Held Yoga Fire: there is now a gap between the two hits on block, with more pushback, and an airborne hit allows a follow-up such as 5HK.",
+          "pt": "Yoga Fire segurado: agora há um intervalo entre os dois hits no block, com mais pushback, e um hit aéreo permite continuar com golpes como o 5HK."
+        },
+        {
+          "en": "HK Yoga Blast knocks down for longer, so there is more time to charge a Yoga Fire, teleport or Drive Rush in.",
+          "pt": "O HK Yoga Blast derruba por mais tempo, então sobra mais tempo para carregar um Yoga Fire, teleportar ou entrar com Drive Rush."
+        },
+        {
+          "en": "Drive Reversal: on hit +24 → +23, like the rest of the cast.",
+          "pt": "Drive Reversal: no hit +24 → +23, igual ao resto do elenco."
+        }
+      ]
+    },
     "data_note": {
       "en": "Frame data read from the official Capcom frame data page (classic controls) on 2026-10-02; values may change with patches. Inputs from the official command list. Combos and frame advantage after knockdowns from SF6 Lab (updated 2026-08-31, after the Aug 2026 patch). Yoga Blast and Yoga Teleport couldn't be confirmed on the official page, so the guide text quotes no numbers for them; the full frame data table lists FAT's values for them (commit a8101eb, October 22, 2026). All 12 key-normal frame values were verified. Rechecked on October 23, 2026 against FAT's post-patch data (October 22 update): every key normal value matches, and the combos that use moves changed by the August 2026 patch were checked against the new numbers.",
       "pt": "Frame data lida na página oficial da Capcom (controle Clássico) em 02/10/2026; os valores podem mudar com patches. Inputs da lista de comandos oficial. Combos e vantagem após knockdown do SF6 Lab (atualizado em 31/08/2026, depois do patch de agosto de 2026). Yoga Blast e Yoga Teleport não puderam ser confirmados na página oficial, então o texto do guia não traz números para eles; a tabela completa de frame data lista os valores do FAT (commit a8101eb, 22 de outubro de 2026). Os 12 valores de frame dos normais foram verificados. Revisado em 23 de outubro de 2026 com os dados pós-patch do FAT (atualização de 22 de outubro): todos os valores dos normais principais conferem, e os combos que usam golpes alterados pelo patch de agosto de 2026 foram conferidos com os números novos."
@@ -265,7 +283,7 @@
       ["Yoga Throw","4LPLK","b+LP+LK","t",5,3,23,"KD +19",null,1200,"","",0,0.8,"20% Immediate",null],
       ["Yoga Splash","2LPLK","d+LP+LK","t",5,3,23,"KD +35",null,1200,"","",0,0.8,"20% Immediate",null],
       ["Drive Impact: Yoga Rise","HPHK","HP+HK","d",26,2,35,"KD (notes)",-3,800,"","",0,2.258,"20% Start",null],
-      ["Drive Reversal: Yoga Illusion","6HPHK","f+HP+HK","d","20(18)",3,26,"KD +24",-6,500,"","",0,1.3,null,"Fully invincible on frames 1-22 (blockstun) / frames 1-20 (reversal) Guaranteed to interrupt any Drive Rush canceled normal if performed immediately out of blockstun (unless the opponent reacts with an invincible move or counter)"],
+      ["Drive Reversal: Yoga Illusion","6HPHK","f+HP+HK","d","20(18)",3,26,"KD +23",-6,500,"","",0,1.3,null,"Fully invincible on frames 1-22 (blockstun) / frames 1-20 (reversal) Guaranteed to interrupt any Drive Rush canceled normal if performed immediately out of blockstun (unless the opponent reacts with an invincible move or counter)"],
       ["Drive Parry","MPMK","MP+MK","d",1,"12(2)","33(1)notes",null,null,null,"","",0,null,"50% Multiplier (Perfect)","Throw invincible during the recovery of a successful parry (just like during blockstun) Fully invincible for 6F after a successful Perfect Parry against a strike, which carries over to any attack you perform (ensuring a 5F or faster punish will always interrupt multi-hit attacks)"],
       ["Drive Rush","MPMK / 66 (cancel)","MP+MK / f,f (cancel)","d","9(11)","45(46)","24(23)",null,null,null,"","var",0,null,"15% Multiplier (Mid-Combo)",null],
       ["Perfect Parry (strike)","MPMK","MPMK","d",1,null,1,null,null,0,"","",0,null,"Starter scaling 50%","Perfect Parry activates when an attack is absorbed on the frame a parry is input, or on the next frame. (For high and overhead attacks, the player must press the direction away from the opponent. For low attacks, down and back) If no direction is inputted the result will be a regular parry with an additional Drive increase of 3000. Fully invincible for 5 frames once recovery is over (invincibility not granted if you continue the parry) The player on the receiving end of a Perfect Parry cannot cancel and is forced into a Punish Counter state until their move is finished"],

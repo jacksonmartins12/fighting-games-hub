@@ -210,11 +210,29 @@
       "pt": "Defenda e puna os especiais quando ele não tiver mine e ficar perto. Quando houver mine plantada, jogue com mais cuidado: ela deixa os especiais mais seguros, então espere o efeito passar ou use Drive Parry. Fique atento ao Shadow Rise e ao overhead Psycho Hammer depois de Drive Rush, e evite apertar botões lentos depois do 5HP e do 4HK dele (+1)."
     },
     "sources": [
+      "https://www.streetfighter.com/6/buckler/battle_change",
       "https://www.streetfighter.com/6/character/vega_mbison/frame",
       "https://www.streetfighter.com/6/character/vega_mbison/movelist",
       "https://note.com/bonmoko_3/n/nedc754b80241?hl=en",
       "https://esports.gg/guides/street-fighter-6/m-bisons-moveset-in-street-fighter-6-character-guide/"
     ],
+    "patch": {
+      "date": "2026-12-17",
+      "items": [
+        {
+          "en": "2HP: on block −9 → −4, gains 3,500 Drive (was 2,000) and on Punish Counter it launches the opponent into a spin that allows a follow-up.",
+          "pt": "2HP: no block −9 → −4, ganha 3.500 de Drive (eram 2.000) e em Punish Counter joga o oponente girando no ar, o que permite continuar."
+        },
+        {
+          "en": "HP Backfist Combo: the first hit gains 1,750 Drive (was 1,250).",
+          "pt": "HP Backfist Combo: o primeiro hit ganha 1.750 de Drive (eram 1.250)."
+        },
+        {
+          "en": "Two bug fixes on Head Press and Somersault Skull Diver.",
+          "pt": "Duas correções de bug no Head Press e no Somersault Skull Diver."
+        }
+      ]
+    },
     "data_note": {
       "en": "Frame data from the official Capcom frame page (checked twice, Oct 2, 2026; it reflects the Aug 3, 2026 patch); values may change with patches. Combos come from bonmoko's guide (202506 ver., updated Jan 2026); not re-tested after the Aug 2026 patch. Rechecked on October 23, 2026 against FAT's post-patch data (October 22 update): every key normal value matches, and the combos that use moves changed by the August 2026 patch were checked against the new numbers.",
       "pt": "Frame data da página oficial da Capcom (conferida duas vezes em 02/10/2026; já reflete o patch de 03/08/2026); os valores podem mudar com patches. Os combos vêm do guia do bonmoko (versão 202506, atualizado em jan/2026); não foram testados de novo depois do patch de ago/2026. Revisado em 23 de outubro de 2026 com os dados pós-patch do FAT (atualização de 22 de outubro): todos os valores dos normais principais conferem, e os combos que usam golpes alterados pelo patch de agosto de 2026 foram conferidos com os números novos."
@@ -230,7 +248,7 @@
       ["Stand HK","5HK","HK","n",13,4,19,6,-2,900,"","",0,1.59,null,"Extended foot hurtbox is invincible to airborne strikes on frames 13-16 The brief extended leg hurtbox on frame 12 of start-up (1F before active) is strike invincible (cannot counter-poke projectiles)"],
       ["Crouch LP","2LP","d+LP","n",4,2,10,4,-2,300,"ch sp su","",0,1.06,"20% Start",null],
       ["Crouch MP","2MP","d+MP","n",6,3,"14(17)",5,-1,600,"sp su","",0,1.3,null,null],
-      ["Crouch HP","2HP","d+HP","n",10,6,21,0,-9,900,"sp su","",0,0.8,null,null],
+      ["Crouch HP","2HP","d+HP","n",10,6,21,0,-4,900,"sp su","",0,0.8,null,null],
       ["Crouch LK","2LK","d+LK","n",5,2,10,4,-2,200,"ch","",0,1.05,"20% Start",null],
       ["Crouch MK","2MK","d+MK","n",8,3,19,-2,-6,500,"sp su","",0,1.482,"20% Start",null],
       ["Crouch HK","2HK","d+HK","n",11,3,26,"HKD +29",-12,900,"","",0,1.991,null,null],

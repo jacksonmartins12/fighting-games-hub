@@ -9269,6 +9269,7 @@ PERGUNTA: Qual a diferença entre o timing de DP contra crossup e o timing de DP
 </ul>
 <p>What this does and doesn't prove: the tables are a faithful copy of FAT, and Capcom agreed with all but 65 of the values compared, and those 65 now follow Capcom. Moves Capcom's page doesn't list in a comparable way still rest on FAT alone. Treat any single number that decides something important as a hypothesis and confirm it with the frame meter.</p>
 <h4>After a balance patch</h4>
+<p><strong>Balance patch of December 17, 2026.</strong> The tables were updated on December 23, 2026 from <a href="https://www.streetfighter.com/6/buckler/battle_change" target="_blank" rel="noopener">Capcom's Battle Change List</a>: 75 values in 61 moves of 25 fighters. Capcom's frame data page, already updated, was read again for most of the changed moves of 16 fighters; the values of the others come from the change list alone. Another 19 moves changed in something Capcom doesn't put a number on (almost always the knockdown advantage): they are marked "to check" until FAT or a training mode test gives the number. FAT had not been updated for this patch yet, so every other value still dates from November 11. Each guide has a "What changed" box.</p>
 <p>The hub keeps a patch log (<code>data/patches.js</code>) with the old and new value of every change, its source and date, so old numbers are never mistaken for current ones. The script <code>tools/fat_sync.py</code> lists every difference between the hub and a newer FAT file before anything changes, and <code>tools/validate.py</code> checks the data on every build: missing fields, impossible values, duplicate moves and flags that point at moves that don't exist.</p>
 <p>The scripts named in this chapter (<code>build.py</code>, <code>tools/validate.py</code>, <code>tools/fat_sync.py</code>, <code>tools/capcom_compare.py</code> and <code>tools/capcom_add.py</code>), the tests and the full audit log (<code>docs/AUDITORIA.md</code>, in Portuguese) are in the hub's public repository: <a href="https://github.com/jacksonmartins12/fighting-games-hub" target="_blank" rel="noopener">github.com/jacksonmartins12/fighting-games-hub</a>. A copy of the site alone doesn't include them; the site doesn't need them to work, but you need them to repeat the checks.</p>
 
@@ -9359,6 +9360,7 @@ PERGUNTA: Qual a diferença entre o timing de DP contra crossup e o timing de DP
 </ul>
 <p>O que isso prova e o que não prova: as tabelas são uma cópia fiel do FAT, e a Capcom concordou com todos os valores comparados menos 65, e esses 65 agora seguem a Capcom. Os golpes que a página da Capcom não lista de forma comparável continuam apoiados só no FAT. Trate qualquer número que decide algo importante como hipótese e confirme com o frame meter.</p>
 <h4>Depois de um balance patch</h4>
+<p><strong>Patch de 17 de dezembro de 2026.</strong> As tabelas foram atualizadas em 23 de dezembro de 2026 com a <a href="https://www.streetfighter.com/6/buckler/battle_change" target="_blank" rel="noopener">Battle Change List da Capcom</a>: 75 valores em 61 golpes de 25 personagens. A página de frame data da Capcom, já atualizada, foi lida de novo para a maioria dos golpes alterados de 16 personagens; os valores dos outros vêm só da lista de mudanças. Outros 19 golpes mudaram em algo que a Capcom não põe em número (quase sempre a vantagem depois do knockdown): estão marcados "a conferir" até o FAT ou um teste no Modo Treino dar o número. O FAT ainda não tinha sido atualizado para este patch, então todos os outros valores continuam os de 11 de novembro. Cada guia tem uma caixa "O que mudou".</p>
 <p>O hub guarda um histórico de patches (<code>data/patches.js</code>) com o valor antigo e o novo de cada mudança, a fonte e a data, para que números antigos nunca sejam confundidos com os atuais. O script <code>tools/fat_sync.py</code> lista todas as diferenças entre o hub e um arquivo do FAT mais novo antes de mudar qualquer coisa, e o <code>tools/validate.py</code> confere os dados a cada build: campos faltando, valores impossíveis, golpes duplicados e marcações que apontam para golpes que não existem.</p>
 <p>Os scripts citados neste capítulo (<code>build.py</code>, <code>tools/validate.py</code>, <code>tools/fat_sync.py</code>, <code>tools/capcom_compare.py</code> e <code>tools/capcom_add.py</code>), os testes e o registro completo da auditoria (<code>docs/AUDITORIA.md</code>) estão no repositório público do hub: <a href="https://github.com/jacksonmartins12/fighting-games-hub" target="_blank" rel="noopener">github.com/jacksonmartins12/fighting-games-hub</a>. Uma cópia só do site não os inclui; o site não precisa deles para funcionar, mas eles são necessários para refazer as conferências.</p>
 
@@ -12090,7 +12092,7 @@ PERGUNTA: Qual a diferença entre o timing de DP contra crossup e o timing de DP
                     <dt><strong>Armor:</strong></dt>
                     <dd>A property that lets a move absorb one or more hits without being interrupted. <span class="gl-jp" lang="ja">アーマー (āmā)</span></dd>
                     <dt><strong>Perfect Parry (SF6):</strong></dt>
-                    <dd>A Drive Parry that catches an attack in its first 2 frames (against strikes, you also have to hold the correct block direction). The screen freezes and you usually get a guaranteed punish, which deals only 50% damage. <span class="gl-jp" lang="ja">ジャストパリィ (jasuto pari)</span></dd>
+                    <dd>A Drive Parry that catches an attack in its first 2 frames (against strikes, you also have to hold the correct block direction). The screen freezes and you usually get a guaranteed punish, which deals only 50% damage. The exception is Drive Impact: since December 17, 2026 it leaves the opponent at &minus;3, with no punish. <span class="gl-jp" lang="ja">ジャストパリィ (jasuto pari)</span></dd>
 
                     <dt><strong>Critical Art (SF6):</strong></dt>
                     <dd>The stronger version of your Level 3 Super Art, available when your health is at 25% or less. It costs the same 3 bars. <span class="gl-jp" lang="ja">クリティカルアーツ (kuritikaru ātsu)</span></dd>
@@ -12595,7 +12597,7 @@ PERGUNTA: Qual a diferença entre o timing de DP contra crossup e o timing de DP
                     <dt><strong>Armor (armadura):</strong></dt>
                     <dd>Uma propriedade que deixa um golpe absorver um ou mais acertos sem ser interrompido. <span class="gl-jp" lang="ja">アーマー (āmā)</span></dd>
                     <dt><strong>Perfect Parry (SF6):</strong></dt>
-                    <dd>Um Drive Parry que pega o ataque nos 2 primeiros frames (contra golpes, você também precisa segurar a direção de defesa certa). A tela congela e você normalmente ganha um punish garantido, que causa só 50% do dano. <span class="gl-jp" lang="ja">ジャストパリィ (jasuto pari)</span></dd>
+                    <dd>Um Drive Parry que pega o ataque nos 2 primeiros frames (contra golpes, você também precisa segurar a direção de defesa certa). A tela congela e você normalmente ganha um punish garantido, que causa só 50% do dano. A exceção é o Drive Impact: desde 17/12/2026 ele deixa o oponente em &minus;3, sem punish. <span class="gl-jp" lang="ja">ジャストパリィ (jasuto pari)</span></dd>
 
                     <dt><strong>Critical Art (SF6):</strong></dt>
                     <dd>A versão mais forte da sua Super Art nível 3, disponível quando sua vida está em 25% ou menos. Custa as mesmas 3 barras. <span class="gl-jp" lang="ja">クリティカルアーツ (kuritikaru ātsu)</span></dd>
@@ -13063,7 +13065,7 @@ PERGUNTA: Qual a diferença entre o timing de DP contra crossup e o timing de DP
                     <ul>
                         <li><strong>Time.</strong> It refills on its own. Walking forward refills it noticeably faster (roughly 50% faster than standing still); walking back or standing refill it at about the base rate; being in the air slows it down.</li>
                         <li><strong>Your attacks.</strong> Your moves build gauge whether they hit or are blocked.</li>
-                        <li><strong>Successful parries.</strong> Parrying a strike refunds 1 bar, a projectile 0.5, and a Super Art or Drive Impact 2 bars.</li>
+                        <li><strong>Successful parries.</strong> Parrying a strike refunds 1 bar, a projectile 0.5, a Super Art 2 bars, and a Drive Impact 1 bar (1.3 with a Perfect Parry).</li>
                         <li><strong>Throw techs.</strong> Escaping a throw gives you half a bar.</li>
                     </ul>
                 </div>
@@ -13151,8 +13153,9 @@ PERGUNTA: Qual a diferença entre o timing de DP contra crossup e o timing de DP
                     <li><strong>Throw it</strong> if you are close enough.</li>
                     <li><strong>Jump over it</strong> if you see it early.</li>
                     <li><strong>Moves with 3 or more hits, or armor-breaking moves:</strong> most Super Arts, Drive Reversal, and some OD moves beat the armor.</li>
-                    <li><strong>Parry it.</strong> A successful parry refunds 2 bars.</li>
+                    <li><strong>Parry it.</strong> It refunds 1 bar (1.3 with a Perfect Parry), but since the December 17, 2026 patch not even a Perfect Parry gives you a punish: they end at &minus;3.</li>
                 </ul>
+                <p><strong>What changed on December 17, 2026.</strong> Perfect Parrying a Drive Impact used to freeze the screen and give you a punish, and any parry refunded 2 bars. Now the attacker is only &minus;3 and you get 1 bar (1.3 with a Perfect Parry). Waiting to parry in the corner pays much less, so your own Drive Impact is the answer to practice. Source: <a href="https://www.streetfighter.com/6/buckler/battle_change" target="_blank" rel="noopener">Capcom, Battle Change List</a>.</p>
                 <p>Most beginners lose to Drive Impact because they keep pressing buttons into it. The fix is not a technique but a habit: when you see the dark flash and the big wind-up, answer with your own Drive Impact.</p>
             </div>
 
@@ -13164,7 +13167,7 @@ PERGUNTA: Qual a diferença entre o timing de DP contra crossup e o timing de DP
 
             <div class="deep-dive">
                 <h4>Drive Parry</h4>
-                <p>Holding MP+MK puts you in a parry stance that stops <strong>every strike and projectile, high or low</strong>, from its first frame. The parry window is 12 frames and continues while you hold it. A successful parry puts you in about the same situation as blocking that move, but instead of losing gauge, you get gauge back: 1 bar for a strike, 0.5 for a projectile, 2 for a Super Art or Drive Impact.</p>
+                <p>Holding MP+MK puts you in a parry stance that stops <strong>every strike and projectile, high or low</strong>, from its first frame. The parry window is 12 frames and continues while you hold it. A successful parry puts you in about the same situation as blocking that move, but instead of losing gauge, you get gauge back: 1 bar for a strike, 0.5 for a projectile, 2 for a Super Art, 1 for a Drive Impact.</p>
                 <p><strong>The catch: parry loses to throws.</strong> If you're thrown while parrying (or during the recovery of a parry that didn't catch anything), it's a <strong>Punish Counter throw</strong>: 70% extra damage, a hard knockdown you can't back rise from, it can't be teched, and you lose another Drive bar. Opponents who see you parrying a lot will simply walk up and throw you. Parrying a predictable fireball from a distance is safe; parrying at point-blank range is a guess.</p>
             </div>
 
@@ -13175,6 +13178,7 @@ PERGUNTA: Qual a diferença entre o timing de DP contra crossup e o timing de DP
                 <ul>
                     <li>A punish after a Perfect Parry deals only <strong>50% damage</strong>.</li>
                     <li>Against projectiles, a Perfect Parry has a fixed recovery, so it usually doesn't give you a punish from far away.</li>
+                    <li>Against <strong>Drive Impact</strong>, a Perfect Parry no longer freezes the screen: the opponent recovers at &minus;3, the same as after a normal parry, so there is no punish.</li>
                 </ul>
                 <p>Perfect Parry works best as a read: you expect a specific attack (a fireball, a predictable poke, a jump-in) and parry it right as it arrives. Don't build your defense around it.</p>
             </div>
@@ -13358,7 +13362,7 @@ PERGUNTA: Qual a diferença entre o timing de DP contra crossup e o timing de DP
                     <ul>
                         <li><strong>Tempo.</strong> Ela enche sozinha. Andar para frente enche bem mais rápido (cerca de 50% mais rápido do que ficar parado); andar para trás ou ficar parado enche mais ou menos na taxa base; no ar, ela enche mais devagar.</li>
                         <li><strong>Seus ataques.</strong> Seus golpes geram barra tanto no hit quanto quando são defendidos.</li>
-                        <li><strong>Parries bem-sucedidos.</strong> Dar parry num golpe devolve 1 barra; num projétil, 0,5; numa Super Art ou num Drive Impact, 2 barras.</li>
+                        <li><strong>Parries bem-sucedidos.</strong> Dar parry num golpe devolve 1 barra; num projétil, 0,5; numa Super Art, 2; num Drive Impact, 1 (1,3 com Perfect Parry).</li>
                         <li><strong>Dar tech no throw.</strong> Escapar de um throw te dá meia barra.</li>
                     </ul>
                 </div>
@@ -13446,8 +13450,9 @@ PERGUNTA: Qual a diferença entre o timing de DP contra crossup e o timing de DP
                     <li><strong>Dê throw</strong> se estiver perto o bastante.</li>
                     <li><strong>Pule por cima</strong> se você vir cedo.</li>
                     <li><strong>Golpes com 3 hits ou mais, ou golpes que quebram armadura:</strong> a maioria das Super Arts, o Drive Reversal e alguns golpes OD ganham da armadura.</li>
-                    <li><strong>Dê parry.</strong> Um parry bem-sucedido devolve 2 barras.</li>
+                    <li><strong>Dê parry.</strong> Ele devolve 1 barra (1,3 com Perfect Parry), mas desde o patch de 17 de dezembro de 2026 nem o Perfect Parry te dá punish: o oponente fica só em &minus;3.</li>
                 </ul>
+                <p><strong>O que mudou em 17 de dezembro de 2026.</strong> Antes, dar Perfect Parry num Drive Impact congelava a tela e te dava um punish, e qualquer parry devolvia 2 barras. Agora o atacante fica só em &minus;3 e você ganha 1 barra (1,3 com Perfect Parry). Ficar esperando para dar parry no canto rende bem menos, então o seu próprio Drive Impact é a resposta para treinar. Fonte: <a href="https://www.streetfighter.com/6/buckler/battle_change" target="_blank" rel="noopener">Capcom, Battle Change List</a>.</p>
                 <p>A maioria dos iniciantes perde para o Drive Impact porque continua apertando botão em cima dele. A solução não é uma técnica, é um hábito: quando você vir o flash escuro e aquela preparação enorme, responda com o seu próprio Drive Impact.</p>
             </div>
 
@@ -13459,7 +13464,7 @@ PERGUNTA: Qual a diferença entre o timing de DP contra crossup e o timing de DP
 
             <div class="deep-dive">
                 <h4>Drive Parry</h4>
-                <p>Segurar MP+MK te coloca numa postura de parry que para <strong>todo golpe e projétil, alto ou baixo</strong>, desde o primeiro frame. A janela de parry é de 12 frames e continua enquanto você segura. Um parry bem-sucedido te deixa mais ou menos na mesma situação de ter defendido aquele golpe, mas em vez de perder barra, você ganha barra de volta: 1 barra por golpe, 0,5 por projétil, 2 por Super Art ou Drive Impact.</p>
+                <p>Segurar MP+MK te coloca numa postura de parry que para <strong>todo golpe e projétil, alto ou baixo</strong>, desde o primeiro frame. A janela de parry é de 12 frames e continua enquanto você segura. Um parry bem-sucedido te deixa mais ou menos na mesma situação de ter defendido aquele golpe, mas em vez de perder barra, você ganha barra de volta: 1 barra por golpe, 0,5 por projétil, 2 por Super Art e 1 por Drive Impact.</p>
                 <p><strong>O problema: parry perde para throw.</strong> Se você leva throw enquanto está no parry (ou durante a recuperação de um parry que não pegou nada), é um <strong>throw de Punish Counter</strong>: 70% de dano extra, um hard knockdown sem back rise, não dá para dar tech, e você perde mais uma barra de Drive. Quem vê você dando muito parry simplesmente anda até você e dá throw. Dar parry numa fireball previsível de longe é seguro; dar parry colado no oponente é chute.</p>
             </div>
 
@@ -13470,6 +13475,7 @@ PERGUNTA: Qual a diferença entre o timing de DP contra crossup e o timing de DP
                 <ul>
                     <li>Uma punição depois de um Perfect Parry causa só <strong>50% do dano</strong>.</li>
                     <li>Contra projéteis, o Perfect Parry tem uma recuperação fixa, então normalmente não dá punição de longe.</li>
+                    <li>Contra <strong>Drive Impact</strong>, o Perfect Parry não congela mais a tela: o oponente se recupera em &minus;3, igual a um parry normal, então não há punição.</li>
                 </ul>
                 <p>O Perfect Parry funciona melhor como leitura: você espera um ataque específico (uma fireball, um poke previsível, um jump-in) e dá parry bem na hora que ele chega. Não construa sua defesa em cima dele.</p>
             </div>
@@ -14726,7 +14732,7 @@ PERGUNTA: Qual a diferença entre o timing de DP contra crossup e o timing de DP
 
 <dl class="lab-facts">
     <dt>Versions</dt>
-    <dd>The overviews are dated August 27, 2026 and the combo guides August 31, 2026, written for the battle balance update of August 3, 2026 (Year 4). Arjun's page says its routes were checked on the version current in October 2026. Each character section shows its own dates.</dd>
+    <dd>The overviews are dated August 27, 2026 and the combo guides August 31, 2026, written for the battle balance update of August 3, 2026 (Year 4), so they predate the patch of December 17, 2026. Arjun's page says its routes were checked on the version current in October 2026. Each character section shows its own dates.</dd>
     <dt>What this hub changed</dt>
     <dd>The text is in English, as in the source. This hub translated the labels and short notes of the essential routes into Portuguese, and tagged the knockdown advantages that equal this hub's frame table. Mistakes in those translations and tags are this hub's, not Iori's. This hub hasn't tested the routes in game.</dd>
     <dt>Translated from Japanese by this hub</dt>
@@ -14805,7 +14811,7 @@ PERGUNTA: Qual a diferença entre o timing de DP contra crossup e o timing de DP
 
 <dl class="lab-facts">
     <dt>Versões</dt>
-    <dd>As visões gerais são de 27 de agosto de 2026 e os guias de combo de 31 de agosto de 2026, escritos para a atualização de balanceamento de 3 de agosto de 2026 (Year 4). A página do Arjun diz que as rotas foram conferidas na versão vigente em outubro de 2026. Cada seção de personagem mostra as próprias datas.</dd>
+    <dd>As visões gerais são de 27 de agosto de 2026 e os guias de combo de 31 de agosto de 2026, escritos para a atualização de balanceamento de 3 de agosto de 2026 (Year 4), então são anteriores ao patch de 17 de dezembro de 2026. A página do Arjun diz que as rotas foram conferidas na versão vigente em outubro de 2026. Cada seção de personagem mostra as próprias datas.</dd>
     <dt>O que este hub mudou</dt>
     <dd>O texto está em inglês, como na fonte. Este hub traduziu para o português os rótulos e as notas curtas das rotas essenciais e marcou as vantagens de knockdown que são iguais às da tabela de frames do hub. Erros nessas traduções e marcações são deste hub, não do Iori. Este hub não testou as rotas no jogo.</dd>
     <dt>Traduzido do japonês por este hub</dt>

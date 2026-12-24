@@ -219,11 +219,29 @@
       "pt": "Respeite os frame traps, mas procure brechas: o 2HP é -6 e o Aerial Knee Smash HK é -42 no block. Pule ou use Drive Reversal quando ele vier com 5HP segurado / Flash Chop para poupar a Drive Gauge; o HP Flash Chop tem 26 frames, então dá para interromper ou dar Drive Impact na reação. Bata nele na Prowler Stance, porque ele não defende nela."
     },
     "sources": [
+      "https://www.streetfighter.com/6/buckler/battle_change",
       "https://www.streetfighter.com/6/character/alex/frame",
       "https://github.com/D4RKONION/FAT/blob/master/src/js/constants/framedata/SF6FrameData.json",
       "https://github.com/D4RKONION/FAT/blob/master/src/js/constants/combos/SF6Combos.json",
       "https://game8.co/articles/latest/street-fighter-6-brings-back-alex-on-march-17-as-dlc"
     ],
+    "patch": {
+      "date": "2026-12-17",
+      "items": [
+        {
+          "en": "Held 5HK: on block +2 → +3, and the leg can be hit only from frame 23 (it was 17) while you hold it.",
+          "pt": "5HK segurado: no block +2 → +3, e a perna só pode ser atingida a partir do frame 23 (era 17) enquanto você segura."
+        },
+        {
+          "en": "2MP cancels into Drive Impact from its first active frame (it was the second).",
+          "pt": "O 2MP cancela em Drive Impact desde o primeiro frame ativo (era o segundo)."
+        },
+        {
+          "en": "OD Power Drop drains 11,000 Drive on Punish Counter (it was 10,000).",
+          "pt": "O OD Power Drop tira 11.000 de Drive em Punish Counter (eram 10.000)."
+        }
+      ]
+    },
     "data_note": {
       "en": "Frame data from the FAT open data (D4RKONION/FAT, v5.9.0, repo snapshot 2026-06-14), cross-checked against the official Capcom frame data page (read 2026-10-02; the page shows no patch date). Combos are taken from FAT's SF6 combo list. For Alex, the official page (read twice) shows 5MP +4 on hit, 4MK +2 on block and 2MK +5 on hit, one frame better than FAT; the official values are used, as they are likely post-June 2026 changes. Values may change with patches; check in training mode. Rechecked on October 23, 2026 against FAT's post-patch data (October 22 update): every key normal value matches, and the combos that use moves changed by the August 2026 patch were checked against the new numbers.",
       "pt": "Frame data do FAT (dados abertos D4RKONION/FAT, v5.9.0, snapshot de 14/06/2026), conferida com a página oficial de frame data da Capcom (lida em 02/10/2026; a página não mostra data de patch). Combos tirados da lista de combos SF6 do FAT. Para o Alex, a página oficial (lida duas vezes) mostra 5MP +4 no hit, 4MK +2 no block e 2MK +5 no hit, um frame melhor que o FAT; os valores oficiais foram usados, pois devem ser mudanças depois de junho de 2026. Os valores podem mudar com patches; confira no training mode. Revisado em 23 de outubro de 2026 com os dados pós-patch do FAT (atualização de 22 de outubro): todos os valores dos normais principais conferem, e os combos que usam golpes alterados pelo patch de agosto de 2026 foram conferidos com os números novos."
@@ -238,7 +256,7 @@
       ["Stand LK","5LK","LK","n",6,2,13,1,-5,300,"sp su","",0,1.439,"20% Start",null],
       ["Stand MK","5MK","MK","n",9,3,19,3,-4,700,"","",0,1.7,null,null],
       ["Stand HK","5HK","HK","n",16,3,23,1,-4,900,"","",0,"2.002~2.052","15% Start","The brief extended leg hurtbox on frame 15 of start-up (1F before active) is strike invincible"],
-      ["Stand HK (hold)","5HK (hold)","HK (hold)","n","25(8)",3,20,"KD +40",2,1000,"ps","var",0,"2.202~2.302","15% Start",null],
+      ["Stand HK (hold)","5HK (hold)","HK (hold)","n","25(8)",3,20,"KD +40",3,1000,"ps","var",0,"2.202~2.302","15% Start",null],
       ["Crouch LP","2LP","d+LP","n",5,3,8,5,-2,300,"ch sp su","",0,1.23,"20% Start",null],
       ["Crouch MP","2MP","d+MP","n",8,2,"16(20)",1,-2,600,"sp su","",0,1.582,null,null],
       ["Crouch HP","2HP","d+HP","n",9,6,22,-3,-6,800,"ps sp su","",0,"0.839~1.019",null,"Head and extended arm hurtbox are invincible to airborne strikes on frames 10-14 (until active frames end)"],

@@ -219,11 +219,25 @@
       "pt": "Fique atento ao Round Wave: depois de defender agachado, observe se vem throw, ataque ou espera, em vez de andar para trás ou dar parry no automático. Puna os reversals: os L/M/H Rising Tackle ficam -25/-26/-36 no block e o SF6 Lab lista o OD Rising Tackle em -42 e o SA3 Rising Fang em -50. No canto, varie a defesa contra os loops de throw (tech, reversal, backstep) para ele não repetir o mesmo setup."
     },
     "sources": [
+      "https://www.streetfighter.com/6/buckler/battle_change",
       "https://www.streetfighter.com/6/character/terry/frame",
       "https://www.streetfighter.com/6/en-us/character/terry/movelist",
       "https://sf6-lab.net/en/fighters/terry/combo",
       "https://sf6-lab.net/en/fighters/terry/counter"
     ],
+    "patch": {
+      "date": "2026-12-17",
+      "items": [
+        {
+          "en": "5HP drains 3,000 Drive on block (it was 5,000). It is still +1.",
+          "pt": "O 5HP tira 3.000 de Drive no block (eram 5.000). Continua +1."
+        },
+        {
+          "en": "Twin Geyser (SA2 follow-up) costs 20,000 Drive (it was 30,000) and recovers 1 frame faster; Capcom says you can then Drive Rush into Fire Kick.",
+          "pt": "O Twin Geyser (continuação da SA2) custa 20.000 de Drive (eram 30.000) e se recupera 1 frame mais rápido; a Capcom diz que dá para emendar um Drive Rush com Fire Kick."
+        }
+      ]
+    },
     "data_note": {
       "en": "Normal frame data (startup / on block / on hit) from the official Capcom frame data page, Classic controls, read twice on 2026-10-02 (after the 2026-08-03 balance patch); both reads matched. Combos from SF6 Lab (updated 2026-08-31, post-patch). Values may change with future patches. Rising Tackle startup/block values from the official page; OD Rising Tackle -42 and SA3 -50 from SF6 Lab. Rechecked on October 23, 2026 against FAT's post-patch data (October 22 update): every key normal value matches, and the combos that use moves changed by the August 2026 patch were checked against the new numbers.",
       "pt": "Frame data dos normais (startup / no block / no hit) da página oficial da Capcom, controle Clássico, lida duas vezes em 02/10/2026 (depois do patch de balanceamento de 03/08/2026); as duas leituras bateram. Combos do SF6 Lab (atualizado em 31/08/2026, pós-patch). Os valores podem mudar em patches futuros. Startup/no block do Rising Tackle da página oficial; OD Rising Tackle -42 e SA3 -50 do SF6 Lab. Revisado em 23 de outubro de 2026 com os dados pós-patch do FAT (atualização de 22 de outubro): todos os valores dos normais principais conferem, e os combos que usam golpes alterados pelo patch de agosto de 2026 foram conferidos com os números novos."
@@ -290,7 +304,7 @@
       ["OD Power Charge","236KK","qcf+KK","s",19,8,24,"Wall Bounce +55(+76)","-14(-7)",800,"su2 su3","",0,"1.665~2.871","Combo (2 hits)",null],
       ["Buster Wolf","236236K","qcf,qcf+K","u",7,12,"60(45)","KD +22",-26,2000,"","",0,"1.762~3.862","30% Start / 30% Minimum","Strike and Throw invincible on frames 1-8"],
       ["Power Geyser","214214P","qcb,qcb+P","u",13,13,54,"KD +24",-27,2600,"","",0,"?","50% Start / 40% Minimum","Fully invincible on frames 1-17 Invincible to airborne strikes on frames 18-25 (until active frames run out)"],
-      ["Twin Geyser","214214P > 5PP","qcb,qcb+P > PP","u","13+22","13*6",43,"KD +55",null,"3040 (2600*440)","","",0,null,"20% Immediate / 40% Minimum","No form of invincibility on this first follow-up hit"],
+      ["Twin Geyser","214214P > 5PP","qcb,qcb+P > PP","u","13+22","13*6",42,"KD +55",null,"3040 (2600*440)","","",0,null,"20% Immediate / 40% Minimum","No form of invincibility on this first follow-up hit"],
       ["Triple Geyser","214214P > 5PP","qcb,qcb+P > PP > PP","u","13+22+14",1,125,"KD +18",null,"4040 (2600*440*1000)","","",0,null,"20% Immediate / 40% Minimum","Fully invincible for the entire duration of this final third hit"],
       ["Rising Fang","236236P","qcf,qcf+P","u","8(2)",27,"29+28","HKD +22 (KD +29~31)","-50(-53)",4000,"","",0,"1.585 (1st)","50% Minimum / 10% Immediate (special)","Fully invincible on frames 1-16"],
       ["Rising Fang (Critical Art)","236236P (CA)","qcf,qcf+P (CA)","u","8(2)",27,"29+28","HKD +37 (KD +29~31)","-50(-53)",4500,"","",0,"1.585 (1st)","50% Minimum / 10% Immediate (special)","Fully invincible on frames 1-16"],

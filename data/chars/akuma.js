@@ -239,6 +239,7 @@
       "pt": "O oki do Akuma é a ameaça principal: depois de um knockdown, aprenda a diferenciar o Demon Raid com ataque da aterrissagem vazia para throw, e não dê parry em todo Demon Raid (perde para throw). Puna os golpes grandes: H Gou Shoryuken -36, M -30, OD -39 no block, e o SF6 Lab lista o H Tatsumaki em -59 e o SA1 em -41. Com a vida baixa dele, poucos punishes bons ou um combo forte terminam o round."
     },
     "sources": [
+      "https://www.streetfighter.com/6/buckler/battle_change",
       "https://www.streetfighter.com/6/character/gouki_akuma/frame",
       "https://www.streetfighter.com/6/en-us/character/gouki_akuma/movelist",
       "https://sf6-lab.net/en/fighters/gouki_akuma",
@@ -247,6 +248,19 @@
       "https://note.com/nikotarosun/n/nc6f36642e2d8",
       "https://www.youtube.com/watch?v=N27B0EPYo0I"
     ],
+    "patch": {
+      "date": "2026-12-17",
+      "items": [
+        {
+          "en": "5HP now forces the opponent to stand on hit, so the follow-up route no longer depends on whether they were crouching.",
+          "pt": "O 5HP agora força o oponente a ficar em pé no hit, então a rota seguinte não depende mais de ele estar abaixado."
+        },
+        {
+          "en": "Bone Crusher Axe Kick (5MK > HK): if the 5MK lands as a Counter Hit or Punish Counter, the second kick keeps that state. On Punish Counter it now causes a ground bound, which allows follow-ups such as Gou Shoryuken, and drains 2,000 Drive instead of 5,000.",
+          "pt": "Bone Crusher Axe Kick (5MK > HK): se o 5MK acerta em Counter Hit ou Punish Counter, o segundo chute mantém esse estado. Em Punish Counter ele agora causa ground bound, o que permite continuar com golpes como o Gou Shoryuken, e tira 2.000 de Drive em vez de 5.000."
+        }
+      ]
+    },
     "data_note": {
       "en": "Normal frame data (startup / on block / on hit) from the official Capcom frame data page, Classic controls, read twice on 2026-10-02 (after the 2026-08-03 balance patch); both reads matched. Combos from SF6 Lab (updated 2026-08-31, post-patch). Values may change with future patches. Gou Shoryuken values from the official page; H Tatsumaki -59, SA1 -41 and 9000 health from SF6 Lab. The guide text doesn't cover Ashura Senku, because its input couldn't be confirmed on the official command list; the full frame data table lists it with FAT's inputs and values (commit a8101eb, October 22, 2026). Rechecked on October 23, 2026 against FAT's post-patch data (October 22 update): every key normal value matches, and the combos that use moves changed by the August 2026 patch were checked against the new numbers.",
       "pt": "Frame data dos normais (startup / no block / no hit) da página oficial da Capcom, controle Clássico, lida duas vezes em 02/10/2026 (depois do patch de balanceamento de 03/08/2026); as duas leituras bateram. Combos do SF6 Lab (atualizado em 31/08/2026, pós-patch). Os valores podem mudar em patches futuros. Valores do Gou Shoryuken da página oficial; H Tatsumaki -59, SA1 -41 e vida 9000 do SF6 Lab. O texto do guia não fala do Ashura Senku, porque não deu para confirmar o comando na lista oficial; a tabela completa de frame data lista ele com os comandos e valores do FAT (commit a8101eb, 22 de outubro de 2026). Revisado em 23 de outubro de 2026 com os dados pós-patch do FAT (atualização de 22 de outubro): todos os valores dos normais principais conferem, e os combos que usam golpes alterados pelo patch de agosto de 2026 foram conferidos com os números novos."

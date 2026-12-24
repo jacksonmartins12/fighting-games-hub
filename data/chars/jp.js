@@ -219,10 +219,28 @@
       "pt": "Entre e fique perto. As ferramentas dele são lentas, então avance entre os projéteis andando, com Drive Rush ou com um pulo no tempo certo, e use Drive Parry contra os espinhos quando estiver em dúvida. De perto ele não tem reversal invencível rápido: pressione e misture throws, porque o Amnesia perde para throw. Não ataque de forma previsível contra um possível Amnesia."
     },
     "sources": [
+      "https://www.streetfighter.com/6/buckler/battle_change",
       "https://www.streetfighter.com/6/character/jp/frame",
       "https://www.streetfighter.com/6/character/jp/movelist",
       "https://www.sportskeeda.com/esports/street-fighter-6-jp-complete-combo-guide-bnb-drive-punish-counters"
     ],
+    "patch": {
+      "date": "2026-12-17",
+      "items": [
+        {
+          "en": "j.LK gets 20% starter scaling.",
+          "pt": "O j.LK ganha 20% de scaling inicial."
+        },
+        {
+          "en": "Departure (214P) leaves JP easier to hit in front for its whole duration.",
+          "pt": "O Departure (214P) deixa o JP mais fácil de acertar pela frente durante o golpe inteiro."
+        },
+        {
+          "en": "OD Embrace: advantage on hit +18 → +46, enough to set up a Departure.",
+          "pt": "OD Embrace: vantagem no hit +18 → +46, o bastante para preparar um Departure."
+        }
+      ]
+    },
     "data_note": {
       "en": "Frame data read from the official Capcom frame data page (classic controls) on 2026-10-02; values may change with patches. Inputs from the official command list. Combos from Sportskeeda's JP combo guide (undated, not re-tested on the current patch). Departure, Torbalan and Embrace couldn't be confirmed on the official page, so the guide text quotes no numbers for them; the full frame data table lists FAT's values for them (commit a8101eb, October 22, 2026). All 12 key-normal frame values were verified. Rechecked on October 23, 2026 against FAT's post-patch data (October 22 update): every key normal value matches, and the combos that use moves changed by the August 2026 patch were checked against the new numbers.",
       "pt": "Frame data lida na página oficial da Capcom (controle Clássico) em 02/10/2026; os valores podem mudar com patches. Inputs da lista de comandos oficial. Combos do guia de combos do JP da Sportskeeda (sem data, não testados no patch atual). Departure, Torbalan e Embrace não puderam ser confirmados na página oficial, então o texto do guia não traz números para eles; a tabela completa de frame data lista os valores do FAT (commit a8101eb, 22 de outubro de 2026). Os 12 valores de frame dos normais foram verificados. Revisado em 23 de outubro de 2026 com os dados pós-patch do FAT (atualização de 22 de outubro): todos os valores dos normais principais conferem, e os combos que usam golpes alterados pelo patch de agosto de 2026 foram conferidos com os números novos."
@@ -245,7 +263,7 @@
       ["Jump LP","8LP","u+LP","n",5,10,null,"8~9","4~5",300,"","",0,1.1,null,null],
       ["Jump MP","8MP","u+MP","n",12,3,null,"12~13","8~9",700,"","",0,1.84,null,"Projectile invincible on lower body (legs) on frames 12-22"],
       ["Jump HP","8HP","u+HP","n",9,5,null,"9~15 (KD)","5~11",800,"","",0,0.79,null,"Projectile invincible on lower body (legs) on frames 9-23"],
-      ["Jump LK","8LK","u+LK","n",6,8,null,"4~10","1~7",300,"","",0,1.05,null,null],
+      ["Jump LK","8LK","u+LK","n",6,8,null,"4~10","1~7",300,"","",0,1.05,"20% Start",null],
       ["Jump MK","8MK","u+MK","n",7,6,null,"9~13 (KD)","5~9",600,"","",0,1.2,null,"Projectile invincible on lower body (legs) on frames 7-20"],
       ["Jump HK","8HK","u+HK","n",11,6,null,"9~15","5~11",800,"","",0,1.24,null,null],
       ["Guillotinna","6MK","f+MK","n",22,2,19,3,-3,700,"","",0,1.5,null,null],
@@ -284,7 +302,7 @@
       ["OD Torbalan","236KK","qcf+KK","s",22,"6(14)6",36,"KD +66",25,"800 (400*400)","su2 su3","",1,null,"20% Start",null],
       ["Torbalan (Feint)","236K (hold)","qcf+K (hold)","s",34,null,null,null,null,null,"","var",0,null,null,null],
       ["Embrace","214K","qcb+K","s",26,3,44,"HKD +18",null,1800,"","",0,null,"10% Immediate",null],
-      ["OD Embrace","214KK","qcb+KK","s",26,3,44,"HKD +18",null,2600,"","",0,null,"10% Immediate",null],
+      ["OD Embrace","214KK","qcb+KK","s",26,3,44,"HKD +46",null,2600,"","",0,null,"10% Immediate",null],
       ["Amnesia","22K","d,d+K","s",3,18,"35(18~20)",null,null,800,"","ctr",0,null,null,"On successful Counter, JP steps back with 18~20F recovery (Normals & most Specials: 18F recovery | some Specials: 20F) recovery that's fully invincible and places a bomb near the opponent that continues to track them and explodes soon after (projectile hitbox explosion) Due to JP's recovery on a successful parry, the opponent can potentially recover before JP and continue the pressure as his fully invincible recovery finishes"],
       ["Amnesia: Bomb","22K (bomb)","d,d+K (bomb)","s",59,10,null,"KD ~",null,800,"","var",1,null,"50% Start (3rd hit) / 60% Immediate",null],
       ["OD Amnesia","22KK","d,d+KK","s",1,20,"35(17~21)",null,null,"1200 (600*600)","","ctr",0,null,null,"On successful Counter, JP steps back with 17~21F recovery (Throws: 21F recovery | Normals & most Specials: 18F recovery | some Specials: 20F) that's fully invincible and places two bombs near the opponent that continues to track them and explodes soon after (projectile hitbox explosion) Due to JP's recovery on a successful counter, the opponent can potentially recover before JP and continue the pressure as his fully invincible recovery finishes"],

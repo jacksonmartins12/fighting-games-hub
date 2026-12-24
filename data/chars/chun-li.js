@@ -219,12 +219,34 @@
       "pt": "Defenda e puna os especiais inseguros: Lightning Legs L/M (-8), Spinning Bird Kick (-17/-18) e Tensho Kicks (-37 ou pior). Respeite o 5MP: ele é +1, então não responda com botões lentos; defenda, use um golpe fraco de 4f ou Drive Parry. Não solte fireballs baixos sem cuidado no meio da tela, porque o Hazanshu passa por cima. Leve ela para o canto e pressione: ela não tem reversal invencível sem barra."
     },
     "sources": [
+      "https://www.streetfighter.com/6/buckler/battle_change",
       "https://www.streetfighter.com/6/character/chunli/frame",
       "https://www.streetfighter.com/6/ja-jp/character/chunli/frame",
       "https://www.streetfighter.com/6/en-us/character/chunli/movelist",
       "https://www.redbull.com/us-en/chun-li-character-guide-street-fighter-6",
       "https://www.sportskeeda.com/esports/street-fighter-6-chun-li-complete-combo-guide-bnb-drive-punish-counters"
     ],
+    "patch": {
+      "date": "2026-12-17",
+      "items": [
+        {
+          "en": "Hakkei (4HP): on block −1 → +1.",
+          "pt": "Hakkei (4HP): no block −1 → +1."
+        },
+        {
+          "en": "Canceling Serenity Stream with up takes 18 frames in total, and then you can walk, jump and block normally (before, frames 18–23 only allowed attacks).",
+          "pt": "Cancelar o Serenity Stream com para cima leva 18 frames no total, e depois você anda, pula e defende normalmente (antes, os frames 18–23 só aceitavam ataques)."
+        },
+        {
+          "en": "Aerial Kikosho (SA1): after a hit, a block or a clash with a projectile, she can use a jump normal while falling. It gets 30% starter scaling and 20% combo scaling.",
+          "pt": "Aerial Kikosho (SA1): depois de acertar, ser defendida ou bater num projétil, ela pode usar um normal aéreo enquanto cai. Ganha 30% de scaling inicial e 20% de scaling de combo."
+        },
+        {
+          "en": "The first hit of OD Tensho Kicks reaches lower, Hoyoku-sen (SA2) switches sides less often in juggles, and the first hit of her Drive Reversal reaches less far down.",
+          "pt": "O primeiro hit do OD Tensho Kicks alcança mais baixo, o Hoyoku-sen (SA2) troca de lado com menos frequência em juggles, e o primeiro hit do Drive Reversal dela alcança menos para baixo."
+        }
+      ]
+    },
     "data_note": {
       "en": "Frame data from Capcom's official frame data page (EN and JP, Classic controls), read Oct 2026 after the Aug 2026 patch. Inputs from the official command list. Combos from an undated Sportskeeda guide (launch era), not lab-tested on the current patch. Values may change with patches. Rechecked on October 23, 2026 against FAT's post-patch data (October 22 update): every key normal value matches, and the combos that use moves changed by the August 2026 patch were checked against the new numbers.",
       "pt": "Frame data da página oficial da Capcom (EN e JP, controle Clássico), lida em out/2026 depois do patch de ago/2026. Inputs da lista de comandos oficial. Combos de um guia sem data da Sportskeeda (época do lançamento), não testados no patch atual. Os valores podem mudar com patches. Revisado em 23 de outubro de 2026 com os dados pós-patch do FAT (atualização de 22 de outubro): todos os valores dos normais principais conferem, e os combos que usam golpes alterados pelo patch de agosto de 2026 foram conferidos com os números novos."
@@ -255,7 +277,7 @@
       ["Yoso Kick","2MK (air)","d+MK during jump","n",3,11,null,"~ (KD)",null,300,"sp su tc","air",0,0.25,"15% Start",null],
       ["Soaring Eagle Punches","8HP > 8HP","j+HP > j+HP","n",6,4,null,"17~20 (KD)","12~15",500,"","",0,null,null,null],
       ["Swift Thrust","4 or 6MP","b or f+MP","n",7,3,15,2,-3,600,"ss sp su","",0,1.397,null,null],
-      ["Hakkei","4HP","b+HP","n",8,6,14,5,-1,800,"ss sp su","",0,0.97,null,null],
+      ["Hakkei","4HP","b+HP","n",8,6,14,5,1,800,"ss sp su","",0,0.97,null,null],
       ["Water Lotus Fist","3HP","df+HP","n",21,3,15,2,-3,800,"ss","",0,1.4,null,null],
       ["Yokusen Kick","6HK","f+HK","n",16,2,23,-1,-4,800,"ss","",0,1.897,null,"There is a minor brief extended lower hurtbox on frame 15 of start-up (1F before active) that is strike invincible (less likely to counter-poke projectiles)"],
       ["Falling Crane","3HK","df+HK","n",37,2,13,"7(8)","3(4)",800,"","",0,"?",null,null],
@@ -303,7 +325,7 @@
       ["HK Tenshokyaku","22HK","d,d+HK","s",9,"3(7)2(8)2(11)2","26+12","KD +37",-57,"1200 (200x3*400)","","",0,"1.128 (1st)",null,"Invincible against airborne strikes on frames 1-10 Throw invincible on frames 8-9"],
       ["OD Tenshokyaku","22KK","d,d+KK","s",6,"3(5)3","16+25","KD +30",-40,"1400 (180x5*500)","","",0,"1.025 (1st)",null,"Fully invincible frames 1-7"],
       ["Kikosho","236236P","qcf,qcf+P","u",7,70,46,"KD +22",-22,"1700 (300x4*500)","","",0,"?","30% Minimum","Strike and Throw invincible on frames 1-7"],
-      ["Aerial Kikosho","236236P (air)","qcf,qcf+P (air)","u",7,50,"~(16)","KD +14",-20,"2000 (300x4*800)","","air",0,"?","30% Minimum","Strike and Throw invincible on frame 1 only (during screen freeze)"],
+      ["Aerial Kikosho","236236P (air)","qcf,qcf+P (air)","u",7,50,"~(16)","KD +14",-20,"2000 (300x4*800)","","air",0,"?","30% Start / Combo (2 hits) / 30% Minimum","Strike and Throw invincible on frame 1 only (during screen freeze)"],
       ["Hoyoku-sen","236236K","qcf,qcf+K","u",11,"2(1)2(1)2(1)2(2)2(1)2(1)2(1)2(11)2(2)2(2)2(2)2(2)2(2)2(2)2(23)3",48,"KD +29",-35,2000,"j","",0,2.588,"40% Minimum / 40% Start / Combo (3 hits)","Fully invincible frames 1-12"],
       ["Soten Ranka","214214K","qcb,qcb+K","u",8,"2(24)1(7)1",40,"HKD +6",-24,4000,"","",0,1.939,"50% Minimum / 10% Immediate (special)","Fully invincible frames 1-9"],
       ["Soten Ranka (Critical Art)","214214K (CA)","qcb,qcb+K (CA)","u",8,"2(24)1(7)1",40,"HKD +18",-24,4500,"","",0,1.939,"50% Minimum / 10% Immediate (special)","Fully invincible frames 1-9"]

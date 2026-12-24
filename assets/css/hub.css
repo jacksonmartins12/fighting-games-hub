@@ -764,6 +764,8 @@ mark { background: color-mix(in srgb, var(--gold) 35%, transparent); color: inhe
 .cg-meta .arch { color: var(--arch); }
 .cg-two { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
 .cg-two > div { min-width: 0; }
+.cg-patch h4 { margin-top: 0; }
+.cg-patch li + li { margin-top: 6px; }
 .cg-list { list-style: none; padding: 0; }
 .cg-list li { position: relative; padding-left: 20px; }
 .cg-list.plus li::before { content: "+"; position: absolute; left: 2px; color: var(--ok); font-weight: 700; }

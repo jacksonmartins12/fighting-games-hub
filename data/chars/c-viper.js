@@ -219,12 +219,30 @@
       "pt": "Tenha paciência: muitos especiais dela são puníveis (Thunder Dash forte e Focus Force defendidos são muito inseguros). Não entre em pânico com os feints; defender ou usar Drive Parry vence a maioria, e as rotas que gastam muita Drive Gauge podem levar ela ao Burnout. Pressione quando ela estiver com pouca Drive Gauge e faça anti-air nas aproximações com High Jump."
     },
     "sources": [
+      "https://www.streetfighter.com/6/buckler/battle_change",
       "https://www.streetfighter.com/6/character/cviper/frame",
       "https://www.streetfighter.com/6/character/cviper/movelist",
       "https://note.com/dos236236/n/n64d5dcabf23e",
       "https://esports.gg/news/street-fighter-6/c-viper-sf6-gameplay-details/",
       "https://www.gematsu.com/2025/09/street-fighter-6-dlc-character-c-viper-launches-october-15"
     ],
+    "patch": {
+      "date": "2026-12-17",
+      "items": [
+        {
+          "en": "2MK recovers in 19 frames when it whiffs (it was 17), so it is easier to whiff punish.",
+          "pt": "O 2MK se recupera em 19 frames quando erra (eram 17), então ficou mais fácil de dar whiff punish."
+        },
+        {
+          "en": "OD Seismic Hammer has 3 more frames to cancel into High Jump.",
+          "pt": "O OD Seismic Hammer tem 3 frames a mais para cancelar em High Jump."
+        },
+        {
+          "en": "Level 1 Focus Force sends a grounded opponent less far, and OD Burning Kick stays closer on block and switches sides less often.",
+          "pt": "O Focus Force nível 1 joga o oponente no chão menos longe, e o OD Burning Kick fica mais perto no block e troca de lado com menos frequência."
+        }
+      ]
+    },
     "data_note": {
       "en": "Frame data from the official Capcom frame page (checked twice, Oct 2, 2026; it reflects the Aug 3, 2026 patch); values may change with patches. Combos come from a dos236236 note.com article (Oct 2025, pre-patch), so damage may differ now. esports.gg calls 214P 'Thunder Knuckle'; the official name in SF6 is Thunder Dash. Rechecked on October 23, 2026 against FAT's post-patch data (October 22 update): every key normal value matches, and the combos that use moves changed by the August 2026 patch were checked against the new numbers.",
       "pt": "Frame data da página oficial da Capcom (conferida duas vezes em 02/10/2026; já reflete o patch de 03/08/2026); os valores podem mudar com patches. Os combos vêm de um artigo do dos236236 no note.com (out/2025, antes do patch), então o dano pode ser diferente agora. O esports.gg chama o 214P de 'Thunder Knuckle'; o nome oficial no SF6 é Thunder Dash. Revisado em 23 de outubro de 2026 com os dados pós-patch do FAT (atualização de 22 de outubro): todos os valores dos normais principais conferem, e os combos que usam golpes alterados pelo patch de agosto de 2026 foram conferidos com os números novos."
@@ -242,7 +260,7 @@
       ["Crouch MP","2MP","d+MP","n",6,4,16,5,-2,600,"sj sp su","",0,1.14,null,null],
       ["Crouch HP","2HP","d+HP","n",9,3,20,2,-5,800,"sj sp su","",0,1.54,null,null],
       ["Crouch LK","2LK","d+LK","n",5,2,9,4,-1,200,"ch sj","",0,1.06,"20% Start",null],
-      ["Crouch MK","2MK","d+MK","n",8,3,17,5,-1,600,"sj","",0,1.6,"20% Start",null],
+      ["Crouch MK","2MK","d+MK","n",8,3,"17(19)",5,-1,600,"sj","",0,1.6,"20% Start",null],
       ["Crouch HK","2HK","d+HK","n",10,3,"25(29)","KD +34",-11,900,"","",0,1.89,null,null],
       ["Jump LP","8LP","u+LP","n",5,6,null,"6~9","3~6",300,"","",0,0.74,null,null],
       ["Jump MP","8MP","u+MP","n",8,6,null,"8~11 (KD)","6~9",600,"sp","",0,"0.81~1.02",null,"Projectile invincible on lower body (legs) on frames 8-22"],

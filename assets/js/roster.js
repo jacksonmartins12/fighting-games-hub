@@ -57,17 +57,22 @@ function renderRoster() {
   });
 }
 function li(arr) { return (arr || []).map(function (x) { return '<li>' + BO(x) + '</li>'; }).join(''); }
+function patchHTML(p) {   // what the last balance patch changed (guide.patch: {date, items})
+  if (!p) return '';
+  return '<div class="card cg-patch"><h4>' + B('roster.patch-title') + '</h4><ul>' + li(p.items) + '</ul><p class="small muted">' + B('roster.patch-note') + '</p></div>';
+}
 function charHTML(c) {
   var h = '<div class="cg" data-arch="' + c.archetype + '">' +
     '<button type="button" class="btn ghost cg-back" data-roster-back>' + B('roster.all-fighters') + '</button>' +
     '<div class="cg-head"><img class="cg-portrait" src="img/fighters/' + c.slug + '.webp" width="160" height="160" alt="' + esc(c.name) + '"><div><h3>' + esc(c.name) + '</h3>' +
     '<div class="cg-meta"><span class="arch">' + B('arch.' + c.archetype) + '</span><span>' + BO(c.release) + '</span><span>' + dots(c.difficulty) + ' ' + B('diff.' + c.difficulty) + '</span></div></div></div>' +
     '<nav class="cg-jump" aria-label="' + esc(tx(lang, 'roster.jump-label')) + '">' +
-    [['overview', '.cg-head'], ['moves', '.cg-moves'], ['combos', '.cg-combos'], ['frames', '.ft-details:not(.setups)'], ['oki', '.setups:not(.lab-routes)'], ['lab', '.lab-routes'], ['vs', '.cg-vs']]
+    [['overview', '.cg-head'], ['patch', '.cg-patch'], ['moves', '.cg-moves'], ['combos', '.cg-combos'], ['frames', '.ft-details:not(.setups)'], ['oki', '.setups:not(.lab-routes)'], ['lab', '.lab-routes'], ['vs', '.cg-vs']]
       .map(function (j) { return '<button type="button" class="cg-jump-b" data-jump="' + j[1] + '">' + B('roster.jump-' + j[0]) + '</button>'; }).join('') + '</nav>' +
     '<p class="sheet-row"><button type="button" class="btn" data-sheet="' + c.slug + '">' + B('roster.download-pocket-sheet-png') + '</button> <span class="sheet-msg small muted" role="status"></span></p>' +
     '<p style="margin-top:14px">' + BO(c.summary) + '</p>' +
     '<p class="small muted">' + B('roster.difficulty') + BO(c.difficulty_why) + '</p>' +
+    patchHTML(c.patch) +
     '<div class="cg-two"><div><h4>' + B('roster.strengths') + '</h4><ul class="cg-list plus">' + li(c.strengths) + '</ul></div>' +
     '<div><h4>' + B('roster.weaknesses') + '</h4><ul class="cg-list minus">' + li(c.weaknesses) + '</ul></div></div>' +
     '<h4>' + B('roster.gameplan') + '</h4><p>' + BO(c.gameplan) + '</p>' +

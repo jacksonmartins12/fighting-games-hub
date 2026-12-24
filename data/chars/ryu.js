@@ -24,8 +24,8 @@
         "pt": "O fireball somado ao Shoryuken invencível forma um jogo de zoning e anti-air completo e honesto."
       },
       {
-        "en": "Good, simple normals: 2MP is 0 on block and 5HK is +1, great for frame traps and pressure.",
-        "pt": "Normais bons e simples: o 2MP é 0 no block e o 5HK é +1, ótimos para frame trap e pressão."
+        "en": "Good, simple normals: 2MP is 0 on block and 5HK is +3, great for frame traps and pressure.",
+        "pt": "Normais bons e simples: o 2MP é 0 no block e o 5HK é +3, ótimos para frame trap e pressão."
       },
       {
         "en": "H Shoryuken ender leaves a big knockdown advantage (about +37 per SF6 Lab), so his combos lead into oki.",
@@ -153,7 +153,7 @@
         "move": "5HK",
         "classic": "s.HK",
         "startup": 12,
-        "on_block": 1,
+        "on_block": 3,
         "on_hit": 9,
         "role": {
           "en": "Plus on block; Punish Counter starter after blocking invincible reversals.",
@@ -219,11 +219,37 @@
       "pt": "Avance em passos curtos defendendo agachado em vez de pular na distância do fireball, porque é ali que o Shoryuken espera. Misture pulo neutro com defesa. Saiba o que é punível: os L/M/H Shoryuken ficam -23/-32/-36 no block e o OD Shoryuken -40, e o Shin Shoryuken (SA3) fica -52 (-54 na versão alternativa). Fique atento ao 2MK > Drive Rush e teste cada versão do Hashogeki no training mode antes de tentar punir."
     },
     "sources": [
+      "https://www.streetfighter.com/6/buckler/battle_change",
       "https://www.streetfighter.com/6/character/ryu/frame",
       "https://www.streetfighter.com/6/en-us/character/ryu/movelist",
       "https://sf6-lab.net/en/fighters/ryu/combo",
       "https://sf6-lab.net/en/fighters/ryu/counter"
     ],
+    "patch": {
+      "date": "2026-12-17",
+      "items": [
+        {
+          "en": "5HP: on block −2 → −3, and it pushes less, so the opponent can take their turn more easily.",
+          "pt": "5HP: no block −2 → −3, e empurra menos, então fica mais fácil para o oponente pegar o turno."
+        },
+        {
+          "en": "5HK: on block +1 → +3.",
+          "pt": "5HK: no block +1 → +3."
+        },
+        {
+          "en": "High Double Strike (5HP > HK): on block −8 → +3, with less pushback. Use it when the opponent blocks 5HP standing.",
+          "pt": "High Double Strike (5HP > HK): no block −8 → +3, com menos pushback. Use quando o oponente defende o 5HP em pé."
+        },
+        {
+          "en": "High Blade Kick leaves his leg and body easier to hit when it whiffs, and Whirlwind Kick (6HK) pushes less on block.",
+          "pt": "O High Blade Kick deixa a perna e o corpo dele mais fáceis de acertar quando erra, e o Whirlwind Kick (6HK) empurra menos no block."
+        },
+        {
+          "en": "LP and OD Hashogeki get 30% starter scaling (the OD one with or without Denjin Charge).",
+          "pt": "LP e OD Hashogeki ganham 30% de scaling inicial (o OD com ou sem Denjin Charge)."
+        }
+      ]
+    },
     "data_note": {
       "en": "Normal frame data (startup / on block / on hit) from the official Capcom frame data page, Classic controls, read twice on 2026-10-02 (after the 2026-08-03 balance patch); both reads matched. Combos from SF6 Lab (updated 2026-08-31, post-patch). Values may change with future patches. Shoryuken startup/on-block values also from the official page; SA3 -52 is from SF6 Lab. High Blade Kick and Denjin Charge inputs from the official move list. Rechecked on October 23, 2026 against FAT's post-patch data (October 22 update): every key normal value matches, and the combos that use moves changed by the August 2026 patch were checked against the new numbers.",
       "pt": "Frame data dos normais (startup / no block / no hit) da página oficial da Capcom, controle Clássico, lida duas vezes em 02/10/2026 (depois do patch de balanceamento de 03/08/2026); as duas leituras bateram. Combos do SF6 Lab (atualizado em 31/08/2026, pós-patch). Os valores podem mudar em patches futuros. Startup/no block do Shoryuken também da página oficial; o -52 do SA3 é do SF6 Lab. Comandos do High Blade Kick e do Denjin Charge da lista oficial de golpes. Revisado em 23 de outubro de 2026 com os dados pós-patch do FAT (atualização de 22 de outubro): todos os valores dos normais principais conferem, e os combos que usam golpes alterados pelo patch de agosto de 2026 foram conferidos com os números novos."
@@ -233,10 +259,10 @@
     "m": [
       ["Stand LP","5LP","LP","n",4,3,7,4,-1,300,"ch sp su","",0,1.01,"20% Start",null],
       ["Stand MP","5MP","MP","n",6,4,"11(13)",7,-1,600,"sp su","",0,1.01,null,null],
-      ["Stand HP","5HP","HP","n",10,5,18,4,-2,800,"sp su","",0,1.545,null,null],
+      ["Stand HP","5HP","HP","n",10,5,"18(19)",4,-3,800,"sp su","",0,1.545,null,null],
       ["Stand LK","5LK","LK","n",5,3,11,2,-4,300,"sp su","",0,1.3,"20% Start",null],
       ["Stand MK","5MK","MK","n",9,3,18,4,-4,700,"","",0,1.568,null,null],
-      ["Stand HK","5HK","HK","n",12,4,20,9,1,900,"","",0,1.572,null,"The brief extended leg hurtbox on frame 11 of start-up (1F before active) is strike invincible (cannot counter-poke projectiles)"],
+      ["Stand HK","5HK","HK","n",12,4,20,9,3,900,"","",0,1.572,null,"The brief extended leg hurtbox on frame 11 of start-up (1F before active) is strike invincible (cannot counter-poke projectiles)"],
       ["Crouch LP","2LP","d+LP","n",4,2,9,4,-1,300,"ch sp su","",0,0.94,"20% Start",null],
       ["Crouch MP","2MP","d+MP","n",6,4,"13(15)",5,0,600,"sp su","",0,1.14,null,null],
       ["Crouch HP","2HP","d+HP","n",9,6,22,1,-7,800,"sp su","",0,1.137,null,"Extended fist hurtbox is invincible to airborne strikes on frame 9 Head hurtbox is invincible to airborne strikes on frames 10-14"],
@@ -256,7 +282,7 @@
       ["Whirlwind Kick","6HK","f+HK","n",16,4,20,2,-4,800,"","",0,1.924,null,null],
       ["Fuwa Triple Strike 1","5MP > LK","MP > LK","n",5,3,16,1,-4,300,"","",0,1.5,null,null],
       ["Fuwa Triple Strike 2","5MP > LK > HK","MP > LK > HK","n",17,4,20,"KD +36",-8,900,"","",0,"2.262~2.346",null,null],
-      ["High Double Strike","5HP > HK","HP > HK","n",9,4,20,"KD +39","-8(-18)",1000,"","",0,1.572,null,null],
+      ["High Double Strike","5HP > HK","HP > HK","n",9,4,20,"KD +39",3,1000,"","",0,1.572,null,null],
       ["Shoulder Throw","LPLK","LP+LK","t",5,3,23,"KD +17",null,"1200(2040)","","",0,0.8,"20% Immediate",null],
       ["Somersault Throw","4LPLK","b+LP+LK","t",5,3,23,"KD +11",null,"1200(2040)","","",0,0.8,"20% Immediate",null],
       ["Drive Impact: Shingeki","HPHK","HP+HK","d",26,2,35,"KD (notes)",-3,800,"","",0,2.541,"20% Start",null],
@@ -288,16 +314,16 @@
       ["MK High Blade Kick","236MK","qcf+MK","s",18,9,"19(22)","KD +40",-8,1200,"su3","",0,"1.951~2.162",null,null],
       ["HK High Blade Kick","236HK","qcf+HK","s",27,9,15,"KD +45",-3,1300,"su3","",0,"1.969~2.612",null,null],
       ["OD High Blade Kick","236KK","qcf+KK","s",17,5,33,"Wall Bounce +49(65)",-18,800,"su2 su3","",0,"1.851~2.062","Combo (5% extra)",null],
-      ["LP Hashogeki","214LP","qcb+LP","s",12,6,18,2,-3,700,"su3","",1,"?",null,null],
+      ["LP Hashogeki","214LP","qcb+LP","s",12,6,18,2,-3,700,"su3","",1,"?","30% Start",null],
       ["MP Hashogeki","214MP","qcb+MP","s",19,6,17,2,-6,800,"su3","",1,"?",null,null],
       ["HP Hashogeki","214HP","qcb+HP","s",30,6,19,"KD +61",2,"800 (400*400)","su3","",1,"?",null,null],
-      ["OD Hashogeki","214PP","qcb+PP","s",18,5,20,3,3,1100,"su2 su3","",1,"?","Combo (2 hits)",null],
+      ["OD Hashogeki","214PP","qcb+PP","s",18,5,20,3,3,1100,"su2 su3","",1,"?","30% Start / Combo (2 hits)",null],
       ["Denjin Charge Hashogeki","214P (charged)","qcb+P (charged)","s",20,6,19,"KD +61",3,"800 (400*400)","su3","var",1,"?",null,null],
-      ["OD Denjin Charge Hashogeki","214PP (charged)","qcb+PP (charged)","s",18,6,19,"Crumple +87",4,800,"su2 su3","var",1,"?",null,null],
+      ["OD Denjin Charge Hashogeki","214PP (charged)","qcb+PP (charged)","s",18,6,19,"Crumple +87",4,800,"su2 su3","var",1,"?","30% Start",null],
       ["Hadoken (Denjin Charge)","236P","qcf+P","s",12,null,"40 total","KD",-1,1000,"su","state",0,null,"Starter scaling 20% Combo scaling 20%",null],
       ["OD Hadoken (Denjin Charge)","236PP","qcf+PP","s",12,null,"38 total","KD",2,1200,"su","state",0,null,"Starter scaling 20% Combo scaling 20%",null],
       ["Hashogeki (Denjin Charge)","214P","qcb+P","s",20,"20-24.25",19,"KD",3,800,"su","state",0,null,null,null],
-      ["OD Hashogeki (Denjin Charge)","214PP","qcb+PP","s",18,6,19,"KD",4,800,"su","state",0,null,null,null],
+      ["OD Hashogeki (Denjin Charge)","214PP","qcb+PP","s",18,6,19,"KD",4,800,"su","state",0,null,"Starter scaling 30%",null],
       ["Shinku Hadoken","236236P","qcf,qcf+P","u",7,null,79,"KD +26",-24,"2000 (400x5)","","",1,null,"30% Minimum","Strike and Throw invincible on frames 1-7"],
       ["Denjin Hadoken","236236P (charged)","qcf,qcf+P (charged)","u",7,null,82,"KD +27",-24,"2400 (200x7*1000)","","var",1,null,"30% Minimum","Strike and Throw invincible on frames 1-7"],
       ["Shin Hashogeki","214214P","qcb,qcb+P","u","12(18/50)",6,39,"KD +20 (Tumble +78)",-20,"2800 (2900~3000)","","",1,"?","40% Minimum","Fully invincible on frames 1-13 (extended to 1-18 if you hold the button up to 5F after Super freeze ends) Only invincible on frames 1-9 if you charge for a higher level version (as low as 1-7F if you release the button on the fastest possible level 2 SA2 charge)"],

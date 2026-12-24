@@ -210,11 +210,37 @@
       "pt": "Defenda o Rolling Attack e puna (L e M são -23, H é -15); aprenda o timing para punir com seu melhor combo. Observe se o Blanka está segurando carga: se ele vinha andando para frente, não pode fazer Rolling Attack ou Vertical Rolling na hora. Faça anti-air nos saltos e no Backstep Rolling, e tenha paciência contra a movimentação imprevisível em vez de chutar opções. A maioria dos normais dele é minus no block, mas respeite o 4MK (+2) e o OD Electric Thunder (+4)."
     },
     "sources": [
+      "https://www.streetfighter.com/6/buckler/battle_change",
       "https://www.streetfighter.com/6/character/blanka/frame",
       "https://github.com/D4RKONION/FAT (src/js/constants/framedata/SF6FrameData.json, v5.9.0, commit 7f93cb8, 2026-06-14)",
       "https://github.com/D4RKONION/FAT (src/js/constants/combos/SF6Combos.json, v5.9.0, 2026-06-14)",
       "https://www.ggrecon.com/guides/street-fighter-6-blanka-moves-combos-backstory/"
     ],
+    "patch": {
+      "date": "2026-12-17",
+      "items": [
+        {
+          "en": "Amazon River Run (3HP) works later in juggles, so it is a more reliable ender against an airborne opponent.",
+          "pt": "O Amazon River Run (3HP) entra mais tarde em juggles, então ficou mais confiável para finalizar contra oponente no ar."
+        },
+        {
+          "en": "OD Electric Thunder gets 30% starter scaling and 20% combo scaling.",
+          "pt": "O OD Electric Thunder ganha 30% de scaling inicial e 20% de scaling de combo."
+        },
+        {
+          "en": "Held Electric Thunder: the first hit pulls the opponent closer and the last one pushes farther on block, so the later hits miss less.",
+          "pt": "Electric Thunder segurado: o primeiro hit puxa o oponente e o último empurra mais no block, então os hits seguintes erram menos."
+        },
+        {
+          "en": "Aerial Rolling Attack gets 20% starter scaling. The OD version recovers 4 frames slower on block and on whiff.",
+          "pt": "O Aerial Rolling Attack ganha 20% de scaling inicial. A versão OD se recupera 4 frames mais devagar no block e no vazio."
+        },
+        {
+          "en": "The first hit of OD Vertical Rolling reaches lower, and he can be thrown again during normal Wild Hunt's active frames (bug fix).",
+          "pt": "O primeiro hit do OD Vertical Rolling alcança mais baixo, e dá para dar throw nele de novo durante os frames ativos do Wild Hunt normal (correção de bug)."
+        }
+      ]
+    },
     "data_note": {
       "en": "Startup and on-block values for the key normals were read from the official Capcom frame data page (Classic controls) on 2 Oct 2026, after the 3 Aug 2026 balance patch, and cross-checked with FAT v5.9.0 (June 2026). Special-move frame numbers quoted in the text come from FAT (pre-patch) unless stated otherwise. Combo routes come from the FAT combo list (June 2026); damage values were left out because they predate the patch. Values may change with future patches. The 40-frame charge time comes from FAT. The official page (Oct 2026) lists 5MP at 9 frames and Backstep Rolling at +3 on block, while FAT (June 2026) lists 10 frames and +2, so those moves changed in the Aug 2026 patch; this file uses the official values. Rechecked on October 23, 2026 against FAT's post-patch data (October 22 update): every key normal value matches, and the combos that use moves changed by the August 2026 patch were checked against the new numbers.",
       "pt": "Os valores de startup e no block dos normais principais foram lidos na página oficial de frame data da Capcom (controle Clássico) em 2 out. 2026, depois do patch de balanceamento de 3 ago. 2026, e conferidos com o FAT v5.9.0 (junho 2026). Os números de frames de especiais citados no texto vêm do FAT (pré-patch), salvo indicação. As rotas de combo vêm da lista de combos do FAT (junho 2026); o dano foi omitido porque é anterior ao patch. Os valores podem mudar com patches futuros. O tempo de carga de 40 frames vem do FAT. A página oficial (out. 2026) mostra o 5MP com 9 frames e o Backstep Rolling com +3 no block, enquanto o FAT (junho 2026) mostra 10 frames e +2, então esses golpes mudaram no patch de ago. 2026; este arquivo usa os valores oficiais. Revisado em 23 de outubro de 2026 com os dados pós-patch do FAT (atualização de 22 de outubro): todos os valores dos normais principais conferem, e os combos que usam golpes alterados pelo patch de agosto de 2026 foram conferidos com os números novos."
@@ -264,7 +290,7 @@
       ["Cancel Drive Rush","66 or (5 or 6) MPMK","66 or (5 or 6) MPMK","d",null,null,"55 total",null,null,0,"","",0,null,"Multiplier scaling 15%",null],
       ["Electric Thunder","214P","qcb+P","s",10,"2(3)2(3)2~","15(17)","KD +39",-3,800,"su3","",0,"0.71~1.07",null,null],
       ["Electric Thunder (hold)","214P (hold)","qcb+P (hold)","s","10(23~)","2(3)2(3)2(1)2(3)2(3)2(3)2(2)3(3)2(3)2(3)2(3)2(3)2(3)2(3)2",16,"KD +41",2,"1000 (400*600)","su3","var",1,1.07,null,"Very useful pressure tool against burned out opponents (leaves Blanka +6 on Block and deals significant chip damage, and can only lose to fully invincible Level 2 or Level 3 Supers)"],
-      ["OD Electric Thunder","214PP","qcb+PP","s",10,"2(3)2(3)2~","15(17)","KD +40",4,"1000 (400*600)","su2 su3","",0,"1.07~1.15",null,null],
+      ["OD Electric Thunder","214PP","qcb+PP","s",10,"2(3)2(3)2~","15(17)","KD +40",4,"1000 (400*600)","su2 su3","",0,"1.07~1.15","30% Start / Combo (2 hits)",null],
       ["LP Rolling Attack","[4]6LP","b,f+LP","s",10,11,"3+8","KD +13",-23,1000,"su3","",0,"0.558~1.537",null,null],
       ["MP Rolling Attack","[4]6MP","b,f+MP","s",12,19,"3+8","KD +14",-23,1200,"su3","",0,"1.06~2.252",null,null],
       ["HP Rolling Attack","[4]6HP","b,f+HP","s",22,20,26,"KD +30",-15,1300,"su3","",0,"0.85~3.02",null,null],
@@ -277,8 +303,8 @@
       ["MK Backstep Rolling Attack","624MK","hcb+MK","s",41,27,5,"8(14)","2(8)",1000,"","",0,null,null,null],
       ["HK Backstep Rolling Attack","624HK","hcb+HK","s",41,29,5,"8(13)","4(9)",1000,"","",0,null,null,null],
       ["OD Backstep Rolling Attack","624KK","hcb+KK","s",8,"5(28)21(1)4",4,"10(13) or KD +55","6(9)","1000 (300*350x2)","su2 su3","",0,"0.733 (1st)",null,null],
-      ["Aerial Rolling Attack (air)","[4]6P (air)","b,f+P (air)","s",13,"until land",17,"KD +38(45)","-9(-2)",1000,"","air",0,"?",null,null],
-      ["OD Aerial Rolling Attack (air)","[4]6PP (air)","b,f+PP (air)","s",13,"until land",15,"KD +29(30)","-3(3)","1200 (600*600)","","air",0,"?",null,null],
+      ["Aerial Rolling Attack (air)","[4]6P (air)","b,f+P (air)","s",13,"until land",17,"KD +38(45)","-9(-2)",1000,"","air",0,"?","20% Start",null],
+      ["OD Aerial Rolling Attack (air)","[4]6PP (air)","b,f+PP (air)","s",13,"until land","15(19)","KD +29(30)","-7(-1)","1200 (600*600)","","air",0,"?",null,null],
       ["LK Wild Hunt","236LK","qcf+LK","s",34,3,57,"HKD +35",null,1600,"","",0,2.49,null,null],
       ["MK Wild Hunt","236MK","qcf+MK","s",39,3,57,"HKD +35",null,1700,"","",0,3.41,null,null],
       ["HK Wild Hunt","236HK","qcf+HK","s",43,3,57,"HKD +35",null,1800,"","",0,4.24,null,null],
@@ -288,7 +314,7 @@
       ["Blanka-chan Bomb (OD Charge)","22P (OD Charge)","d,d+P (OD Charge)","s",36,null,null,"KD ~",null,"1200 (400x3)","","var",1,null,"20% Start / Combo (2 hits)",null],
       ["Blanka-chan Bomb (SA1 Charge)","22P > 236236P","d,d+P > qcb,qcb+P","s",26,null,null,"KD ~",null,"1000 (200x5)","","",1,null,"20% Start / Combo (2 hits)",null],
       ["Electric Thunder (Lightning Beast)","214P","qcb+P","s",10,"10-21 10-11,15-16,20-21",17,"KD",-3,900,"su","state",0,null,null,null],
-      ["OD Electric Thunder (Lightning Beast)","214PP","qcb+PP","s",10,"10-21 10-11,15-16,20-21",17,"KD",4,1100,"su","state",0,null,null,null],
+      ["OD Electric Thunder (Lightning Beast)","214PP","qcb+PP","s",10,"10-21 10-11,15-16,20-21",17,"KD",4,1100,"su","state",0,null,"Starter scaling 30% Combo scaling 20%",null],
       ["LP Rolling Attack (Lightning Beast)","[4]6LP","b,f+LP","s",10,11,11,"KD",-21,1100,"su","state",0,null,"Starter scaling 10% Immediate scaling 10%",null],
       ["MP Rolling Attack (Lightning Beast)","[4]6MP","b,f+MP","s",12,19,11,"KD",-21,1300,"su","state",0,null,"Starter scaling 10% Immediate scaling 10%",null],
       ["HP Rolling Attack (Lightning Beast)","[4]6HP","b,f+HP","s",22,20,26,"KD",-21,1400,"su","state",0,null,"Starter scaling 20% Immediate scaling 10%",null],
@@ -301,9 +327,9 @@
       ["MK Backstep Rolling Attack (Lightning Beast)","63214MK","hcb+MK","s",41,"41-until landing","5 frame(s) after landing",8,2,1100,"","state",0,null,"Starter scaling 10% Immediate scaling 10%",null],
       ["HK Backstep Rolling Attack (Lightning Beast)","63214HK","hcb+HK","s",41,"41-until landing","5 frame(s) after landing",8,4,1100,"","state",0,null,"Starter scaling 10% Immediate scaling 10%",null],
       ["OD Backstep Rolling Attack (Lightning Beast)","63214KK","hcb+KK","s",8,"8-66 8-12,41-61,63-66","4 frame(s) after landing",10,6,1200,"su","state",0,null,"Starter scaling 10% Immediate scaling 10%",null],
-      ["LP Aerial Rolling Attack (Lightning Beast)","[4]6LP","b,f+LP","s",13,"13-until landing","17 frame(s) after landing","KD",null,1100,"","state",0,null,"Starter scaling 10% Immediate scaling 10%",null],
-      ["MP Aerial Rolling Attack (Lightning Beast)","[4]6MP","b,f+MP","s",13,"13-until landing","17 frame(s) after landing","KD",null,1100,"","state",0,null,"Starter scaling 10% Immediate scaling 10%",null],
-      ["HP Aerial Rolling Attack (Lightning Beast)","[4]6HP","b,f+HP","s",13,"13-until landing","17 frame(s) after landing","KD",null,1100,"","state",0,null,"Starter scaling 10% Immediate scaling 10%",null],
+      ["LP Aerial Rolling Attack (Lightning Beast)","[4]6LP","b,f+LP","s",13,"13-until landing","17 frame(s) after landing","KD",null,1100,"","state",0,null,"Starter scaling 20% Immediate scaling 10%",null],
+      ["MP Aerial Rolling Attack (Lightning Beast)","[4]6MP","b,f+MP","s",13,"13-until landing","17 frame(s) after landing","KD",null,1100,"","state",0,null,"Starter scaling 20% Immediate scaling 10%",null],
+      ["HP Aerial Rolling Attack (Lightning Beast)","[4]6HP","b,f+HP","s",13,"13-until landing","17 frame(s) after landing","KD",null,1100,"","state",0,null,"Starter scaling 20% Immediate scaling 10%",null],
       ["OD Aerial Rolling Attack (Lightning Beast)","[4]6PP","b,f+PP","s",13,"13-until landing","10 frame(s) after landing","KD",null,1400,"","state",0,null,"Starter scaling 10% Immediate scaling 10%",null],
       ["Blanka-chan Bomb (Activated)","","","s",36,null,null,"KD",null,800,"","state",0,null,"Starter scaling 20% Combo scaling 20%",null],
       ["OD Blanka-chan Bomb (Activated)","","","s",36,null,null,"KD",null,1200,"","state",0,null,"Starter scaling 20% Combo scaling 20%",null],

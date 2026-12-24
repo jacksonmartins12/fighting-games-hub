@@ -210,10 +210,28 @@
       "pt": "Defenda e puna: Spiral Arrow (-12 a -14) e Cannon Spike (-36) são punishes grandes, então aprenda a puni-los com seu melhor iniciador de combo. Mantenha ela longe com pokes mais longos e fireballs, já que ela não tem projétil e precisa de Drive Gauge para entrar; forçar esse gasto pode empurrar ela para o Burnout. A Hooligan Combination tem várias continuações, mas demora a sair, então muitas vezes dá para fazer anti-air ou andar para trás. Depois de cair, respeite o mixup de golpe/throw, mas lembre que a maioria dos médios dela é minus, então dá para apertar depois deles."
     },
     "sources": [
+      "https://www.streetfighter.com/6/buckler/battle_change",
       "https://www.streetfighter.com/6/character/cammy/frame",
       "https://github.com/D4RKONION/FAT (src/js/constants/framedata/SF6FrameData.json, v5.9.0, commit 7f93cb8, 2026-06-14)",
       "https://github.com/D4RKONION/FAT (src/js/constants/combos/SF6Combos.json, v5.9.0, 2026-06-14)"
     ],
+    "patch": {
+      "date": "2026-12-17",
+      "items": [
+        {
+          "en": "Spiral Arrow gains more Drive: LK 3,000 (was 2,000), MK 2,500 (was 2,000), HK 3,500 (was 2,600) and held HK 3,500 (was 2,500).",
+          "pt": "O Spiral Arrow ganha mais Drive: LK 3.000 (eram 2.000), MK 2.500 (eram 2.000), HK 3.500 (eram 2.600) e HK segurado 3.500 (eram 2.500)."
+        },
+        {
+          "en": "LK Cannon Spike keeps an airborne opponent up longer and closer on its first two active frames, for better pressure afterwards.",
+          "pt": "O LK Cannon Spike deixa o oponente aéreo mais tempo no ar e mais perto nos dois primeiros frames ativos, o que melhora a pressão depois."
+        },
+        {
+          "en": "Quick Spin Knuckle gains 3,000 Drive (was 2,000), and Cannon Strike gains 3,500 (was 2,500) when it causes the screen shake.",
+          "pt": "O Quick Spin Knuckle ganha 3.000 de Drive (eram 2.000), e o Cannon Strike ganha 3.500 (eram 2.500) quando faz a tela tremer."
+        }
+      ]
+    },
     "data_note": {
       "en": "Startup and on-block values for the key normals were read from the official Capcom frame data page (Classic controls) on 2 Oct 2026, after the 3 Aug 2026 balance patch, and cross-checked with FAT v5.9.0 (June 2026). Special-move frame numbers quoted in the text come from FAT (pre-patch) unless stated otherwise. Combo routes come from the FAT combo list (June 2026); damage values were left out because they predate the patch. Values may change with future patches. Rechecked on October 23, 2026 against FAT's post-patch data (October 22 update): every key normal value matches, and the combos that use moves changed by the August 2026 patch were checked against the new numbers.",
       "pt": "Os valores de startup e no block dos normais principais foram lidos na página oficial de frame data da Capcom (controle Clássico) em 2 out. 2026, depois do patch de balanceamento de 3 ago. 2026, e conferidos com o FAT v5.9.0 (junho 2026). Os números de frames de especiais citados no texto vêm do FAT (pré-patch), salvo indicação. As rotas de combo vêm da lista de combos do FAT (junho 2026); o dano foi omitido porque é anterior ao patch. Os valores podem mudar com patches futuros. Revisado em 23 de outubro de 2026 com os dados pós-patch do FAT (atualização de 22 de outubro): todos os valores dos normais principais conferem, e os combos que usam golpes alterados pelo patch de agosto de 2026 foram conferidos com os números novos."

@@ -210,6 +210,7 @@
       "pt": "Observe a carga dele: quando ele anda para frente não consegue soltar fireball ou Jackknife na hora, então é um bom momento para pular ou entrar de Drive Rush. Puna Jackknife defendido (-32 a -55), Machine Gun Uppercut (-19) e Double Rolling Sobat (-10). Respeite o 5MP (+2) e o Sunrise Heel (6MK, overhead, +1). Não pule de longe contra um Dee Jay agachado: o H Jackknife sai em 5f e é invencível a ataques aéreos."
     },
     "sources": [
+      "https://www.streetfighter.com/6/buckler/battle_change",
       "https://www.streetfighter.com/6/character/deejay/frame",
       "https://www.streetfighter.com/6/ja-jp/character/deejay/frame",
       "https://www.streetfighter.com/6/en-us/character/deejay/movelist",
@@ -217,6 +218,23 @@
       "https://www.ggrecon.com/guides/street-fighter-6-dee-jay-character-guide/",
       "https://sf6-lab.net/en/fighters/deejay"
     ],
+    "patch": {
+      "date": "2026-12-17",
+      "items": [
+        {
+          "en": "Face Breaker (4HK): the first hit has 6 more frames of blockstun. Canceled into LP Air Slasher it leaves him at +1 on block, according to Capcom.",
+          "pt": "Face Breaker (4HK): o primeiro hit tem 6 frames a mais de blockstun. Cancelado em LP Air Slasher, deixa ele em +1 no block, segundo a Capcom."
+        },
+        {
+          "en": "Waning Moon (Jus Cool > MK): on block +1 → +2.",
+          "pt": "Waning Moon (Jus Cool > MK): no block +1 → +2."
+        },
+        {
+          "en": "Face Breaker's first hit and Funky Slicer push farther against an opponent in Burnout, and the first hit of OD Jackknife Maximum reaches lower.",
+          "pt": "O primeiro hit do Face Breaker e o Funky Slicer empurram mais contra oponente em Burnout, e o primeiro hit do OD Jackknife Maximum alcança mais baixo."
+        }
+      ]
+    },
     "data_note": {
       "en": "Frame data from Capcom's official frame data page (EN and JP, Classic controls), read Oct 2026 after the Aug 2026 patch. The official page didn't list 2MK's on-hit value, so the table leaves it blank. Combos from an undated Sportskeeda guide (likely pre-2026), not lab-tested on the current patch. Values may change with patches. Rechecked on October 23, 2026 against FAT's post-patch data (October 22 update): every key normal value matches, and the combos that use moves changed by the August 2026 patch were checked against the new numbers.",
       "pt": "Frame data da página oficial da Capcom (EN e JP, controle Clássico), lida em out/2026 depois do patch de ago/2026. A página oficial não mostrava o valor no hit do 2MK, então ele fica em branco na tabela. Combos de um guia sem data da Sportskeeda (provavelmente anterior a 2026), não testados no patch atual. Os valores podem mudar com patches. Revisado em 23 de outubro de 2026 com os dados pós-patch do FAT (atualização de 22 de outubro): todos os valores dos normais principais conferem, e os combos que usam golpes alterados pelo patch de agosto de 2026 foram conferidos com os números novos."
@@ -282,7 +300,7 @@
       ["OD Machine Gun Uppercut","214PP","qcb+PP","s",26,4,35,"HKD +52",-19,"2500 (800)","su2 su3","",0,1.641,"Combo (2 hits)",null],
       ["Jus Cool","214K","qcb+K","s",13,null,24,null,null,null,"","",0,null,null,null],
       ["Jus Cool > Funky Slicer","214K > LK","qcb+K > LK","s","13+12",3,"22(20)(25)",2,-3,800,"su3","",0,"?","20% Start",null],
-      ["Jus Cool > Waning Moon","214K > MK","qcb+K > MK","s","13+25",3,16,"HKD +27(28)",1,1000,"","",0,"?","30% Start","Throw invincible on frames 12-26"],
+      ["Jus Cool > Waning Moon","214K > MK","qcb+K > MK","s","13+25",3,16,"HKD +27(28)",2,1000,"","",0,"?","30% Start","Throw invincible on frames 12-26"],
       ["Jus Cool > Maximum Strike","214K > HK","qcb+K > HK","s","13+15",5,25,"KD +45",-10,1000,"su3","",0,"?",null,"Upper body invincible on start-up frames 6-14 and again on frames 20-44 (entire recovery frames) of the follow-up kick Upper body and the extended kicking leg are invincible to airborne strikes on frames 15-19 (during active frames)"],
       ["Jus Cool > Juggling Dash","214K > 6P","qcb+K > f+P","s",13,null,27,"KD +40",-15,null,"","",0,null,null,"Projectile invincible on frames 1-20 of the follow-up crouch dash (frames 14-33 overall)"],
       ["Jus Cool > Juggling Dash > Juggling Sway","214K > 6P > 4P","qcb+K > f+P > b+P","s","13+17",null,29,"KD +24",-31,null,"","",0,null,null,"DJ hops back again to bait the opponent (no projectile invincibility or crouch sized hurtboxes like the prior forward dash)"],

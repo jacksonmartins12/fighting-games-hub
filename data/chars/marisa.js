@@ -210,6 +210,7 @@
       "pt": "Não aperte botões sem cuidado na frente dela: o Gladius atravessa com armadura. Use throws, lows ou golpes de vários hits contra a armadura, e Drive Rush ou botões rápidos para ganhar dos golpes fortes lentos. Puna de perto o Dimachaerus (-16) e o Gladius (-5) defendidos. Os golpes fracos dela são lentos (5LP de 6f), então mantenha a pressão apertada. Faça zoning e pule quando puder, porque anti-air é difícil para ela."
     },
     "sources": [
+      "https://www.streetfighter.com/6/buckler/battle_change",
       "https://www.streetfighter.com/6/character/marisa/frame",
       "https://www.streetfighter.com/6/ja-jp/character/marisa/frame",
       "https://www.streetfighter.com/6/en-us/character/marisa/movelist",
@@ -217,6 +218,23 @@
       "https://sf6-lab.net/en/fighters/marisa",
       "https://www.ggrecon.com/guides/street-fighter-6-marisa-character-guide/"
     ],
+    "patch": {
+      "date": "2026-12-17",
+      "items": [
+        {
+          "en": "Held 5HP shows its block-forcing area from frame 14 (it was 19), so it is harder to walk away from it.",
+          "pt": "O 5HP segurado cria a área que obriga a defender desde o frame 14 (era 19), então é mais difícil sair andando."
+        },
+        {
+          "en": "Heavy Two Hitter from a held 5HP pushes less on block.",
+          "pt": "O Heavy Two Hitter saindo do 5HP segurado empurra menos no block."
+        },
+        {
+          "en": "Held 2HP can hit behind her, and held 2HK is now a hard knockdown.",
+          "pt": "O 2HP segurado pode acertar atrás dela, e o 2HK segurado agora é hard knockdown."
+        }
+      ]
+    },
     "data_note": {
       "en": "Frame data from Capcom's official frame data page (EN and JP agree on the values used, Classic controls), read Oct 2026 after the Aug 2026 patch. Charged 5HP block value differed between reads (+4/+5) and was left out. Combos from DashFight (July 2023), not lab-tested on the current patch. Values may change with patches. Rechecked on October 23, 2026 against FAT's post-patch data (October 22 update): every key normal value matches, and the combos that use moves changed by the August 2026 patch were checked against the new numbers.",
       "pt": "Frame data da página oficial da Capcom (EN e JP batem nos valores usados, controle Clássico), lida em out/2026 depois do patch de ago/2026. O valor no block do 5HP carregado divergiu entre leituras (+4/+5) e foi deixado de fora. Combos da DashFight (julho/2023), não testados no patch atual. Os valores podem mudar com patches. Revisado em 23 de outubro de 2026 com os dados pós-patch do FAT (atualização de 22 de outubro): todos os valores dos normais principais conferem, e os combos que usam golpes alterados pelo patch de agosto de 2026 foram conferidos com os números novos."

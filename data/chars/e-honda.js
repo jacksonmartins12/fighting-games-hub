@@ -132,7 +132,7 @@
         "classic": "c.MP",
         "startup": 8,
         "on_block": -3,
-        "on_hit": 3,
+        "on_hit": 5,
         "role": {
           "en": "Strong-priority poke and Drive Rush buffer.",
           "pt": "Poke de prioridade forte e buffer de Drive Rush."
@@ -219,10 +219,32 @@
       "pt": "O Headbutt é -3 no block, então em geral não dá para punir com botão normal: use Perfect Parry, pule por cima quando ler ou use reversal. Avance andando para tirar a carga dele e puna o OD Headbutt (-20) e o Teppo Triple Slap (-24). Respeite o Oicho Throw quando ele estiver perto, e lembre que o segundo hit do Sumo Smash é overhead."
     },
     "sources": [
+      "https://www.streetfighter.com/6/buckler/battle_change",
       "https://www.streetfighter.com/6/character/ehonda/frame",
       "https://github.com/D4RKONION/FAT/blob/master/src/js/constants/framedata/SF6FrameData.json",
       "https://github.com/D4RKONION/FAT/blob/master/src/js/constants/combos/SF6Combos.json"
     ],
+    "patch": {
+      "date": "2026-12-17",
+      "items": [
+        {
+          "en": "2MP: on hit +3 → +5 and longer reach.",
+          "pt": "2MP: no hit +3 → +5 e mais alcance."
+        },
+        {
+          "en": "2HP: startup 11 → 10, active frames 4 → 5, and less pushback on hit. Capcom's page also lists 1 frame less of recovery.",
+          "pt": "2HP: startup 11 → 10, frames ativos 4 → 5 e menos pushback no hit. A página da Capcom também mostra 1 frame a menos de recovery."
+        },
+        {
+          "en": "5MK gains 2,000 Drive (was 1,000) and drains 4,000 (was 2,500).",
+          "pt": "O 5MK ganha 2.000 de Drive (eram 1.000) e tira 4.000 (eram 2.500)."
+        },
+        {
+          "en": "LP Hundred Hand Slap moves farther forward, pushes farther on block and gets 20% starter scaling. OD Sumo Smash connects better in combos.",
+          "pt": "O LP Hundred Hand Slap avança mais, empurra mais no block e ganha 20% de scaling inicial. O OD Sumo Smash conecta melhor em combos."
+        }
+      ]
+    },
     "data_note": {
       "en": "Frame data from the FAT open data (D4RKONION/FAT, v5.9.0, repo snapshot 2026-06-14), cross-checked against the official Capcom frame data page (read 2026-10-02; the page shows no patch date). Combos are taken from FAT's SF6 combo list. Values may change with patches; check in training mode. Rechecked on October 23, 2026 against FAT's post-patch data (October 22 update): every key normal value matches, and the combos that use moves changed by the August 2026 patch were checked against the new numbers.",
       "pt": "Frame data do FAT (dados abertos D4RKONION/FAT, v5.9.0, snapshot de 14/06/2026), conferida com a página oficial de frame data da Capcom (lida em 02/10/2026; a página não mostra data de patch). Combos tirados da lista de combos SF6 do FAT. Os valores podem mudar com patches; confira no training mode. Revisado em 23 de outubro de 2026 com os dados pós-patch do FAT (atualização de 22 de outubro): todos os valores dos normais principais conferem, e os combos que usam golpes alterados pelo patch de agosto de 2026 foram conferidos com os números novos."
@@ -237,8 +259,8 @@
       ["Stand MK","5MK","MK","n",10,4,16,4,-3,700,"","",0,1.543,null,null],
       ["Stand HK","5HK","HK","n",8,"2(1)4",22,-1,"-5(-9)","800 (400*400)","sp su","",0,"0.974~1.554",null,null],
       ["Crouch LP","2LP","d+LP","n",4,3,10,4,-1,300,"ch sp su","",0,1.23,"20% Start",null],
-      ["Crouch MP","2MP","d+MP","n",8,4,16,3,-3,600,"sp su","",0,1.37,null,null],
-      ["Crouch HP","2HP","d+HP","n",11,4,"17(19)",3,-3,800,"su","",0,"1.75~1.917",null,null],
+      ["Crouch MP","2MP","d+MP","n",8,4,"16(14)",5,-3,600,"sp su","",0,1.37,null,null],
+      ["Crouch HP","2HP","d+HP","n",10,5,"16(18)",3,-3,800,"su","",0,"1.75~1.917",null,null],
       ["Crouch LK","2LK","d+LK","n",5,2,9,3,-3,200,"ch","",0,1.11,"20% Start",null],
       ["Crouch MK","2MK","d+MK","n",9,3,17,6,-2,500,"","",0,1.43,"20% Start",null],
       ["Crouch HK","2HK","d+HK","n",11,"3(6)5",14,"KD +30(39)","-10(-1)",900,"","",0,1.605,null,null],
@@ -266,7 +288,7 @@
       ["Cancel Drive Rush","66 or (5 or 6) MPMK","66 or (5 or 6) MPMK","d",null,null,"46 total",null,null,0,"","",0,null,"Multiplier scaling 15%",null],
       ["Sumo Spirit","22K","d,d+K","s",51,null,1,null,null,null,"","",0,null,null,null],
       ["Neko Damashi","22P","d,d+P","s",11,5,14,"3(7)","-3(1)",600,"su3","",0,"1.327~1.422",null,"Head hurtbox is invincible to airborne strikes on frames 1-14"],
-      ["LP Hundred Hand Slap","214LP","qcb+LP","s",12,"2(4)2(2)1(2)2(1)1(1)2",14,"2(4)","-4(0)","800(850)","su3","",0,1.649,"Combo (2 hits)",null],
+      ["LP Hundred Hand Slap","214LP","qcb+LP","s",12,"2(4)2(2)1(2)2(1)1(1)2",14,"2(4)","-4(0)","800(850)","su3","",0,1.649,"20% Start / Combo (2 hits)",null],
       ["MP Hundred Hand Slap","214MP","qcb+MP","s",16,"2(4)2(1)1(3)1(2)1(3)1(3)1(2)1(2)2","17(14)","2(4)","-8(-4)","1000(1050)","su3","",0,1.949,"Combo (2 hits)",null],
       ["HP Hundred Hand Slap","214HP","qcb+HP","s",19,"2(4)2(3)1(3)1(3)1(3)1(3)1(3)1(2)1(2)1(2)1(1)2","17(14)","2(4)","-8(-4)","1200(1250)","su3","",0,2.237,"Combo (2 hits)",null],
       ["OD Hundred Hand Slap","214PP","qcb+PP","s",19,"4(6)2(3)2(3)2(4)2(2)2(2)2(2)2(1)2",12,"4(6)","-3(1)","800(850)","su2 su3","",0,"1.691~4.137",null,null],
@@ -290,7 +312,7 @@
       ["OD Teppo Double Slap","236KK > P","qcf+KK > P","s","13+9","3(13)3",17,3,3,"800 (400*400)","su2 su3","",0,"?",null,null],
       ["OD Teppo Triple Slap","236KK > P > P","qcf+KK > P > P","s","13+9+14","3(13)3(20)3",38,"KD +54",-24,"1600 (400*400*800)","","",0,null,null,null],
       ["OD Taiho Cannon Lift","236KK > 2P","qcf+KK > d+P","s","11+12","2(17)3","32(15)","KD +64",-22,"1000 (500*500)","su2 su3","",0,"?",null,null],
-      ["LP Hundred Hand Slap (Sumo Spirit)","214LP","qcb+LP","s",12,"12-31 12-13, 18-19, 22, 25-26, 28, 30-31",14,4,0,850,"su","state",0,null,"Combo scaling 20%",null],
+      ["LP Hundred Hand Slap (Sumo Spirit)","214LP","qcb+LP","s",12,"12-31 12-13, 18-19, 22, 25-26, 28, 30-31",14,4,0,850,"su","state",0,null,"Starter scaling 20% Combo scaling 20%",null],
       ["MP Hundred Hand Slap (Sumo Spirit)","214MP","qcb+MP","s",16,"16-47 16-17, 22-23, 25, 29, 32, 36, 40, 43, 46-47",17,4,-4,1050,"su","state",0,null,"Combo scaling 20%",null],
       ["HP Hundred Hand Slap (Sumo Spirit)","214HP","qcb+HP","s",19,"19-62 19-20, 25-26, 30, 34, 38, 42, 46, 50, 53, 56, 59, 61-62",17,4,-4,1250,"su","state",0,null,"Combo scaling 20%",null],
       ["OD Hundred Hand Slap (Sumo Spirit)","214PP","qcb+PP","s",19,"19-61 19-22, 29-30, 34-35, 39-40, 45-46, 49-50, 53-54, 57-58, 60-61",12,6,1,850,"su","state",0,null,"Combo scaling 10%",null],

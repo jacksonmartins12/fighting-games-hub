@@ -210,6 +210,7 @@
       "pt": "Pressione o Jamie no começo do round enquanto o Drink Level está baixo: ele dá menos dano e tem menos ferramentas. Puna drinks crus (22P) com fireballs, Drive Rush ou pulo, e não dê tempo livre depois de knockdowns. Defenda o Freeflow Strikes e puna: os golpes finais da rekka são muito minus, e o Arrow Kick fica em torno de -43 no block. Quando ele chegar ao nível 3, cuidado com o Tenshin (command grab) e esteja pronto para pular ou apertar botão contra ele. Os drinks zeram a cada KO, então feche os rounds rápido."
     },
     "sources": [
+      "https://www.streetfighter.com/6/buckler/battle_change",
       "https://www.streetfighter.com/6/character/jamie/frame",
       "https://www.streetfighter.com/6/character/jamie/movelist",
       "https://github.com/D4RKONION/FAT (src/js/constants/framedata/SF6FrameData.json, v5.9.0, commit 7f93cb8, 2026-06-14)",
@@ -217,6 +218,23 @@
       "https://www.eventhubs.com/news/2024/dec/02/drink-jamie-sf6-buff-potential/",
       "https://www.ggrecon.com/guides/street-fighter-6-jamie-moves-combos-backstory/"
     ],
+    "patch": {
+      "date": "2026-12-17",
+      "items": [
+        {
+          "en": "5HP drains 10,000 Drive on Punish Counter (it was 8,000).",
+          "pt": "O 5HP tira 10.000 de Drive em Punish Counter (eram 8.000)."
+        },
+        {
+          "en": "j.HK: the first hit is active for 4 frames (it was 3), so it is harder to slip a move between its two hits.",
+          "pt": "j.HK: o primeiro hit fica ativo por 4 frames (eram 3), então é mais difícil encaixar um golpe entre os dois hits."
+        },
+        {
+          "en": "Intoxicated Assault (4HP > HP > HK): the second hit is −10 on block (it was −11) and the third sends the opponent less far.",
+          "pt": "Intoxicated Assault (4HP > HP > HK): o segundo hit é −10 no block (era −11) e o terceiro joga o oponente menos longe."
+        }
+      ]
+    },
     "data_note": {
       "en": "Startup and on-block values for the key normals were read from the official Capcom frame data page (Classic controls) on 2 Oct 2026, after the 3 Aug 2026 balance patch, and cross-checked with FAT v5.9.0 (June 2026). Special-move frame numbers quoted in the text come from FAT (pre-patch) unless stated otherwise. Combo routes come from the FAT combo list (June 2026); damage values were left out because they predate the patch. Values may change with future patches. Drink Level damage percentages and drink details come from FAT; the level unlock list comes from the official move list; the reset-every-KO rule comes from EventHubs (Dec 2024). Rechecked on October 23, 2026 against FAT's post-patch data (October 22 update): every key normal value matches, and the combos that use moves changed by the August 2026 patch were checked against the new numbers.",
       "pt": "Os valores de startup e no block dos normais principais foram lidos na página oficial de frame data da Capcom (controle Clássico) em 2 out. 2026, depois do patch de balanceamento de 3 ago. 2026, e conferidos com o FAT v5.9.0 (junho 2026). Os números de frames de especiais citados no texto vêm do FAT (pré-patch), salvo indicação. As rotas de combo vêm da lista de combos do FAT (junho 2026); o dano foi omitido porque é anterior ao patch. Os valores podem mudar com patches futuros. As porcentagens de dano por Drink Level e os detalhes dos drinks vêm do FAT; a lista de golpes por nível vem da lista oficial de golpes; a regra de zerar a cada KO vem do EventHubs (dez. 2024). Revisado em 23 de outubro de 2026 com os dados pós-patch do FAT (atualização de 22 de outubro): todos os valores dos normais principais conferem, e os combos que usam golpes alterados pelo patch de agosto de 2026 foram conferidos com os números novos."
@@ -241,7 +259,7 @@
       ["Jump HP","8HP","u+HP","n",10,6,null,"8~15 (KD)","4~11",720,"","",0,0.82,null,null],
       ["Jump LK","8LK","u+LK","n",6,6,null,"6~9","2~5",270,"","",0,1.27,null,null],
       ["Jump MK","8MK","u+MK","n",7,6,null,"8~13","4~9",450,"","",0,1.09,null,null],
-      ["Jump HK","8HK","u+HK","n",8,"3(5)4",null,"11~15 (KD)","7~11","810 (405*405)","","",0,"1.19 / 1.20",null,null],
+      ["Jump HK","8HK","u+HK","n",8,"4(4)4",null,"11~15 (KD)","7~11","810 (405*405)","","",0,"1.19 / 1.20",null,null],
       ["Indian Step","5LK (mash)","LK (mash)","n",5,"2(11)2 ∞",11,3,-1,"270 ∞","sp su","var",0,1.13,null,null],
       ["Tensei Kick","2KK","d+KK","n",9,3,22,"KD +53",-8,540,"j","",0,1.194,"20% Start","Jamie's head and kicking leg hurtboxes are invincible to airborne strikes on frames 9-11 (during the 3 active frames)"],
       ["Falling Star Kick","6MK","f+MK","n",22,3,20,1,-3,540,"","",0,"1.693~1.81",null,null],
@@ -255,7 +273,7 @@
       ["Full Moon Kick 2","6MK > MK","f+MK > MK","n",15,"15-24 15-17, 23-24",28,"KD",-14,600,"","state",0,null,null,null],
       ["Full Moon Kick 3","6MK > MK > P","f+MK > MK > P","n",null,null,"61 total",null,null,0,"","state",0,null,null,null],
       ["Intoxicated Assault 1","4HP","b+HP","n",18,4,21,1,-3,800,"su","state",0,null,null,null],
-      ["Intoxicated Assault 2","4HP > HP","b+HP > HP","n",21,4,20,1,-11,600,"sp su","state",0,null,null,null],
+      ["Intoxicated Assault 2","4HP > HP","b+HP > HP","n",21,4,20,1,-10,600,"sp su","state",0,null,null,null],
       ["Intoxicated Assault 3","4HP > HP > HK","b+HP > HP > HK","n",21,3,37,"KD",-20,800,"","state",0,null,null,null],
       ["Ransui Haze 1","6HK","f+HK","n",16,4,19,3,-3,900,"","state",0,null,null,null],
       ["Ransui Haze 2","6HK > 4HK","f+HK > b+HK","n",null,null,"75 total",null,null,0,"","state",0,null,null,null],

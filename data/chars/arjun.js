@@ -219,6 +219,7 @@
       "pt": "Dê throw quando esperar o Indomitable Defense, porque o counter não vence throw. Use Drive Parry nos especiais dele para que eles não transformem sua vida em dano cinza. O Arm of Justice fraco/médio tem uma janela curta de 4 frames antes do follow-up, então aprenda a interromper, e puna o Cruel Shoulder fraco/médio (-4 no block). O Cruel Shoulder forte fica +1, então não aperte botão depois dele. Acerte o Arjun antes de o Divine Pillar sair e o pilar não aparece. Com muita vida cinza, ganhe distância para recuperar, e respeite o alcance do 5MP e do 2HK. O 5LP é o único normal dele com vantagem no block, então procure brechas nas outras sequências."
     },
     "sources": [
+      "https://www.streetfighter.com/6/buckler/battle_change",
       "https://github.com/D4RKONION/FAT (SF6FrameData.json and SF6Combos.json, commit 33cda6d, Oct 22, 2026)",
       "https://allthings.how/street-fighter-6-arjun-combo-guide-starter-to-corner-routes/",
       "https://www.eventhubs.com/news/2026/oct/13/arjun-tech-roundup-sf6/",
@@ -228,6 +229,27 @@
       "https://www.gematsu.com/2026/09/street-fighter-6-dlc-character-arjun-launches-october-13",
       "https://www.nettosgameroom.com/2026/10/arjun-is-now-available-in-street.html"
     ],
+    "patch": {
+      "date": "2026-12-17",
+      "items": [
+        {
+          "en": "j.LK is easier to anti-air: his body can now be hit lower down (projectiles don't hit that new area).",
+          "pt": "O j.LK ficou mais fácil de acertar com anti-air: o corpo dele agora pode ser atingido mais embaixo (projéteis não acertam essa área nova)."
+        },
+        {
+          "en": "LP and MP Arm of Justice get 20% starter scaling, and LP leaves 300 recoverable damage on block (it was 500).",
+          "pt": "LP e MP Arm of Justice ganham 20% de scaling inicial, e o LP deixa 300 de dano recuperável no block (eram 500)."
+        },
+        {
+          "en": "Breathing Ring lasts 5 more frames in both versions, and the OD version starts in 15 frames (it was 17), so it now combos from 5LP or 2LP.",
+          "pt": "O Breathing Ring dura 5 frames a mais nas duas versões, e a OD sai em 15 frames (eram 17), então agora combina a partir de 5LP ou 2LP."
+        },
+        {
+          "en": "Indomitable Defense: the counter deals 1,000 recoverable damage (it was 1,500) and drains 3,000 Drive on block (it was 5,000).",
+          "pt": "Indomitable Defense: o contra-ataque causa 1.000 de dano recuperável (eram 1.500) e tira 3.000 de Drive no block (eram 5.000)."
+        }
+      ]
+    },
     "data_note": {
       "en": "Arjun was released on Oct 13, 2026, and documentation was still thin when this guide was written, so its frame data and combos came from FAT's open data (GitHub commit of Oct 22, 2026, a8101eb). On Nov 11, 2026 his full frame table was compared with Capcom's official page saved that day: the four key normals of this guide match it (startup, on block, on hit), so do Cruel Shoulder (L/M -4, HP +1 on block) and Indomitable Defense (3f); Justice Beyond's startup now follows Capcom (11, FAT had 15), and the moves only Capcom lists were added to the table. Several values also match independent sources: 5LP +1 on block (EventHubs), L/M Cruel Shoulder -4 (Broski via EventHubs), Arm of Justice follow-up +1, Indomitable Defense 3f and Super Art startups/on-block values (allthings.how). The combos come from FAT and community guides, and none was tested in-game. Some sources write Cruel Shoulder's input differently (allthings.how uses both 623 and 263); FAT's 623P is used here. Values may change with patches; Capcom has said it is working on a fix for an issue introduced by the Oct 13 update. Rechecked on October 23, 2026: every key normal value matches the FAT data of the October 22 update.",
       "pt": "O Arjun foi lançado em 13/10/2026 e a documentação ainda era escassa quando este guia foi escrito, então a frame data e os combos vieram dos dados abertos do FAT (commit no GitHub de 22/10/2026, a8101eb). Em 11/11/2026 a tabela completa dele foi comparada com a página oficial da Capcom salva no mesmo dia: os quatro normais principais deste guia batem com ela (startup, no block e no hit), assim como o Cruel Shoulder (fraco/médio -4 e forte +1 no block) e o Indomitable Defense (3f); o startup do Justice Beyond agora segue a Capcom (11, o FAT tinha 15), e os golpes que só a Capcom lista foram acrescentados à tabela. Vários valores também batem com fontes independentes: 5LP +1 no block (EventHubs), Cruel Shoulder fraco/médio -4 (Broski via EventHubs), follow-up do Arm of Justice +1, Indomitable Defense com 3f e o startup e o no block das Super Arts (allthings.how). Os combos vêm do FAT e de guias da comunidade, e nenhum foi testado no jogo. Algumas fontes escrevem o comando do Cruel Shoulder de outro jeito (o allthings.how usa tanto 623 quanto 263); aqui foi usado o 623P do FAT. Os valores podem mudar com patches; a Capcom disse que está preparando uma correção para um problema introduzido pela atualização de 13/10. Revisado em 23 de outubro de 2026: todos os valores dos normais principais conferem com os dados do FAT da atualização de 22 de outubro."
@@ -271,8 +293,8 @@
       ["Perfect Parry (projectile)","MPMK","MPMK","d",1,null,10,null,null,0,"","",0,null,"Starter scaling 50%",null],
       ["Parry Drive Rush","66","f,f","d",null,null,"45 total",null,null,0,"","",0,null,"Multiplier scaling 15%",null],
       ["Cancel Drive Rush","66","f,f","d",null,null,"46 total",null,null,0,"","",0,null,"Multiplier scaling 15%",null],
-      ["LP Arm of Justice","236LP","qcf+LP","s",15,7,17,"2(8)","-2(4)",800,"su3","",0,"1.616~2.01",null,null],
-      ["MP Arm of Justice","236MP","qcf+MP","s",20,7,17,"2(8)","-2(4)",900,"su3","",0,"1.616~2.13",null,null],
+      ["LP Arm of Justice","236LP","qcf+LP","s",15,7,17,"2(8)","-2(4)",800,"su3","",0,"1.616~2.01","20% Start",null],
+      ["MP Arm of Justice","236MP","qcf+MP","s",20,7,17,"2(8)","-2(4)",900,"su3","",0,"1.616~2.13","20% Start",null],
       ["HP Arm of Justice","236HP","qcf+HP","s",28,6,"17(20)","KD +43(+48)","2(7)",1000,"su3","",0,"1.923~2.545",null,null],
       ["Arm follow-up","236P > 6P","qcf+P > f+P","s",20,"6*2",19,"KD +74",1,"800 (200*600)","su3","",0,"2.491~3.206","10% Start",null],
       ["OD Arm of Justice","236PP","qcf+PP","s",23,6,"17(20)","KD +43(+48)","2(7)",1000,"su2 su3","",0,"1.923~2.545",null,null],
@@ -281,16 +303,16 @@
       ["MP Cruel Shoulder","623MP","f,d,df+MP","s",23,19,"19(23)","KD +64(+82)",-4,1100,"su3","",0,"1.13~3.015",null,"Invincible to airborne attacks on frames 6-27"],
       ["HP Cruel Shoulder","623HP","f,d,df+HP","s",28,21,"27(23)","KD +42(+62)",1,1200,"su3","",0,"0.988~5.349",null,null],
       ["OD Cruel Shoulder","623PP","f,d,df+PP","s",22,21,"27(23)","KD +42(+62)",1,1200,"su2 su3","",0,"0.988~5.349",null,null],
-      ["Breathing Ring","236K","qcf+K","s",17,37,31,"KD +42",-6,600,"su3","",1,"?",null,null],
+      ["Breathing Ring","236K","qcf+K","s",17,42,31,"KD +42",-6,600,"su3","",1,"?",null,null],
       ["Breathing Shockwave","236K > 6P","qcf+K > f+P","s",15,"10~",18,"KD +38(+41)",-7,"800(700)","su3","",1,"?",null,null],
-      ["OD Breathing Ring","236KK","qcf+KK","s",17,74,31,"KD +49",1,"600 (300*300)","su2 su3","",1,"?","Combo (2 hits)",null],
+      ["OD Breathing Ring","236KK","qcf+KK","s",15,74,31,"KD +49",1,"600 (300*300)","su2 su3","",1,"?","Combo (2 hits)",null],
       ["OD Breathing Shockwave","236KK > 6P","qcf+KK > f+P","s",15,"10~",18,"KD +38(+41/+48)",-7,"800(1000)","su2 su3","",1,"?","Combo (2 hits)",null],
       ["Divine Pillar","214K","qcb+K","s","25 (77~101)","10*10",21,"KD +42",-6,"800*800","su3","",1,null,"20% Start / Combo (2 hits)","Upper head hurtbox is Projectile invincible on frames 24-53 (extended leg hurtbox is also Projectile invincible until the end of Recovery on frame 55)"],
       ["OD Divine Pillar","214KK","qcb+KK","s","20 (62~96)","10*10",21,"KD +42",-6,"800*800","su2 su3","",1,null,"20% Start / Combo (2 hits)","Upper head hurtbox is Projectile invincible on frames 19-48 (extended leg hurtbox is also Projectile invincible until the end of Recovery on frame 50)"],
       ["Justice Beyond","623P (Pillar)","f,d,df+P (Pillar)","s",11,16,27,"KD +95",-7,1600,"","var",0,"?",null,null],
       ["Ghastly Interrogation","63214P","hcb+P","s",8,3,35,"HKD +8",null,"1600 rec / 1800","","",0,1,null,null],
       ["OD Ghastly Interrogation","63214PP","hcb+PP","s",26,3,38,"HKD +8",null,"2200 rec / 2400","","",0,2.02,null,null],
-      ["Indomitable Defense","22HK","d,d+HK","s",3,"28~",30,"KD +29",null,"1500 rec","","ctr",0,1.83,null,null],
+      ["Indomitable Defense","22HK","d,d+HK","s",3,"28~",30,"KD +29",null,"1000 rec","","ctr",0,1.83,null,null],
       ["Moral Breakdown","22HK > P","d,d+HK > P","s","26+28",38,23,"KD +54",3,"1500 (100x10*500)","","",1,"?","30% Start / Combo (2 hits)",null],
       ["Breathing Shockwave(projectile)","","","s",null,null,null,null,null,700,"","state",1,null,"Combo scaling 20%",null],
       ["OD Breathing Shockwave(projectile)","","","s",null,null,null,null,null,1000,"","state",1,null,"Combo scaling 20%",null],

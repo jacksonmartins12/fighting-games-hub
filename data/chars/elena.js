@@ -210,12 +210,30 @@
       "pt": "Fique agachado contra ela: Rhino Horn e Spinning Scythe podem errar em oponente agachado, a não ser que ela gaste barra. Puna Rhino Horn (-9), Spinning Scythe (-10 a -14) e Scratch Wheel (-24 ou pior) defendidos. Não pule sem cuidado; o Scratch Wheel é um anti-air de 5f invencível a ataques aéreos. Fique atento ao Lynx Song contra seus fireballs e respeite o 5MK (+1). Se ela usar o Revival Dance para curar, ela abre mão do dano, então aproveite esse tempo para punir."
     },
     "sources": [
+      "https://www.streetfighter.com/6/buckler/battle_change",
       "https://www.streetfighter.com/6/character/elena/frame",
       "https://www.streetfighter.com/6/ja-jp/character/elena/frame",
       "https://www.streetfighter.com/6/en-us/character/elena/movelist",
       "https://www.eventhubs.com/news/2025/may/20/elena-character-guide-sf6/",
       "https://note.com/kirby0423/n/n7e81a56bc953?hl=en"
     ],
+    "patch": {
+      "date": "2026-12-17",
+      "items": [
+        {
+          "en": "Trunk Slap's second hit (6HP > HP): on block −11 → −17 when only that hit is blocked, so it is much easier to punish.",
+          "pt": "O segundo hit do Trunk Slap (6HP > HP): no block −11 → −17 quando só esse hit é defendido, então ficou bem mais fácil de punir."
+        },
+        {
+          "en": "2MK leaves her body more exposed in front from frame 21 on.",
+          "pt": "O 2MK deixa o corpo dela mais exposto na frente a partir do frame 21."
+        },
+        {
+          "en": "MK Spinning Scythe sends a standing opponent less far, which helps her keep attacking after the knockdown.",
+          "pt": "O MK Spinning Scythe joga o oponente em pé menos longe, o que ajuda a continuar o ataque depois do knockdown."
+        }
+      ]
+    },
     "data_note": {
       "en": "Frame data from Capcom's official frame data page (EN and JP agree, Classic controls), read Oct 2026 after the Aug 2026 patch. Combos from a March 2026 note.com article (before the Aug 2026 patch), not lab-tested on the current patch. Values may change with patches. Rechecked on October 23, 2026 against FAT's post-patch data (October 22 update): every key normal value matches, and the combos that use moves changed by the August 2026 patch were checked against the new numbers.",
       "pt": "Frame data da página oficial da Capcom (EN e JP batem, controle Clássico), lida em out/2026 depois do patch de ago/2026. Combos de um artigo do note.com de março/2026 (antes do patch de ago/2026), não testados no patch atual. Os valores podem mudar com patches. Revisado em 23 de outubro de 2026 com os dados pós-patch do FAT (atualização de 22 de outubro): todos os valores dos normais principais conferem, e os combos que usam golpes alterados pelo patch de agosto de 2026 foram conferidos com os números novos."
@@ -249,7 +267,7 @@
       ["Turning Tail","5HP > HP","HP > HP","n",17,"4(3)4",17,"KD +45","-3(-10/-23)","1600 (800*400x2)","","",0,"1.79~2.35","20% Start",null],
       ["Hind Kick","5MK > HK","MK > HK","n",12,3,24,"KD +33",-8,"900 (500*400)","sp su","",0,1.612,null,null],
       ["Fluttering Lark","2MK > HK","d+MK > HK","n",15,1,"20(24)","4(-18)","-9(-24)","920 (600*320)","sp su","",0,2,null,null],
-      ["Trunk Slap 2","6HP > HP","f+HP > HP","n",13,3,26,-2,-11,"1400 (900*500)","tc","",0,"1.88~1.90",null,null],
+      ["Trunk Slap 2","6HP > HP","f+HP > HP","n",13,3,"26(32)",-2,-17,"1400 (900*500)","tc","",0,"1.88~1.90",null,null],
       ["Trunk Slap Final","6HP > HP > HP","f+HP > HP > HP","n",7,"3(5)3",27,"KD +40",-16,"2000 (900*500*296*304)","","",0,"1.26~1.43",null,null],
       ["Handstand Whip 2","6MK > MK","f+MK > MK","n",14,3,26,"KD +29",-14,"1200 (600*600)","","",0,2.07,null,null],
       ["Soaring Raid","8LP > 8MK","u+LP > u+MK","n",6,5,null,12,8,"800 (300*500)","","",0,1.09,null,null],

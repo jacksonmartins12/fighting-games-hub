@@ -219,6 +219,7 @@
       "pt": "Mantenha ele longe com botões mais longos e ferramentas de tela cheia, e faça anti-air cedo nos pulos e especiais aéreos. Defenda o Spinning Mixer e o Eagle Spike e puna forte; a maioria das versões é muito insegura. Respeite o 5MP/2MP (+1) em vez de apertar botões lentos depois deles, fique atento ao overhead Beak Assault de 22 frames e lembre que sem 2 barras de Drive ele não tem reversal invencível, então mantenha a pressão no wakeup dele."
     },
     "sources": [
+      "https://www.streetfighter.com/6/buckler/battle_change",
       "https://www.streetfighter.com/6/character/rashid/frame",
       "https://www.streetfighter.com/6/character/rashid/movelist",
       "https://realsport101.com/article/street-fighter-6-rashid-guide-best-combos-move-list-and-more",
@@ -226,6 +227,23 @@
       "https://www.sportskeeda.com/esports/street-fighter-6-guide-rashid-complete-guide-bnb-drive-punish-counters",
       "https://sf6combo.kagewebsite.com/overview-rashid"
     ],
+    "patch": {
+      "date": "2026-12-17",
+      "items": [
+        {
+          "en": "HP Spinning Mixer is invincible to jump attacks from frame 5 (it was 6).",
+          "pt": "O HP Spinning Mixer fica invencível a golpes aéreos desde o frame 5 (era 6)."
+        },
+        {
+          "en": "The wind from OD Arabian Cyclone lasts 70 frames (it was 60).",
+          "pt": "O vento do OD Arabian Cyclone dura 70 frames (eram 60)."
+        },
+        {
+          "en": "His Drive Reversal reaches less far down.",
+          "pt": "O Drive Reversal dele alcança menos para baixo."
+        }
+      ]
+    },
     "data_note": {
       "en": "Frame data from the official Capcom frame page (checked twice, Oct 2, 2026; it reflects the Aug 3, 2026 patch); values may change with patches. Combos come from 2023 guides (RealSport101, Sportskeeda, Dashfight) and were not re-tested on the current patch. Rechecked on October 23, 2026 against FAT's post-patch data (October 22 update): every key normal value matches, and the combos that use moves changed by the August 2026 patch were checked against the new numbers.",
       "pt": "Frame data da página oficial da Capcom (conferida duas vezes em 02/10/2026; já reflete o patch de 03/08/2026); os valores podem mudar com patches. Os combos vêm de guias de 2023 (RealSport101, Sportskeeda, Dashfight) e não foram testados de novo no patch atual. Revisado em 23 de outubro de 2026 com os dados pós-patch do FAT (atualização de 22 de outubro): todos os valores dos normais principais conferem, e os combos que usam golpes alterados pelo patch de agosto de 2026 foram conferidos com os números novos."
@@ -280,7 +298,7 @@
       ["LP Spinning Mixer (Wind)","236LP (wind)","qcf+LP (wind)","s",6,"2(4)3(3)3(4)3(3)3(4)3(3)3(4)3(3)3",15,4,2,"1000 (200*100x8)","su3","var",0,"0.86~7.58","20% Start / Combo (2 hits)",null],
       ["MP Spinning Mixer","236MP","qcf+MP","s",8,"1*2(2)2(5)2(3)2","34+14","KD +31","-45(-49)","800 (300*100x3*200)","su3","",0,"0.956 (1st)","10% Start","Invincible to airborne strikes on frames 6-14"],
       ["MP Spinning Mixer (Wind)","236MP (wind)","qcf+MP (wind)","s",5,"1*2(2)2(4)2(3)2(6)2(3)2(5)2(3)2(5)2(3)2","37+24","KD +37","-75(-88)","1400 (200x2*100x8*200)","su3","var",0,"0.956 (1st)",null,"Invincible to airborne strikes on frames 3-17"],
-      ["HP Spinning Mixer","236HP","qcf+HP","s",6,"2(2)3(3)3(4)3(4)3(4)3","24+14","KD +33",-55,"1200 (100x5*700)","","",0,"0.98 (1st)",null,"Invincible to airborne strikes on frames 6-12 Throw invincible on frames 8-10"],
+      ["HP Spinning Mixer","236HP","qcf+HP","s",6,"2(2)3(3)3(4)3(4)3(4)3","24+14","KD +33",-55,"1200 (100x5*700)","","",0,"0.98 (1st)",null,"Invincible to airborne strikes on frames 5-12 Throw invincible on frames 8-10"],
       ["HP Spinning Mixer (Wind)","236HP (wind)","qcf+HP(wind)","s",5,"2(2)3(3)3(4)3(3)3(2)3(2)3(2)3(3)3","39+14","KD +27",-83,"1800 (125x8*800)","","var",0,"0.98 (1st)",null,"Invincible to airborne strikes on frames 5-11 Throw invincible on frames 7-9"],
       ["OD Spinning Mixer","236PP","qcf+PP","s",6,"1*2(2)3(2)4(2)4(2)4(2)4(2)4(2)3","38+24(34+20)","KD +9",-42,"1400 (300x2*100x6*200)","","",0,"0.956 (1st)","20% Start","Fully invincible on frames 1-8 and also invincible to airborne strikes on frames 9-13"],
       ["OD Spinning Mixer (Wind)","236PP (wind)","qcf+PP (wind)","s",4,"1*2(2)3(2)4(2)4(2)4(2)4(2)4(2)4(2)4","36+24","KD +42","-77(-89)","1400 (200x2*100x8*200)","sp","var",0,"0.956 (1st)","20% Start","Fully invincible on frames 1-6"],

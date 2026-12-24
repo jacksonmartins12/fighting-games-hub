@@ -219,10 +219,24 @@
       "pt": "Defenda e puna os especiais inseguros dela (Rond-point, Renversé, sweep 3HK -23). Evite pular nela: o 2HP e o Rond-point são anti-airs fortes. Fique de olho nas medalhas; em nível alto, respeite o command throw pulando ou dando backdash depois do 4HP com vantagem, e não dê medalha fácil no começo."
     },
     "sources": [
+      "https://www.streetfighter.com/6/buckler/battle_change",
       "https://www.streetfighter.com/6/character/manon/frame",
       "https://github.com/D4RKONION/FAT/blob/master/src/js/constants/framedata/SF6FrameData.json",
       "https://github.com/D4RKONION/FAT/blob/master/src/js/constants/combos/SF6Combos.json"
     ],
+    "patch": {
+      "date": "2026-12-17",
+      "items": [
+        {
+          "en": "HK Dégagé: on block −9 → −10. Against a crouching opponent it is +4 on hit (it was +3), and with less pushback it links into 2LP up close.",
+          "pt": "HK Dégagé: no block −9 → −10. Em oponente abaixado é +4 no hit (era +3) e, com menos pushback, linka em 2LP de perto."
+        },
+        {
+          "en": "LK Rond-point pushes less on hit; Capcom says two lights into it now leave the opponent in range of LP or OD Manège Doré.",
+          "pt": "O LK Rond-point empurra menos no hit; a Capcom diz que dois golpes fracos seguidos dele agora deixam o oponente no alcance do LP ou do OD Manège Doré."
+        }
+      ]
+    },
     "data_note": {
       "en": "Frame data from the FAT open data (D4RKONION/FAT, v5.9.0, repo snapshot 2026-06-14), cross-checked against the official Capcom frame data page (read 2026-10-02; the page shows no patch date). Combos are taken from FAT's SF6 combo list. Official page lists 2MK as +4 on hit vs +3 in FAT, so 2MK was left out of key normals (likely a post-June 2026 change). Values may change with patches; check in training mode. Rechecked on October 23, 2026 against FAT's post-patch data (October 22 update): every key normal value matches, and the combos that use moves changed by the August 2026 patch were checked against the new numbers.",
       "pt": "Frame data do FAT (dados abertos D4RKONION/FAT, v5.9.0, snapshot de 14/06/2026), conferida com a página oficial de frame data da Capcom (lida em 02/10/2026; a página não mostra data de patch). Combos tirados da lista de combos SF6 do FAT. A página oficial mostra 2MK +4 no hit contra +3 no FAT, então o 2MK ficou fora dos normais principais (provável mudança depois de junho de 2026). Os valores podem mudar com patches; confira no training mode. Revisado em 23 de outubro de 2026 com os dados pós-patch do FAT (atualização de 22 de outubro): todos os valores dos normais principais conferem, e os combos que usam golpes alterados pelo patch de agosto de 2026 foram conferidos com os números novos."
@@ -275,7 +289,7 @@
       ["OD Rond-point","236KK","qcf+KK","s",8,"4(2)3","25(30)","KD +45",-19,"800 (500*300)","su2 su3","",0,"1.48 (1st)",null,"Invincible to airborne strikes on frames 4-16"],
       ["LK Dégagé","214LK","qcb+LK","s",16,"2(10)4",36,"KD +21",-24,"1000 (300*700)","","",0,"2.691~3.23",null,null],
       ["MK Dégagé","214MK","qcb+MK","s",16,"4(14)6",22,"KD +33",-13,"1200 (400*800)","","",0,"2.751~3.614",null,null],
-      ["HK Dégagé","214HK","qcb+HK","s","20(21)","3(2)",24,3,-9,1000,"","",0,2.893,null,null],
+      ["HK Dégagé","214HK","qcb+HK","s","20(21)","3(2)",24,"3(4)",-10,1000,"","",0,2.893,null,null],
       ["OD Dégagé","214KK","qcb+KK","s","22(23)",3,22,"6(7)",-3,800,"","",0,"2.395~2.919","20% Start","Throw invincible on frames 11-24"],
       ["LP Renversé","236LP","qcf+LP","s",22,2,37,"HKD +15",-23,"1350-1950","su3","",0,"1.858~1.882",null,"Projectile invincible on frames 3-23"],
       ["MP Renversé","236MP","qcf+MP","s",25,2,34,"HKD +15",-20,"1400-2000","su3","",0,"2.178~2.202",null,"Projectile invincible on frames 3-26"],

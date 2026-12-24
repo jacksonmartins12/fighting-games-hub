@@ -219,10 +219,28 @@
       "pt": "Pressione quando ela tentar carregar Wind e conte os stocks (máximo 3): sem stock o Condor Spire é -8 e o ataque fica mais fraco. Defenda e puna o Tomahawk Buster (-27 ou pior) e o Condor Dive (-24). Ela tem pouco alcance, então ganhe no alcance com pokes longos e não pule no 2HP dela."
     },
     "sources": [
+      "https://www.streetfighter.com/6/buckler/battle_change",
       "https://www.streetfighter.com/6/character/lily/frame",
       "https://github.com/D4RKONION/FAT/blob/master/src/js/constants/framedata/SF6FrameData.json",
       "https://github.com/D4RKONION/FAT/blob/master/src/js/constants/combos/SF6Combos.json"
     ],
+    "patch": {
+      "date": "2026-12-17",
+      "items": [
+        {
+          "en": "2MP: startup 8 → 7 and on block −3 → −2, but it leaves her easier to hit in front from frame 22 on.",
+          "pt": "2MP: startup 8 → 7 e no block −3 → −2, mas deixa ela mais fácil de acertar pela frente a partir do frame 22."
+        },
+        {
+          "en": "Horn Breaker (4HP) recovers 2 frames slower when it whiffs and leaves her more exposed.",
+          "pt": "O Horn Breaker (4HP) se recupera 2 frames mais devagar quando erra e deixa ela mais exposta."
+        },
+        {
+          "en": "5LK reaches farther, and Breezing Hawk (SA1) misses less in combos.",
+          "pt": "O 5LK alcança mais longe, e o Breezing Hawk (SA1) erra menos em combos."
+        }
+      ]
+    },
     "data_note": {
       "en": "Key normals were first taken from the FAT open data (D4RKONION/FAT, v5.9.0, repo snapshot 2026-06-14) and cross-checked against the official Capcom frame data page (read 2026-10-02; the page shows no patch date); the full frame data table uses FAT commit a8101eb (October 22, 2026). Combos are taken from FAT's SF6 combo list. The official page read on 2026-10-02 disagreed with FAT on 5LK's on-hit value; Capcom's page saved on 2026-11-11 gives +5, the value the hub shows. Values may change with patches; check in training mode. Rechecked on October 23, 2026 against FAT's post-patch data (October 22 update): every key normal value matches, and the combos that use moves changed by the August 2026 patch were checked against the new numbers.",
       "pt": "Os normais principais vieram primeiro dos dados abertos do FAT (D4RKONION/FAT, v5.9.0, snapshot de 14/06/2026) e foram conferidos com a página oficial de frame data da Capcom (lida em 02/10/2026; a página não mostra data de patch); a tabela completa de frame data usa o commit a8101eb do FAT (22 de outubro de 2026). Combos tirados da lista de combos SF6 do FAT. A página oficial lida em 02/10/2026 não batia com o FAT no valor no hit do 5LK; a página da Capcom salva em 11/11/2026 dá +5, o valor que o hub mostra. Os valores podem mudar com patches; confira no training mode. Revisado em 23 de outubro de 2026 com os dados pós-patch do FAT (atualização de 22 de outubro): todos os valores dos normais principais conferem, e os combos que usam golpes alterados pelo patch de agosto de 2026 foram conferidos com os números novos."
@@ -237,7 +255,7 @@
       ["Stand MK","5MK","MK","n",7,3,15,2,-1,600,"sp su","",0,1.293,null,null],
       ["Stand HK","5HK","HK","n",14,4,21,1,-5,1000,"","",0,1.962,null,"The brief extended leg hurtbox on frame 13 of start-up (1F before active) is strike invincible (cannot counter-poke projectiles)"],
       ["Crouch LP","2LP","d+LP","n",6,3,8,6,-1,300,"ch sp su","",0,1.32,"20% Start",null],
-      ["Crouch MP","2MP","d+MP","n",8,3,18,1,-3,700,"su","",0,1.438,null,null],
+      ["Crouch MP","2MP","d+MP","n",7,3,18,1,-2,700,"su","",0,1.438,null,null],
       ["Crouch HP","2HP","d+HP","n",10,"2*4",22,0,-2,"1000 (500*500)","sp su","",0,"0.89~1.18 / 1.71",null,null],
       ["Crouch LK","2LK","d+LK","n",5,2,12,2,-2,200,"ch","",0,1.13,"20% Start",null],
       ["Crouch MK","2MK","d+MK","n",9,3,18,1,-5,500,"sp su","",0,1.364,"20% Start",null],
@@ -251,7 +269,7 @@
       ["Great Spin","2HP (air)","d+HP (air)","n",9,11,null,"11~15","7~11",800,"","air",0,"0.50~0.80",null,null],
       ["Double Arrow","8MP > 8MP","j+MP > j+MP","n",10,3,null,"~ (KD)",null,700,"su2","",0,1.34,null,"Projectile invincible on the lower body (legs and arm) on frames 10-22"],
       ["Ridge Thrust","3HP","df+HP","n",25,3,18,2,-3,900,"","",0,2.1,null,null],
-      ["Horn Breaker","4HP","b+HP","n",14,4,18,5,-2,1000,"sp su","",0,1.65,null,null],
+      ["Horn Breaker","4HP","b+HP","n",14,4,"18(20)",5,-2,1000,"sp su","",0,1.65,null,null],
       ["Desert Storm 1","6HP","f+HP","n",16,2,24,2,-4,900,"tc sp su","",0,2.061,null,null],
       ["Desert Storm 2","6HP > HP","f+HP > HP","n",20,2,27,0,-9,500,"tc","",0,1.991,null,null],
       ["Desert Storm Final","6HP > HP > HP","f+HP > HP > HP","n",20,5,39,"KD +26",-23,800,"","",0,1.642,null,null],

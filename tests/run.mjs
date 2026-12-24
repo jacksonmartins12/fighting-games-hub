@@ -390,7 +390,7 @@ await test('data: frame table shows range, scaling and Capcom-confirmed marks on
   const r = await page.evaluate(() => ({ heads: document.querySelectorAll('.ft-table th').length, flagged: document.querySelectorAll('.ft-table tr.ft-flagged').length, official: document.querySelectorAll('.ft-table .ft-flag-official:not(.ft-capcom-row)').length,
     capcom: document.querySelectorAll('.ft-table .ft-capcom-row').length, want: HUB_DATA.sources.capcomRows.ryu.length }));
   eq(r.capcom, r.want, 'rows taken from Capcom are tagged'); delete r.capcom; delete r.want;
-  eq(r, { heads: 11, flagged: 0, official: 9 }, 'frame table');
+  eq(r, { heads: 11, flagged: 0, official: 14 }, 'frame table');
 });
 
 await test('data: moves only Capcom lists are in the hub, tagged, and states never count as punishers', async page => {
@@ -418,7 +418,7 @@ await test('regression: values that differed from Capcom follow Capcom and are l
   await open(page);
   const r = await page.evaluate(async () => {
     const v = async (slug, name, i) => { await needChar(slug); return FRAMES[slug].m.find(m => m[0] === name)[i]; };
-    const log = (HUB_DATA.patches || []).length;
+    const log = (HUB_DATA.patches || []).filter(p => p.date === '2026-11-11').length;
     return [await v('ryu', 'HP Shoryuken', 8), await v('akuma', 'OD Gou Shoryuken', 8), await v('juri', 'Kaisen Dankai Raku', 8), await v('rashid', 'OD Spinning Mixer', 8),
       await v('chun-li', 'Soaring Eagle Punches', 4), await v('alex', 'Sweep Combination 1', 6), await v('zangief', 'Tundra Storm', 4), log,
       await v('ryu', 'Shin Shoryuken', 8), await v('juri', 'Kaisen Dankai Raku (Critical Art)', 8), await v('yasmine', 'Pamumukadkad ng Sampaguita (Critical Art)', 8), await v('luke', 'Avenger > Impaler', 5)];
@@ -427,14 +427,30 @@ await test('regression: values that differed from Capcom follow Capcom and are l
   eq(r, [-36, -39, -31, -42, 6, 43, 5, 2, '-52(-54)', -31, -45, 1], 'Capcom values');
   // the counts quoted in the methodology and in sources.js are the ones in the patch log
   const c = await page.evaluate(() => {
-    const per = HUB_DATA.patches.map(p => [p.changes.length, new Set(p.changes.map(x => x.char + '|' + x.move)).size]);
-    const all = new Set(HUB_DATA.patches.flatMap(p => p.changes.map(x => x.char + '|' + x.move))).size;
+    const nov = HUB_DATA.patches.filter(p => p.date === '2026-11-11');   // the comparison with Capcom; balance patches come after it
+    const per = nov.map(p => [p.changes.length, new Set(p.changes.map(x => x.char + '|' + x.move)).size]);
+    const all = new Set(nov.flatMap(p => p.changes.map(x => x.char + '|' + x.move))).size;
     const html = document.body.innerHTML;
     return [per, all, /46 values in 41 moves[\s\S]*19 more values, in 14 other moves[\s\S]*65 values in 55 moves/.test(html),
       /46 valores, em 41 golpes[\s\S]*mais 19 valores, em outros 14 golpes[\s\S]*65 valores em 55 golpes/.test(html),
       /65 values in 55 moves/.test(HUB_DATA.sources.frameData.note)];
   });
   eq(c, [[[46, 41], [19, 14]], 55, true, true, true], 'counts match the patch log');
+});
+
+await test('regression: the balance patch of 2026-12-17 is in the tables, the log and every guide', async page => {
+  await open(page);
+  const r = await page.evaluate(async () => {
+    const out = { wrong: [], noBox: [] };
+    const F = { startup: 4, active: 5, recovery: 6, onHit: 7, onBlock: 8, dmg: 9, xx: 10, scaling: 14, inv: 15 };
+    const p = HUB_DATA.patches.find(x => x.date === '2026-12-17');
+    for (const slug of Object.keys(ROSTER)) { await needChar(slug); if (!(CHARS[slug].patch || {}).items) out.noBox.push(slug); }
+    p.changes.forEach(c => { const m = FRAMES[c.char].m.find(x => x[0] === c.move); if (!m || m[F[c.field]] !== c.new) out.wrong.push(c.char + '|' + c.move + '|' + c.field); });
+    out.count = [p.changes.length, new Set(p.changes.map(x => x.char + '|' + x.move)).size, new Set(p.changes.map(x => x.char)).size];
+    const html = document.body.innerHTML; out.text = [/75 values in 61 moves of 25 fighters/.test(html), /75 valores em 61 golpes de 25 personagens/.test(html)];
+    return out;
+  });
+  eq(r, { wrong: [], noBox: [], count: [75, 61, 25], text: [true, true] }, 'December patch');
 });
 
 // ---------- features ----------
