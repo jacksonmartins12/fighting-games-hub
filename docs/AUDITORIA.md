@@ -127,6 +127,7 @@ Nenhum valor foi alterado sem confirmação da fonte. Cada linha abaixo aparece 
    - o nome em português das opções do Replay Takeover;
    - o double tap no link mais apertado de um personagem.
    - se "H Shoryuken, dash, Solar Plexus Strike" do Ryu é meaty no primeiro frame: o SF6 Lab lista como meaty; pela conta do hub (+37, dash de 19, startup de 20) o golpe acerta um frame depois de o oponente levantar (seção 25);
+   - patch de 17/12/2026 (seção 28): os 19 golpes marcados a conferir, o alcance do Siberian Express de longe do Zangief e o parry contra Drive Impact;
    - no training mode (seções 22 a 24):
      - os nomes em português das páginas e dos menus;
      - quem fica encurralado ao reiniciar com esquerda ou direita, e o que faz reiniciar sem direção;
@@ -551,3 +552,24 @@ O usuário trouxe um resumo de uma aula do Zangief_bolado no YouTube (https://ww
 **Divergência com o FAT a investigar:** nos dois casos de alcance, o teste no jogo contradiz a coluna de alcance do FAT. Vale descobrir o que essa coluna mede antes de confiar nela para comparar pokes.
 
 **Verificação:** `python3 build.py` e `node tests/run.mjs` (30 de 30) depois de cada etapa; a seção nova e as duas marcações foram conferidas no navegador nos dois idiomas.
+
+## 28. Patch de balanceamento de 17/12/2026 (23/12/2026)
+
+**Fontes:** a Battle Change List da Capcom (https://www.streetfighter.com/6/buckler/battle_change), lida inteira pela cópia da EventHubs que o autor do hub enviou, e as páginas de frame data da Capcom, já atualizadas, abertas em 23/12/2026. O FAT ainda não tinha dados deste patch (último commit de 22/10/2026).
+
+**Entrou:**
+- 75 valores em 61 golpes de 25 personagens, com o antigo e o novo em `data/patches.js` (terceira entrada). Só entraram números que a Capcom publicou; antes de cada troca, o script conferiu que o valor antigo do hub era o esperado.
+- Três valores são conta ou leitura do hub, com a marca "derivado": Jump HK do Jamie (o intervalo entre os hits), OD Aerial Rolling do Blanka (no block) e Linya ng Liwanag da Yasmine (o frame do segundo hit).
+- A caixa "O que mudou no patch" nos 32 guias, e os normais principais e textos que citavam número antigo (Ryu, Kimberly, E. Honda e Mai).
+- Sistema Drive e Glossário: Perfect Parry num Drive Impact deixa o oponente em −3, sem punish, e o parry devolve 1 barra (1,3 com Perfect Parry), não mais 2.
+
+**Conferência na página da Capcom:** a maioria dos golpes alterados de 16 personagens (Ryu, Ken, Chun-Li, Blanka, Yasmine, Mai, Zangief, E. Honda, Dee Jay, Terry, Dhalsim, Sagat, Arjun, Ingrid, Manon e Lily). Nestes, o Hashogeki do Ryu e o Horn Breaker da Lily não foram vistos. Os outros personagens (Alex, C. Viper, Ed, Elena, Guile, Jamie, JP, Juri, Kimberly, Luke, Marisa, M. Bison, Rashid, Cammy, A.K.I. e Akuma) se apoiam só na lista de mudanças.
+
+**Não foi feito:** a comparação completa das tabelas com a Capcom não foi repetida; a de 11/11/2026 continua sendo a última. Os combos, setups e rotas do SF6 Lab não foram testados de novo.
+
+**Em aberto:**
+- 19 golpes mudaram em algo que a Capcom não põe em número e estão marcados "a conferir": Ingrid (OD Sun Rise, Glowing Touch 2), Juri (Go Ohsatsu nas três versões), Ken (OD Tatsumaki), Luke (OD Rising Uppercut, Slam Dunk), Sagat (OD Tiger Knee Crush), Arjun (OD Breathing Ring), Chun-Li (Aerial Kikosho), Dhalsim (HK Yoga Blast), Marisa (2HK segurado), Zangief (German Suplex, Brain Buster) e Yasmine (Kumbinasyong Pampabagsak, Tatlong Hiwa, LP e MP Alon em Bayani Mode).
+- **Siberian Express do Zangief:** a lista de mudanças fala das versões de perto e de longe, mas a página de frame data só mostra o valor novo (55) na de perto; a de longe continua 40. O hub manteve 40, com a marca "fontes divergem" nas duas linhas.
+- Quando o FAT for atualizado, rodar `tools/fat_sync.py` e refazer a comparação completa com a Capcom.
+
+**Verificação:** `python3 build.py` e `node tests/run.mjs` (31 de 31; um teste novo compara cada mudança registrada com as tabelas). As telas foram conferidas no navegador: guia do Ryu, da Juri e o Sistema Drive em português, e o guia do Ken em inglês no celular.

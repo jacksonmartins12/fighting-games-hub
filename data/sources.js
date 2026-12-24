@@ -10,7 +10,7 @@
   "commit": "a8101eb",
   "commitDate": "2026-10-22",
   "status": "tool",
-  "note": "Every move of the 32 fighters matches this FAT commit in startup, active, recovery, on hit, on block, damage and cancels (checked with tools/fat_sync.py on 2026-11-11). FAT updated existing fighters on 2026-08-10, a week after the 2026-08-03 balance patch, and again on 2026-10-22. On 2026-11-11, 65 values in 55 moves where Capcom's official pages differed from FAT were changed to Capcom's values: 46 values in 41 moves found by the first pass of tools/capcom_compare.py and 19 values in 14 other moves found by its second pass (the two entries of data/patches.js; each is marked in the tables)."
+  "note": "Every move of the 32 fighters matches this FAT commit in startup, active, recovery, on hit, on block, damage and cancels (checked with tools/fat_sync.py on 2026-11-11). FAT updated existing fighters on 2026-08-10, a week after the 2026-08-03 balance patch, and again on 2026-10-22. On 2026-11-11, 65 values in 55 moves where Capcom's official pages differed from FAT were changed to Capcom's values: 46 values in 41 moves found by the first pass of tools/capcom_compare.py and 19 values in 14 other moves found by its second pass (the first two entries of data/patches.js; each is marked in the tables). The balance patch of 2026-12-17 changed 75 more values in 61 moves, taken from Capcom's change list on 2026-12-23 (third entry); those moves no longer match this FAT commit, which predates the patch."
  },
  "otherSources": [
   {
@@ -20,6 +20,28 @@
    "saved": "2026-11-11",
    "controls": "Classic",
    "status": "official"
+  },
+  {
+   "name": "Capcom – Battle Change List (2026-12-17)",
+   "url": "https://www.streetfighter.com/6/buckler/battle_change",
+   "used": "the balance patch of 2026-12-17: 75 values in 61 moves of 25 fighters (third entry of data/patches.js), the patch box in every guide and the new Drive Impact parry rule in the Drive System chapter",
+   "saved": "2026-12-23",
+   "status": "official"
+  },
+  {
+   "name": "Capcom – frame data pages, second reading",
+   "url": "https://www.streetfighter.com/6/",
+   "used": "read on 2026-12-23, after the patch, for most of the changed moves of 16 fighters only (Ryu, Ken, Chun-Li, Blanka, Yasmine, Mai, Zangief, E. Honda, Dee Jay, Terry, Dhalsim, Sagat, Arjun, Ingrid, Manon, Lily); the full tables were not compared again",
+   "saved": "2026-12-23",
+   "controls": "Classic",
+   "status": "official"
+  },
+  {
+   "name": "EventHubs – Street Fighter 6 patch notes (2026-12-16)",
+   "url": "https://www.eventhubs.com/news/2026/dec/16/street-fighter-6-patch-notes/",
+   "used": "the copy of Capcom's change list that was read in full",
+   "saved": "2026-12-23",
+   "status": "community"
   },
   {
    "name": "SuperCombo Wiki – Game Data",
@@ -1149,6 +1171,20 @@
     "detail": {
      "en": "Balance patch of 2026-12-17 (Capcom): recovery 44 → 55.",
      "pt": "Patch de 17/12/2026 (Capcom): recovery 44 → 55."
+    }
+   },
+   "Siberian Express (far)": {
+    "status": "conflict",
+    "detail": {
+     "en": "Recovery: Capcom's change list of 2026-12-17 gives 55 on a miss for the close and far versions, but its frame data page, read on 2026-12-23, still shows 40 for the far one. The table keeps 40.",
+     "pt": "Recovery: a lista de mudanças da Capcom de 17/12/2026 dá 55 quando erra, nas versões de perto e de longe, mas a página de frame data dela, lida em 23/12/2026, ainda mostra 40 na de longe. A tabela mantém 40."
+    }
+   },
+   "OD Siberian Express (far)": {
+    "status": "conflict",
+    "detail": {
+     "en": "Recovery: Capcom's change list of 2026-12-17 gives 55 on a miss for the close and far versions, but its frame data page, read on 2026-12-23, still shows 40 for the far one. The table keeps 40.",
+     "pt": "Recovery: a lista de mudanças da Capcom de 17/12/2026 dá 55 quando erra, nas versões de perto e de longe, mas a página de frame data dela, lida em 23/12/2026, ainda mostra 40 na de longe. A tabela mantém 40."
     }
    }
   },

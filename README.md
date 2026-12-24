@@ -53,7 +53,7 @@ O `build.py` roda o `tools/validate.py` antes de gerar a página e para se encon
 
 ## Frame data: de onde vem e como atualizar
 
-O frame data dos 32 personagens vem do [FAT (Frame Assistant Tool)](https://github.com/D4RKONION/FAT), commit `a8101eb` (22/10/2026), e foi comparado golpe a golpe em 11/11/2026. A metodologia, os rótulos de confiança e o que ainda não foi verificado estão no capítulo **Ler e Medir**, seção "Como os Dados do Hub São Conferidos".
+O frame data dos 32 personagens vem do [FAT (Frame Assistant Tool)](https://github.com/D4RKONION/FAT), commit `a8101eb` (22/10/2026), e foi comparado golpe a golpe com a Capcom em 11/11/2026. O patch de 17/12/2026 entrou em 23/12/2026 pela Battle Change List da Capcom. A metodologia, os rótulos de confiança e o que ainda não foi verificado estão no capítulo **Ler e Medir**, seção "Como os Dados do Hub São Conferidos".
 
 Depois de um balance patch, com o FAT atualizado clonado em algum lugar:
 
